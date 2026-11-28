@@ -180563,12 +180563,13 @@
   },
   {
    "away": "LSU Tigers",
-   "clv": null,
+   "closing_price": 480,
+   "clv": -1.981,
    "commence": "2026-11-28T17:45:00Z",
    "edge": 9.284,
    "ev": 0.48278,
    "event": null,
-   "final": null,
+   "final": "25-10",
    "first_seen": "2026-11-22T10:14:53+00:00",
    "group": "Sides",
    "history": [
@@ -180654,7 +180655,7 @@
    "player": null,
    "price": 420,
    "proj": null,
-   "result": null,
+   "result": "L",
    "selection": "home",
    "sport": "NCAAF",
    "stat_key": null,
@@ -182561,6 +182562,11 @@
      "2026-11-28T16:26:37+00:00",
      225,
      -275
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     215,
+     -260
     ]
    ],
    "home": "Indianapolis Colts",
@@ -182697,12 +182703,13 @@
   },
   {
    "away": "Louisiana Tech Bulldogs",
-   "clv": null,
+   "closing_price": 104,
+   "clv": 1.941,
    "commence": "2026-11-28T17:00:00Z",
    "edge": 6.568,
    "ev": 0.14056,
    "event": null,
-   "final": null,
+   "final": "3-41",
    "first_seen": "2026-11-23T03:43:11+00:00",
    "group": "Sides",
    "history": [
@@ -182778,7 +182785,7 @@
    "player": null,
    "price": 114,
    "proj": null,
-   "result": null,
+   "result": "L",
    "selection": "away",
    "sport": "NCAAF",
    "stat_key": null,
@@ -182786,12 +182793,13 @@
   },
   {
    "away": "Louisiana Tech Bulldogs",
-   "clv": null,
+   "closing_price": -114,
+   "clv": 1.95,
    "commence": "2026-11-28T17:00:00Z",
    "edge": 9.487,
    "ev": 0.18522,
    "event": null,
-   "final": null,
+   "final": "3-41",
    "first_seen": "2026-11-23T03:43:11+00:00",
    "group": "Sides",
    "history": [
@@ -182867,7 +182875,7 @@
    "player": null,
    "price": -105,
    "proj": null,
-   "result": null,
+   "result": "L",
    "selection": "away",
    "sport": "NCAAF",
    "stat_key": null,
@@ -182875,12 +182883,13 @@
   },
   {
    "away": "Kennesaw State Owls",
-   "clv": null,
+   "closing_price": 128,
+   "clv": -0.452,
    "commence": "2026-11-28T18:00:00Z",
    "edge": 12.728,
    "ev": 0.28637,
    "event": null,
-   "final": null,
+   "final": "35-31",
    "first_seen": "2026-11-23T03:43:11+00:00",
    "group": "Sides",
    "history": [
@@ -182956,7 +182965,7 @@
    "player": null,
    "price": 125,
    "proj": null,
-   "result": null,
+   "result": "L",
    "selection": "home",
    "sport": "NCAAF",
    "stat_key": null,
@@ -182964,12 +182973,13 @@
   },
   {
    "away": "Kennesaw State Owls",
-   "clv": null,
+   "closing_price": -120,
+   "clv": 4.348,
    "commence": "2026-11-28T18:00:00Z",
    "edge": 14.419,
    "ev": 0.28838,
    "event": null,
-   "final": null,
+   "final": "35-31",
    "first_seen": "2026-11-23T03:43:11+00:00",
    "group": "Sides",
    "history": [
@@ -183045,7 +183055,7 @@
    "player": null,
    "price": 100,
    "proj": null,
-   "result": null,
+   "result": "L",
    "selection": "home",
    "sport": "NCAAF",
    "stat_key": null,
@@ -183214,6 +183224,11 @@
      "2026-11-28T16:26:37+00:00",
      245,
      -300
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     240,
+     -300
     ]
    ],
    "home": "Utah State Aggies",
@@ -183301,6 +183316,11 @@
     ],
     [
      "2026-11-28T16:26:37+00:00",
+     -120,
+     100
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
      -120,
      100
     ]
@@ -184460,6 +184480,11 @@
      "2026-11-28T16:26:37+00:00",
      285,
      -355
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     270,
+     -335
     ]
    ],
    "home": "Arizona Cardinals",
@@ -184539,6 +184564,11 @@
      "2026-11-28T16:26:37+00:00",
      190,
      -230
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     194,
+     -235
     ]
    ],
    "home": "Cleveland Browns",
@@ -184616,6 +184646,11 @@
     ],
     [
      "2026-11-28T16:26:37+00:00",
+     -105,
+     -115
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
      -105,
      -115
     ]
@@ -186925,6 +186960,16 @@
      "2026-11-27T17:41:35+00:00",
      102,
      -136
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -158,
+     118
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     102,
+     -136
     ]
    ],
    "home": "San Francisco 49ers",
@@ -187117,6 +187162,11 @@
     [
      "2026-11-28T16:26:37+00:00",
      420,
+     null
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     800,
      null
     ]
    ],
@@ -187341,6 +187391,11 @@
      "2026-11-28T16:26:37+00:00",
      -105,
      -115
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -110,
+     -110
     ]
    ],
    "home": "Indianapolis Colts",
@@ -187799,6 +187854,11 @@
      "2026-11-28T16:26:37+00:00",
      1600,
      null
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     1300,
+     null
     ]
    ],
    "home": "Cleveland Browns",
@@ -187886,6 +187946,11 @@
      "2026-11-28T16:26:37+00:00",
      360,
      null
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     350,
+     null
     ]
    ],
    "home": "Tampa Bay Buccaneers",
@@ -187944,6 +188009,11 @@
     [
      "2026-11-28T16:26:37+00:00",
      600,
+     null
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     650,
      null
     ]
    ],
@@ -188043,6 +188113,11 @@
      "2026-11-28T16:26:37+00:00",
      -114,
      -114
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -113,
+     -113
     ]
    ],
    "home": "Los Angeles Chargers",
@@ -188169,6 +188244,11 @@
      "2026-11-28T16:26:37+00:00",
      -114,
      -114
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -113,
+     -113
     ]
    ],
    "home": "Indianapolis Colts",
@@ -188336,6 +188416,16 @@
      "2026-11-28T16:26:37+00:00",
      -102,
      -130
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -102,
+     -130
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -154,
+     116
     ]
    ],
    "home": "Miami Dolphins",
@@ -188464,6 +188554,11 @@
      "2026-11-28T16:26:37+00:00",
      1300,
      null
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     1400,
+     null
     ]
    ],
    "home": "Miami Dolphins",
@@ -188581,6 +188676,16 @@
     [
      "2026-11-28T16:26:37+00:00",
      1100,
+     null
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     470,
+     null
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     1000,
      null
     ]
    ],
@@ -188730,6 +188835,11 @@
      "2026-11-28T16:26:37+00:00",
      -114,
      -114
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -113,
+     -113
     ]
    ],
    "home": "Houston Texans",
@@ -188789,6 +188899,11 @@
      "2026-11-28T16:26:37+00:00",
      148,
      -200
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     148,
+     -200
     ]
    ],
    "home": "Tampa Bay Buccaneers",
@@ -188836,6 +188951,11 @@
     ],
     [
      "2026-11-28T16:26:37+00:00",
+     -114,
+     -114
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
      -114,
      -114
     ]
@@ -188996,6 +189116,11 @@
      "2026-11-28T16:26:37+00:00",
      220,
      null
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     900,
+     null
     ]
    ],
    "home": "Arizona Cardinals",
@@ -189065,6 +189190,16 @@
      "2026-11-28T16:26:37+00:00",
      -102,
      -130
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -102,
+     -130
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -114,
+     -114
     ]
    ],
    "home": "Minnesota Vikings",
@@ -189211,6 +189346,16 @@
      "2026-11-28T16:26:37+00:00",
      -114,
      -114
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -113,
+     -113
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -113,
+     -113
     ]
    ],
    "home": "Jacksonville Jaguars",
@@ -189300,6 +189445,11 @@
      "2026-11-28T16:26:37+00:00",
      -114,
      -114
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -113,
+     -113
     ]
    ],
    "home": "Cincinnati Bengals",
@@ -189369,6 +189519,16 @@
      "2026-11-28T16:26:37+00:00",
      124,
      -166
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -130,
+     -102
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -158,
+     118
     ]
    ],
    "home": "Cincinnati Bengals",
@@ -189428,6 +189588,16 @@
      "2026-11-28T16:26:37+00:00",
      -138,
      104
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -154,
+     116
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     110,
+     -146
     ]
    ],
    "home": "Arizona Cardinals",
@@ -189478,6 +189648,11 @@
      "2026-11-27T17:41:35+00:00",
      136,
      -162
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     146,
+     -174
     ]
    ],
    "home": "Tampa Bay Buccaneers",
@@ -190682,6 +190857,11 @@
      "2026-11-28T16:26:37+00:00",
      -114,
      -114
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -113,
+     -113
     ]
    ],
    "home": "Indianapolis Colts",
@@ -190958,6 +191138,11 @@
     ],
     [
      "2026-11-28T16:26:37+00:00",
+     900,
+     null
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
      900,
      null
     ]
@@ -191545,6 +191730,11 @@
      "2026-11-28T16:26:37+00:00",
      -245,
      200
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -260,
+     215
     ]
    ],
    "home": "Charlotte Hornets",
@@ -191584,6 +191774,11 @@
      "2026-11-28T16:26:37+00:00",
      -115,
      -105
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -112,
+     -108
     ]
    ],
    "home": "Houston Rockets",
@@ -192130,6 +192325,11 @@
      "2026-11-28T16:26:37+00:00",
      -500,
      385
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -450,
+     350
     ]
    ],
    "home": "San Francisco Dons",
@@ -192169,6 +192369,11 @@
      "2026-11-28T16:26:37+00:00",
      -285,
      235
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -265,
+     215
     ]
    ],
    "home": "Minnesota Golden Gophers",
@@ -192208,6 +192413,11 @@
      "2026-11-28T16:26:37+00:00",
      -120,
      -102
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -108,
+     -112
     ]
    ],
    "home": "Minnesota Golden Gophers",
@@ -192246,6 +192456,11 @@
     [
      "2026-11-28T16:26:37+00:00",
      -120,
+     -102
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -118,
      -102
     ]
    ],
@@ -192296,6 +192511,11 @@
      "2026-11-28T16:26:37+00:00",
      -102,
      -130
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     118,
+     -158
     ]
    ],
    "home": "Jacksonville Jaguars",
@@ -192545,6 +192765,16 @@
      "2026-11-28T16:26:37+00:00",
      -102,
      -130
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -115,
+     -111
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -146,
+     114
     ]
    ],
    "home": "Milwaukee Bucks",
@@ -192623,6 +192853,11 @@
      "2026-11-28T16:26:37+00:00",
      -104,
      -128
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -104,
+     -128
     ]
    ],
    "home": "Cleveland Browns",
@@ -192662,6 +192897,11 @@
      "2026-11-28T16:26:37+00:00",
      -112,
      -118
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -115,
+     -111
     ]
    ],
    "home": "Washington Wizards",
@@ -192702,6 +192942,11 @@
      "2026-11-28T16:26:37+00:00",
      -104,
      -112
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -104,
+     -112
     ]
    ],
    "home": "Los Angeles Rams",
@@ -192721,6 +192966,785 @@
    "stars": 3,
    "stat_key": null,
    "week": "Week of Nov 30"
+  },
+  {
+   "away": "Troy Trojans",
+   "clv": null,
+   "commence": "2026-11-28T20:02:29Z",
+   "edge": 14.304,
+   "ev": 0.26426,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Sides",
+   "history": [],
+   "home": "Arkansas State Red Wolves",
+   "id": "NCAAF|Troy Trojans @ Arkansas State Red Wolves|Spread|Arkansas State Red Wolves +2.5",
+   "lane": "value",
+   "line": 2.5,
+   "market": "Spread",
+   "other_price": -112,
+   "p": 0.684325,
+   "pick": "Arkansas State Red Wolves +2.5",
+   "player": null,
+   "price": -118,
+   "proj": null,
+   "result": null,
+   "selection": "home",
+   "sport": "NCAAF",
+   "stat_key": null,
+   "week": "Week of Nov 23"
+  },
+  {
+   "away": "Indiana Pacers",
+   "clv": null,
+   "commence": "2026-11-29T01:10:00Z",
+   "edge": 12.067,
+   "ev": 0.23037,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Sides",
+   "history": [
+    [
+     "2026-11-28T22:00:58+00:00",
+     -110,
+     -110
+    ]
+   ],
+   "home": "Chicago Bulls",
+   "id": "NBA|Indiana Pacers @ Chicago Bulls|Spread|Chicago Bulls +1.5",
+   "lane": "value",
+   "line": 1.5,
+   "market": "Spread",
+   "other_price": -110,
+   "p": 0.644481,
+   "pick": "Chicago Bulls +1.5",
+   "player": null,
+   "price": -110,
+   "proj": null,
+   "result": null,
+   "selection": "home",
+   "sport": "NBA",
+   "stat_key": null,
+   "week": "Week of Nov 23"
+  },
+  {
+   "away": "Northern Illinois Huskies",
+   "clv": null,
+   "commence": "2026-11-28T20:02:52Z",
+   "edge": 5.638,
+   "ev": 0.31008,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Sides",
+   "history": [],
+   "home": "Eastern Illinois Panthers",
+   "id": "NCAAB|Northern Illinois Huskies @ Eastern Illinois Panthers|Spread|Eastern Illinois Panthers +3.5",
+   "lane": "value",
+   "line": 3.5,
+   "market": "Spread",
+   "other_price": -800,
+   "p": 0.238197,
+   "pick": "Eastern Illinois Panthers +3.5",
+   "player": null,
+   "price": 450,
+   "proj": null,
+   "result": null,
+   "selection": "home",
+   "sport": "NCAAB",
+   "stat_key": null,
+   "week": "Week of Nov 23"
+  },
+  {
+   "away": "McNeese Cowboys",
+   "clv": null,
+   "commence": "2026-11-28T21:01:00Z",
+   "edge": 8.679,
+   "ev": 0.1546,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Sides",
+   "history": [],
+   "home": "Louisiana Ragin' Cajuns",
+   "id": "NCAAB|McNeese Cowboys @ Louisiana Ragin' Cajuns|Spread|McNeese Cowboys -10.5",
+   "lane": "value",
+   "line": -10.5,
+   "market": "Spread",
+   "other_price": -104,
+   "p": 0.648198,
+   "pick": "McNeese Cowboys -10.5",
+   "player": null,
+   "price": -128,
+   "proj": null,
+   "result": null,
+   "selection": "away",
+   "sport": "NCAAB",
+   "stat_key": null,
+   "week": "Week of Nov 23"
+  },
+  {
+   "away": "Creighton Bluejays",
+   "clv": null,
+   "commence": "2026-11-29T03:30:00Z",
+   "edge": 16.642,
+   "ev": 0.23434,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Sides",
+   "history": [
+    [
+     "2026-11-28T22:00:58+00:00",
+     -245,
+     202
+    ]
+   ],
+   "home": "Louisville Cardinals",
+   "id": "NCAAB|Creighton Bluejays @ Louisville Cardinals|Moneyline|Louisville Cardinals ML",
+   "lane": "value",
+   "line": null,
+   "market": "Moneyline",
+   "other_price": 202,
+   "p": 0.876564,
+   "pick": "Louisville Cardinals ML",
+   "player": null,
+   "price": -245,
+   "proj": null,
+   "result": null,
+   "selection": "home",
+   "sport": "NCAAB",
+   "stat_key": null,
+   "week": "Week of Nov 23"
+  },
+  {
+   "away": "Creighton Bluejays",
+   "clv": null,
+   "commence": "2026-11-29T03:30:00Z",
+   "edge": 18.181,
+   "ev": 0.33331,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Sides",
+   "history": [
+    [
+     "2026-11-28T22:00:58+00:00",
+     -120,
+     -102
+    ]
+   ],
+   "home": "Louisville Cardinals",
+   "id": "NCAAB|Creighton Bluejays @ Louisville Cardinals|Spread|Louisville Cardinals -5.5",
+   "lane": "value",
+   "line": -5.5,
+   "market": "Spread",
+   "other_price": -102,
+   "p": 0.72726,
+   "pick": "Louisville Cardinals -5.5",
+   "player": null,
+   "price": -120,
+   "proj": null,
+   "result": null,
+   "selection": "home",
+   "sport": "NCAAB",
+   "stat_key": null,
+   "week": "Week of Nov 23"
+  },
+  {
+   "away": "Davidson Wildcats",
+   "clv": null,
+   "commence": "2026-11-29T19:00:00Z",
+   "edge": 14.268,
+   "ev": 0.30533,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Sides",
+   "history": [
+    [
+     "2026-11-28T22:00:58+00:00",
+     114,
+     -134
+    ]
+   ],
+   "home": "Florida Atlantic Owls",
+   "id": "NCAAB|Davidson Wildcats @ Florida Atlantic Owls|Moneyline|Florida Atlantic Owls ML",
+   "lane": "value",
+   "line": null,
+   "market": "Moneyline",
+   "other_price": -134,
+   "p": 0.609966,
+   "pick": "Florida Atlantic Owls ML",
+   "player": null,
+   "price": 114,
+   "proj": null,
+   "result": null,
+   "selection": "home",
+   "sport": "NCAAB",
+   "stat_key": null,
+   "week": "Week of Nov 23"
+  },
+  {
+   "away": "Davidson Wildcats",
+   "clv": null,
+   "commence": "2026-11-29T19:00:00Z",
+   "edge": 16.951,
+   "ev": 0.3182,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Sides",
+   "history": [
+    [
+     "2026-11-28T22:00:58+00:00",
+     -114,
+     -106
+    ]
+   ],
+   "home": "Florida Atlantic Owls",
+   "id": "NCAAB|Davidson Wildcats @ Florida Atlantic Owls|Spread|Florida Atlantic Owls +2.5",
+   "lane": "value",
+   "line": 2.5,
+   "market": "Spread",
+   "other_price": -106,
+   "p": 0.702218,
+   "pick": "Florida Atlantic Owls +2.5",
+   "player": null,
+   "price": -114,
+   "proj": null,
+   "result": null,
+   "selection": "home",
+   "sport": "NCAAB",
+   "stat_key": null,
+   "week": "Week of Nov 23"
+  },
+  {
+   "away": "Quinnipiac Bobcats",
+   "clv": null,
+   "commence": "2026-11-29T19:00:00Z",
+   "edge": 8.386,
+   "ev": 0.10189,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Sides",
+   "history": [
+    [
+     "2026-11-28T22:00:58+00:00",
+     -465,
+     360
+    ]
+   ],
+   "home": "Yale Bulldogs",
+   "id": "NCAAB|Quinnipiac Bobcats @ Yale Bulldogs|Moneyline|Yale Bulldogs ML",
+   "lane": "value",
+   "line": null,
+   "market": "Moneyline",
+   "other_price": 360,
+   "p": 0.906865,
+   "pick": "Yale Bulldogs ML",
+   "player": null,
+   "price": -465,
+   "proj": null,
+   "result": null,
+   "selection": "home",
+   "sport": "NCAAB",
+   "stat_key": null,
+   "week": "Week of Nov 23"
+  },
+  {
+   "away": "Quinnipiac Bobcats",
+   "clv": null,
+   "commence": "2026-11-29T19:00:00Z",
+   "edge": 11.892,
+   "ev": 0.22703,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Sides",
+   "history": [
+    [
+     "2026-11-28T22:00:58+00:00",
+     -110,
+     -110
+    ]
+   ],
+   "home": "Yale Bulldogs",
+   "id": "NCAAB|Quinnipiac Bobcats @ Yale Bulldogs|Spread|Yale Bulldogs -9.5",
+   "lane": "value",
+   "line": -9.5,
+   "market": "Spread",
+   "other_price": -110,
+   "p": 0.642731,
+   "pick": "Yale Bulldogs -9.5",
+   "player": null,
+   "price": -110,
+   "proj": null,
+   "result": null,
+   "selection": "home",
+   "sport": "NCAAB",
+   "stat_key": null,
+   "week": "Week of Nov 23"
+  },
+  {
+   "away": "Eastern Washington Eagles",
+   "clv": null,
+   "commence": "2026-11-29T20:00:00Z",
+   "edge": 5.315,
+   "ev": 0.09745,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Sides",
+   "history": [
+    [
+     "2026-11-28T22:00:58+00:00",
+     -120,
+     -102
+    ]
+   ],
+   "home": "Wyoming Cowboys",
+   "id": "NCAAB|Eastern Washington Eagles @ Wyoming Cowboys|Spread|Wyoming Cowboys -12.5",
+   "lane": "value",
+   "line": -12.5,
+   "market": "Spread",
+   "other_price": -102,
+   "p": 0.598609,
+   "pick": "Wyoming Cowboys -12.5",
+   "player": null,
+   "price": -120,
+   "proj": null,
+   "result": null,
+   "selection": "home",
+   "sport": "NCAAB",
+   "stat_key": null,
+   "week": "Week of Nov 23"
+  },
+  {
+   "away": "Portland Pilots",
+   "clv": null,
+   "commence": "2026-11-29T21:00:00Z",
+   "edge": 14.947,
+   "ev": 0.28535,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Sides",
+   "history": [
+    [
+     "2026-11-28T22:00:58+00:00",
+     -110,
+     -110
+    ]
+   ],
+   "home": "Stanford Cardinal",
+   "id": "NCAAB|Portland Pilots @ Stanford Cardinal|Spread|Portland Pilots +16.5",
+   "lane": "value",
+   "line": 16.5,
+   "market": "Spread",
+   "other_price": -110,
+   "p": 0.673278,
+   "pick": "Portland Pilots +16.5",
+   "player": null,
+   "price": -110,
+   "proj": null,
+   "result": null,
+   "selection": "away",
+   "sport": "NCAAB",
+   "stat_key": null,
+   "week": "Week of Nov 23"
+  },
+  {
+   "away": "Philadelphia 76ers",
+   "clv": null,
+   "commence": "2026-11-29T01:40:00Z",
+   "edge": 19.34,
+   "ev": 0.32959,
+   "event": "c4b53c6aebbd7b81fd821526ad9503e8",
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Props",
+   "history": [
+    [
+     "2026-11-28T22:00:58+00:00",
+     -142,
+     112
+    ]
+   ],
+   "home": "Houston Rockets",
+   "id": "NBA|Philadelphia 76ers @ Houston Rockets|Assists|Kentavious Caldwell-Pope Under 2.5 assists",
+   "lane": "value",
+   "line": 2.5,
+   "market": "Assists",
+   "other_price": 112,
+   "p": 0.780173,
+   "pick": "Kentavious Caldwell-Pope Under 2.5 assists",
+   "player": "Kentavious Caldwell-Pope",
+   "price": -142,
+   "proj": 1.573,
+   "result": null,
+   "selection": "under",
+   "sport": "NBA",
+   "stat_key": "player_assists",
+   "week": "Week of Nov 23"
+  },
+  {
+   "away": "Philadelphia 76ers",
+   "clv": null,
+   "commence": "2026-11-29T01:40:00Z",
+   "edge": 19.108,
+   "ev": 0.32018,
+   "event": "c4b53c6aebbd7b81fd821526ad9503e8",
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Props",
+   "history": [
+    [
+     "2026-11-28T22:00:58+00:00",
+     -148,
+     116
+    ]
+   ],
+   "home": "Houston Rockets",
+   "id": "NBA|Philadelphia 76ers @ Houston Rockets|Rebounds|Anfernee Simons Under 2.5 rebounds",
+   "lane": "value",
+   "line": 2.5,
+   "market": "Rebounds",
+   "other_price": 116,
+   "p": 0.787851,
+   "pick": "Anfernee Simons Under 2.5 rebounds",
+   "player": "Anfernee Simons",
+   "price": -148,
+   "proj": 1.583,
+   "result": null,
+   "selection": "under",
+   "sport": "NBA",
+   "stat_key": "player_rebounds",
+   "week": "Week of Nov 23"
+  },
+  {
+   "away": "Indiana Pacers",
+   "clv": null,
+   "commence": "2026-11-29T01:10:00Z",
+   "edge": 19.042,
+   "ev": 0.3491,
+   "event": "1ef1f5b9c8c88c584772f64a0d9a9435",
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Props",
+   "history": [
+    [
+     "2026-11-28T22:00:58+00:00",
+     -120,
+     -106
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     100,
+     -128
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -111,
+     -115
+    ]
+   ],
+   "home": "Chicago Bulls",
+   "id": "NBA|Indiana Pacers @ Chicago Bulls|Points|Buddy Hield Under 14.5 points",
+   "lane": "value",
+   "line": 14.5,
+   "market": "Points",
+   "other_price": -106,
+   "p": 0.735873,
+   "pick": "Buddy Hield Under 14.5 points",
+   "player": "Buddy Hield",
+   "price": -120,
+   "proj": 10.927,
+   "result": null,
+   "selection": "under",
+   "sport": "NBA",
+   "stat_key": "player_points",
+   "week": "Week of Nov 23"
+  },
+  {
+   "away": "Philadelphia 76ers",
+   "clv": null,
+   "commence": "2026-11-29T01:40:00Z",
+   "edge": 18.819,
+   "ev": 0.33521,
+   "event": "c4b53c6aebbd7b81fd821526ad9503e8",
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Props",
+   "history": [
+    [
+     "2026-11-28T22:00:58+00:00",
+     -128,
+     100
+    ]
+   ],
+   "home": "Houston Rockets",
+   "id": "NBA|Philadelphia 76ers @ Houston Rockets|Points|VJ Edgecombe Under 17.5 points",
+   "lane": "value",
+   "line": 17.5,
+   "market": "Points",
+   "other_price": 100,
+   "p": 0.749591,
+   "pick": "VJ Edgecombe Under 17.5 points",
+   "player": "VJ Edgecombe",
+   "price": -128,
+   "proj": 14.239,
+   "result": null,
+   "selection": "under",
+   "sport": "NBA",
+   "stat_key": "player_points",
+   "week": "Week of Nov 23"
+  },
+  {
+   "away": "Brooklyn Nets",
+   "clv": null,
+   "commence": "2026-11-28T23:10:00Z",
+   "edge": 18.483,
+   "ev": 0.34555,
+   "event": "a05c295062d5e2b8e9fa633c2797880e",
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Props",
+   "history": [
+    [
+     "2026-11-28T22:00:58+00:00",
+     -115,
+     -111
+    ],
+    [
+     "2026-11-28T22:00:58+00:00",
+     -113,
+     -113
+    ]
+   ],
+   "home": "Charlotte Hornets",
+   "id": "NBA|Brooklyn Nets @ Charlotte Hornets|Pts+Reb+Ast|Coby White Under 24.5 pts+reb+ast",
+   "lane": "value",
+   "line": 24.5,
+   "market": "Pts+Reb+Ast",
+   "other_price": -111,
+   "p": 0.719714,
+   "pick": "Coby White Under 24.5 pts+reb+ast",
+   "player": "Coby White",
+   "price": -115,
+   "proj": 20.896,
+   "result": null,
+   "selection": "under",
+   "sport": "NBA",
+   "stat_key": "player_points_rebounds_assists",
+   "week": "Week of Nov 23"
+  },
+  {
+   "away": "Oklahoma City Thunder",
+   "clv": null,
+   "commence": "2026-11-29T01:10:00Z",
+   "edge": 18.069,
+   "ev": 0.3288,
+   "event": "638cefeed67cdd691e1686e024981563",
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Props",
+   "history": [
+    [
+     "2026-11-28T22:00:58+00:00",
+     -122,
+     -104
+    ]
+   ],
+   "home": "Milwaukee Bucks",
+   "id": "NBA|Oklahoma City Thunder @ Milwaukee Bucks|Points|Myles Turner Under 10.5 points",
+   "lane": "value",
+   "line": 10.5,
+   "market": "Points",
+   "other_price": -104,
+   "p": 0.730243,
+   "pick": "Myles Turner Under 10.5 points",
+   "player": "Myles Turner",
+   "price": -122,
+   "proj": 8.014,
+   "result": null,
+   "selection": "under",
+   "sport": "NBA",
+   "stat_key": "player_points",
+   "week": "Week of Nov 23"
+  },
+  {
+   "away": "Orlando Magic",
+   "clv": null,
+   "commence": "2026-11-28T22:10:00Z",
+   "edge": 17.82,
+   "ev": 0.33874,
+   "event": "2f2c60fafdc3fd106d71517a9de4f2b1",
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Props",
+   "history": [
+    [
+     "2026-11-28T22:00:58+00:00",
+     -111,
+     -115
+    ]
+   ],
+   "home": "Washington Wizards",
+   "id": "NBA|Orlando Magic @ Washington Wizards|Points|AJ Dybantsa Under 19.5 points",
+   "lane": "value",
+   "line": 19.5,
+   "market": "Points",
+   "other_price": -115,
+   "p": 0.704268,
+   "pick": "AJ Dybantsa Under 19.5 points",
+   "player": "AJ Dybantsa",
+   "price": -111,
+   "proj": 17.098,
+   "result": null,
+   "selection": "under",
+   "sport": "NBA",
+   "stat_key": "player_points",
+   "week": "Week of Nov 23"
+  },
+  {
+   "away": "Atlanta Falcons",
+   "clv": null,
+   "commence": "2026-11-29T18:00:00Z",
+   "edge": 17.778,
+   "ev": 0.33511,
+   "event": "6a05021bdb6bab24b9bb381ffff10f0c",
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Props",
+   "history": [
+    [
+     "2026-11-28T22:00:58+00:00",
+     -113,
+     -113
+    ]
+   ],
+   "home": "Minnesota Vikings",
+   "id": "NFL|Atlanta Falcons @ Minnesota Vikings|Receiving yards|Drake London Under 72.5 receiving yards",
+   "lane": "value",
+   "line": 72.5,
+   "market": "Receiving yards",
+   "other_price": -113,
+   "p": 0.708299,
+   "pick": "Drake London Under 72.5 receiving yards",
+   "player": "Drake London",
+   "price": -113,
+   "proj": 58.274,
+   "result": null,
+   "selection": "under",
+   "sport": "NFL",
+   "stat_key": "player_reception_yds",
+   "week": "Week of Nov 23"
+  },
+  {
+   "away": "Baltimore Ravens",
+   "clv": null,
+   "commence": "2026-11-29T18:00:00Z",
+   "edge": 13.659,
+   "ev": 0.32235,
+   "event": "60d0c074801985c1062795362a24200e",
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Props",
+   "history": [
+    [
+     "2026-11-28T22:00:58+00:00",
+     136,
+     -182
+    ]
+   ],
+   "home": "Houston Texans",
+   "id": "NFL|Baltimore Ravens @ Houston Texans|Receptions|Josh Cuevas Over 1.5 receptions",
+   "lane": "value",
+   "line": 1.5,
+   "market": "Receptions",
+   "other_price": -182,
+   "p": 0.560319,
+   "pick": "Josh Cuevas Over 1.5 receptions",
+   "player": "Josh Cuevas",
+   "price": 136,
+   "proj": 1.879,
+   "result": null,
+   "selection": "over",
+   "sport": "NFL",
+   "stat_key": "player_receptions",
+   "week": "Week of Nov 23"
+  },
+  {
+   "away": "Las Vegas Raiders",
+   "clv": null,
+   "commence": "2026-11-30T01:20:00Z",
+   "edge": 11.948,
+   "ev": 0.22429,
+   "event": "eaa993c3d62d6b5aeb6142cdd7862fd5",
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Props",
+   "history": [
+    [
+     "2026-11-28T22:00:58+00:00",
+     -114,
+     -114
+    ]
+   ],
+   "home": "Cleveland Browns",
+   "id": "NFL|Las Vegas Raiders @ Cleveland Browns|Receiving yards|KC Concepcion Under 51.5 receiving yards",
+   "lane": "value",
+   "line": 51.5,
+   "market": "Receiving yards",
+   "other_price": -114,
+   "p": 0.652191,
+   "pick": "KC Concepcion Under 51.5 receiving yards",
+   "player": "KC Concepcion",
+   "price": -114,
+   "proj": 47.382,
+   "result": null,
+   "selection": "under",
+   "sport": "NFL",
+   "stat_key": "player_reception_yds",
+   "week": "Week of Nov 30"
+  },
+  {
+   "away": "Brooklyn Nets",
+   "clv": null,
+   "commence": "2026-11-28T23:10:00Z",
+   "edge": 10.961,
+   "ev": 0.21708,
+   "event": "a05c295062d5e2b8e9fa633c2797880e",
+   "final": null,
+   "first_seen": "2026-11-28T22:00:58+00:00",
+   "group": "Props",
+   "history": [
+    [
+     "2026-11-28T22:00:58+00:00",
+     -102,
+     -125
+    ]
+   ],
+   "home": "Charlotte Hornets",
+   "id": "NBA|Brooklyn Nets @ Charlotte Hornets|Points|Michael Porter Jr. Under 18.5 points",
+   "lane": "value",
+   "line": 18.5,
+   "market": "Points",
+   "other_price": -125,
+   "p": 0.614564,
+   "pick": "Michael Porter Jr. Under 18.5 points",
+   "player": "Michael Porter Jr.",
+   "price": -102,
+   "proj": 17.377,
+   "result": null,
+   "selection": "under",
+   "sport": "NBA",
+   "stat_key": "player_points",
+   "week": "Week of Nov 23"
   }
  ],
  "prop_regrade_v1": true
