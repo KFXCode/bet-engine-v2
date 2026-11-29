@@ -57833,7 +57833,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T17:30:12+00:00",
   "clvPct": 25.1,
-  "closed": false
+  "closed": true
  },
  {
   "key": "9e203cbbc6d37b7b0d9c08cb89fe0b28|player_threes|Noah Clowney|1.5|Noah Clowney Over 1.5|None",
@@ -57929,10 +57929,10 @@
   "price": 150,
   "fairPctAtFlag": 43.4,
   "evPctAtFlag": 8.38,
-  "closeFairPct": 52.8,
+  "closeFairPct": 52.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T17:30:12+00:00",
-  "clvPct": 32.0,
+  "closeSeenAt": "2026-11-29T18:35:16+00:00",
+  "clvPct": 30.5,
   "closed": false
  },
  {
@@ -58208,7 +58208,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T17:30:12+00:00",
   "clvPct": 7.54,
-  "closed": false
+  "closed": true
  },
  {
   "key": "98353c12132a5d3a705bf618d7439389|h2h|Louisiana Tech Bulldogs|None",
@@ -58833,7 +58833,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T17:30:12+00:00",
   "clvPct": 21.52,
-  "closed": false
+  "closed": true
  },
  {
   "key": "5776ea69234899f887fb70d43c382fb8|h2h|Siena Saints|None",
@@ -59454,10 +59454,10 @@
   "price": 410,
   "fairPctAtFlag": 20.6,
   "evPctAtFlag": 4.96,
-  "closeFairPct": 20.4,
+  "closeFairPct": 20.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T17:30:12+00:00",
-  "clvPct": 4.04,
+  "closeSeenAt": "2026-11-29T18:35:16+00:00",
+  "clvPct": 3.02,
   "closed": false
  },
  {
@@ -59481,7 +59481,7 @@
   "evPctAtFlag": 7.44,
   "closeFairPct": 31.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T17:30:12+00:00",
+  "closeSeenAt": "2026-11-29T18:35:16+00:00",
   "clvPct": 4.54,
   "closed": false
  },
@@ -59506,7 +59506,7 @@
   "evPctAtFlag": 4.27,
   "closeFairPct": 12.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T17:30:12+00:00",
+  "closeSeenAt": "2026-11-29T18:35:16+00:00",
   "clvPct": 4.55,
   "closed": false
  },
@@ -59529,10 +59529,10 @@
   "price": 750,
   "fairPctAtFlag": 12.7,
   "evPctAtFlag": 7.7,
-  "closeFairPct": 12.7,
+  "closeFairPct": 12.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T17:30:12+00:00",
-  "clvPct": 7.95,
+  "closeSeenAt": "2026-11-29T18:35:16+00:00",
+  "clvPct": 6.25,
   "closed": false
  },
  {
@@ -59558,7 +59558,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T17:30:12+00:00",
   "clvPct": 6.04,
-  "closed": false
+  "closed": true
  },
  {
   "key": "e9da808e36e1b7475698a57465ad4519|player_receptions|Cam Skattebo|2.5|Cam Skattebo Over 2.5|None",
@@ -59583,7 +59583,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T17:30:12+00:00",
   "clvPct": 7.64,
-  "closed": false
+  "closed": true
  },
  {
   "key": "81a8fee5b649a3ad5ad59e9528f2f376|player_receptions|Jakobi Meyers|4.5|Jakobi Meyers Under 4.5|None",
@@ -59608,6 +59608,31 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T17:30:12+00:00",
   "clvPct": 4.54,
+  "closed": true
+ },
+ {
+  "key": "91f432a44181d0d106b6f6abf6037b94|h2h|NJIT Highlanders|None",
+  "eventId": "91f432a44181d0d106b6f6abf6037b94",
+  "sport": "NCAAB",
+  "game": "NJIT Highlanders at Sacred Heart Pioneers",
+  "time": "2026-11-29T19:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "NJIT Highlanders",
+  "line": null,
+  "team": "NJIT Highlanders",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-11-29T18:35:16+00:00",
+  "price": 255,
+  "fairPctAtFlag": 29.8,
+  "evPctAtFlag": 5.82,
+  "closeFairPct": 29.8,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-11-29T18:35:16+00:00",
+  "clvPct": 5.79,
   "closed": false
  }
 ]
