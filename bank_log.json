@@ -57931,7 +57931,7 @@
   "evPctAtFlag": 8.38,
   "closeFairPct": 52.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T19:52:09+00:00",
+  "closeSeenAt": "2026-11-29T20:35:11+00:00",
   "clvPct": 30.5,
   "closed": false
  },
@@ -59481,7 +59481,7 @@
   "evPctAtFlag": 7.44,
   "closeFairPct": 31.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T19:52:09+00:00",
+  "closeSeenAt": "2026-11-29T20:35:11+00:00",
   "clvPct": 4.54,
   "closed": false
  },
@@ -59508,7 +59508,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T19:52:09+00:00",
   "clvPct": 4.55,
-  "closed": false
+  "closed": true
  },
  {
   "key": "ebcbfe7255c2183f8f197f3e0c7bdd16|h2h|Morehead St Eagles|None",
@@ -59529,10 +59529,10 @@
   "price": 750,
   "fairPctAtFlag": 12.7,
   "evPctAtFlag": 7.7,
-  "closeFairPct": 12.4,
+  "closeFairPct": 12.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T19:52:09+00:00",
-  "clvPct": 5.4,
+  "closeSeenAt": "2026-11-29T20:35:11+00:00",
+  "clvPct": 2.85,
   "closed": false
  },
  {
@@ -59658,7 +59658,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T19:52:09+00:00",
   "clvPct": 7.0,
-  "closed": false
+  "closed": true
  },
  {
   "key": "ebe57bacdd38a77e9b672e58528b0fce|player_threes|Julian Champagnie|2.5|Julian Champagnie Under 2.5|None",
@@ -59681,7 +59681,7 @@
   "evPctAtFlag": 9.35,
   "closeFairPct": 55.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T19:52:09+00:00",
+  "closeSeenAt": "2026-11-29T20:35:11+00:00",
   "clvPct": 9.38,
   "closed": false
  },
@@ -59706,7 +59706,7 @@
   "evPctAtFlag": 4.54,
   "closeFairPct": 52.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T19:52:09+00:00",
+  "closeSeenAt": "2026-11-29T20:35:11+00:00",
   "clvPct": 4.6,
   "closed": false
  },
@@ -59731,7 +59731,7 @@
   "evPctAtFlag": 4.08,
   "closeFairPct": 42.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T19:52:09+00:00",
+  "closeSeenAt": "2026-11-29T20:35:11+00:00",
   "clvPct": 4.13,
   "closed": false
  },
@@ -59756,7 +59756,7 @@
   "evPctAtFlag": 6.27,
   "closeFairPct": 50.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T19:52:09+00:00",
+  "closeSeenAt": "2026-11-29T20:35:11+00:00",
   "clvPct": 6.26,
   "closed": false
  },
@@ -59779,10 +59779,60 @@
   "price": 320,
   "fairPctAtFlag": 25.0,
   "evPctAtFlag": 4.99,
-  "closeFairPct": 25.0,
+  "closeFairPct": 24.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T19:52:09+00:00",
-  "clvPct": 5.0,
+  "closeSeenAt": "2026-11-29T20:35:11+00:00",
+  "clvPct": 3.32,
+  "closed": false
+ },
+ {
+  "key": "b50b4b6fc34355bb725646e8c72864ba|h2h|Hampton Pirates|None",
+  "eventId": "b50b4b6fc34355bb725646e8c72864ba",
+  "sport": "NCAAB",
+  "game": "Hampton Pirates at American Eagles",
+  "time": "2026-11-29T21:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Hampton Pirates",
+  "line": null,
+  "team": "Hampton Pirates",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-11-29T20:35:11+00:00",
+  "price": 310,
+  "fairPctAtFlag": 25.5,
+  "evPctAtFlag": 4.72,
+  "closeFairPct": 25.5,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-11-29T20:35:11+00:00",
+  "clvPct": 4.55,
+  "closed": false
+ },
+ {
+  "key": "0bbc7d3691b970ab8f64500e6a2a9e9a|h2h|Portland Pilots|None",
+  "eventId": "0bbc7d3691b970ab8f64500e6a2a9e9a",
+  "sport": "NCAAB",
+  "game": "Portland Pilots at Stanford Cardinal",
+  "time": "2026-11-29T21:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Portland Pilots",
+  "line": null,
+  "team": "Portland Pilots",
+  "point": null,
+  "book": "fanatics",
+  "bookName": "Fanatics",
+  "flaggedAt": "2026-11-29T20:35:11+00:00",
+  "price": 1200,
+  "fairPctAtFlag": 8.2,
+  "evPctAtFlag": 6.92,
+  "closeFairPct": 8.2,
+  "closeSource": "LowVig",
+  "closeSeenAt": "2026-11-29T20:35:11+00:00",
+  "clvPct": 6.6,
   "closed": false
  }
 ]
