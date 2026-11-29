@@ -160,10 +160,10 @@
   }
  },
  "diagnostics": [
-  "NFL player logs: cache already current (6800 player-games, looked back 21 days)",
-  "NBA player logs: cache already current (13927 player-games, looked back 21 days)"
+  "NBA player logs: cache already current (13927 player-games, looked back 21 days)",
+  "NFL player logs: cache already current (6800 player-games, looked back 21 days)"
  ],
- "generated_at": "2026-11-29T10:56:25+00:00",
+ "generated_at": "2026-11-29T16:33:45+00:00",
  "graded_through": "Week of Nov 23",
  "groups": {
   "Cosmic": {
