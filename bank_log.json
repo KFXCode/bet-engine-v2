@@ -57831,7 +57831,7 @@
   "evPctAtFlag": 4.78,
   "closeFairPct": 12.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T00:35:19+00:00",
+  "closeSeenAt": "2026-11-29T01:35:13+00:00",
   "clvPct": 11.6,
   "closed": false
  },
@@ -57931,7 +57931,7 @@
   "evPctAtFlag": 8.38,
   "closeFairPct": 52.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T00:35:19+00:00",
+  "closeSeenAt": "2026-11-29T01:35:13+00:00",
   "clvPct": 31.5,
   "closed": false
  },
@@ -58206,7 +58206,7 @@
   "evPctAtFlag": 4.61,
   "closeFairPct": 27.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T00:35:19+00:00",
+  "closeSeenAt": "2026-11-29T01:35:13+00:00",
   "clvPct": 4.5,
   "closed": false
  },
@@ -58831,7 +58831,7 @@
   "evPctAtFlag": 5.17,
   "closeFairPct": 19.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T00:35:19+00:00",
+  "closeSeenAt": "2026-11-29T01:35:13+00:00",
   "clvPct": 7.52,
   "closed": false
  },
@@ -59006,7 +59006,7 @@
   "evPctAtFlag": 4.94,
   "closeFairPct": 32.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T00:35:19+00:00",
+  "closeSeenAt": "2026-11-29T01:35:13+00:00",
   "clvPct": -8.44,
   "closed": false
  },
@@ -59104,10 +59104,10 @@
   "price": 450,
   "fairPctAtFlag": 19.1,
   "evPctAtFlag": 5.15,
-  "closeFairPct": 17.4,
+  "closeFairPct": 18.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T00:35:19+00:00",
-  "clvPct": -4.3,
+  "closeSeenAt": "2026-11-29T01:35:13+00:00",
+  "clvPct": -0.45,
   "closed": false
  },
  {
@@ -59258,7 +59258,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T00:35:19+00:00",
   "clvPct": 5.6,
-  "closed": false
+  "closed": true
  },
  {
   "key": "2f2c60fafdc3fd106d71517a9de4f2b1|player_assists|Kyshawn George|4.5|Kyshawn George Over 4.5|None",
@@ -59333,7 +59333,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T00:35:19+00:00",
   "clvPct": 3.92,
-  "closed": false
+  "closed": true
  },
  {
   "key": "0621e218a662075859e747c4fa500e6b|h2h|Morehead St Eagles|None",
@@ -59383,7 +59383,7 @@
   "closeSource": "BetOnline",
   "closeSeenAt": "2026-11-29T00:35:19+00:00",
   "clvPct": 4.94,
-  "closed": false
+  "closed": true
  },
  {
   "key": "c4b53c6aebbd7b81fd821526ad9503e8|player_threes|Anfernee Simons|2.5|Anfernee Simons Under 2.5|None",
@@ -59406,7 +59406,7 @@
   "evPctAtFlag": 6.74,
   "closeFairPct": 42.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T00:35:19+00:00",
+  "closeSeenAt": "2026-11-29T01:35:13+00:00",
   "clvPct": -0.12,
   "closed": false
  },
@@ -59433,6 +59433,6 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T00:35:19+00:00",
   "clvPct": 5.27,
-  "closed": false
+  "closed": true
  }
 ]
