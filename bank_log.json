@@ -57008,7 +57008,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-28T23:45:12+00:00",
   "clvPct": 5.45,
-  "closed": false
+  "closed": true
  },
  {
   "key": "a5184238c27b9c3bfca29220f9d5d14a|player_points|Scottie Barnes|23.5|Scottie Barnes Over 23.5|None",
@@ -57831,7 +57831,7 @@
   "evPctAtFlag": 4.78,
   "closeFairPct": 12.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-28T23:45:12+00:00",
+  "closeSeenAt": "2026-11-29T00:35:19+00:00",
   "clvPct": 11.6,
   "closed": false
  },
@@ -57931,7 +57931,7 @@
   "evPctAtFlag": 8.38,
   "closeFairPct": 52.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-28T23:45:12+00:00",
+  "closeSeenAt": "2026-11-29T00:35:19+00:00",
   "clvPct": 31.5,
   "closed": false
  },
@@ -58206,7 +58206,7 @@
   "evPctAtFlag": 4.61,
   "closeFairPct": 27.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-28T23:45:12+00:00",
+  "closeSeenAt": "2026-11-29T00:35:19+00:00",
   "clvPct": 4.5,
   "closed": false
  },
@@ -58831,7 +58831,7 @@
   "evPctAtFlag": 5.17,
   "closeFairPct": 19.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-28T23:45:12+00:00",
+  "closeSeenAt": "2026-11-29T00:35:19+00:00",
   "clvPct": 7.52,
   "closed": false
  },
@@ -58983,7 +58983,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-28T23:45:12+00:00",
   "clvPct": -4.03,
-  "closed": false
+  "closed": true
  },
  {
   "key": "c12532f69cb63c9a2e000c7d4d4575b6|h2h|Creighton Bluejays|None",
@@ -59006,7 +59006,7 @@
   "evPctAtFlag": 4.94,
   "closeFairPct": 32.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-28T23:45:12+00:00",
+  "closeSeenAt": "2026-11-29T00:35:19+00:00",
   "clvPct": -8.44,
   "closed": false
  },
@@ -59104,10 +59104,10 @@
   "price": 450,
   "fairPctAtFlag": 19.1,
   "evPctAtFlag": 5.15,
-  "closeFairPct": 17.5,
+  "closeFairPct": 17.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-28T23:45:12+00:00",
-  "clvPct": -3.75,
+  "closeSeenAt": "2026-11-29T00:35:19+00:00",
+  "clvPct": -4.3,
   "closed": false
  },
  {
@@ -59254,10 +59254,10 @@
   "price": 500,
   "fairPctAtFlag": 17.5,
   "evPctAtFlag": 5.22,
-  "closeFairPct": 17.7,
+  "closeFairPct": 17.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-28T23:45:12+00:00",
-  "clvPct": 6.2,
+  "closeSeenAt": "2026-11-29T00:35:19+00:00",
+  "clvPct": 5.6,
   "closed": false
  },
  {
@@ -59331,7 +59331,7 @@
   "evPctAtFlag": 4.56,
   "closeFairPct": 59.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-28T23:45:12+00:00",
+  "closeSeenAt": "2026-11-29T00:35:19+00:00",
   "clvPct": 3.92,
   "closed": false
  },
@@ -59358,7 +59358,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-28T23:45:12+00:00",
   "clvPct": -5.76,
-  "closed": false
+  "closed": true
  },
  {
   "key": "638cefeed67cdd691e1686e024981563|player_assists|Ryan Rollins|5.5|Ryan Rollins Over 5.5|None",
@@ -59381,7 +59381,7 @@
   "evPctAtFlag": 5.02,
   "closeFairPct": 47.7,
   "closeSource": "BetOnline",
-  "closeSeenAt": "2026-11-28T23:45:12+00:00",
+  "closeSeenAt": "2026-11-29T00:35:19+00:00",
   "clvPct": 4.94,
   "closed": false
  },
@@ -59404,10 +59404,35 @@
   "price": 135,
   "fairPctAtFlag": 45.4,
   "evPctAtFlag": 6.74,
-  "closeFairPct": 45.4,
+  "closeFairPct": 42.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-28T23:45:12+00:00",
-  "clvPct": 6.69,
+  "closeSeenAt": "2026-11-29T00:35:19+00:00",
+  "clvPct": -0.12,
+  "closed": false
+ },
+ {
+  "key": "638cefeed67cdd691e1686e024981563|player_threes|Ryan Rollins|1.5|Ryan Rollins Over 1.5|None",
+  "eventId": "638cefeed67cdd691e1686e024981563",
+  "sport": "NBA",
+  "game": "Oklahoma City Thunder at Milwaukee Bucks",
+  "time": "2026-11-29T01:10:00Z",
+  "market": "Threes made",
+  "marketKey": "player_threes",
+  "player": "Ryan Rollins",
+  "name": "Over",
+  "line": 1.5,
+  "team": "Ryan Rollins Over 1.5",
+  "point": null,
+  "book": "draftkings",
+  "bookName": "DraftKings",
+  "flaggedAt": "2026-11-29T00:35:19+00:00",
+  "price": -119,
+  "fairPctAtFlag": 57.2,
+  "evPctAtFlag": 5.22,
+  "closeFairPct": 57.2,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-11-29T00:35:19+00:00",
+  "clvPct": 5.27,
   "closed": false
  }
 ]
