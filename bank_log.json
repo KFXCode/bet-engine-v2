@@ -59481,7 +59481,7 @@
   "evPctAtFlag": 7.44,
   "closeFairPct": 30.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T22:50:09+00:00",
+  "closeSeenAt": "2026-11-29T23:10:09+00:00",
   "clvPct": 3.21,
   "closed": false
  },
@@ -59781,7 +59781,7 @@
   "evPctAtFlag": 4.99,
   "closeFairPct": 23.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T22:50:09+00:00",
+  "closeSeenAt": "2026-11-29T23:10:09+00:00",
   "clvPct": -0.04,
   "closed": false
  },
@@ -59858,7 +59858,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T22:50:09+00:00",
   "clvPct": 7.88,
-  "closed": false
+  "closed": true
  },
  {
   "key": "9e8c8437d6a8b9db51a082a9005f28a1|player_threes|OG Anunoby|1.5|OG Anunoby Under 1.5|None",
@@ -59883,7 +59883,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T22:50:09+00:00",
   "clvPct": 5.77,
-  "closed": false
+  "closed": true
  },
  {
   "key": "f66a6f648547af78d03e6650d6d7ccc6|player_assists|Nikola Jokic|8.5|Nikola Jokic Over 8.5|None",
@@ -59908,7 +59908,7 @@
   "closeSource": "BetOnline",
   "closeSeenAt": "2026-11-29T22:50:09+00:00",
   "clvPct": 8.64,
-  "closed": false
+  "closed": true
  },
  {
   "key": "5aeadcadff3284becae4c7279bd252ec|player_assists|Toumani Camara|1.5|Toumani Camara Over 1.5|None",
@@ -59933,7 +59933,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T22:50:09+00:00",
   "clvPct": 5.82,
-  "closed": false
+  "closed": true
  },
  {
   "key": "5aeadcadff3284becae4c7279bd252ec|player_threes|Herb Jones|1.5|Herb Jones Over 1.5|None",
@@ -59958,7 +59958,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T22:50:09+00:00",
   "clvPct": 6.15,
-  "closed": false
+  "closed": true
  },
  {
   "key": "7410d74e93358cbc8124db3fb9af2e53|player_assists|Daniss Jenkins|6.5|Daniss Jenkins Under 6.5|None",
@@ -59983,7 +59983,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T22:50:09+00:00",
   "clvPct": 5.48,
-  "closed": false
+  "closed": true
  },
  {
   "key": "7410d74e93358cbc8124db3fb9af2e53|player_points|Isaiah Joe|15.5|Isaiah Joe Under 15.5|None",
@@ -60008,6 +60008,6 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T22:50:09+00:00",
   "clvPct": 7.02,
-  "closed": false
+  "closed": true
  }
 ]
