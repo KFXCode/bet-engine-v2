@@ -57831,7 +57831,7 @@
   "evPctAtFlag": 4.78,
   "closeFairPct": 12.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T01:35:13+00:00",
+  "closeSeenAt": "2026-11-29T03:57:16+00:00",
   "clvPct": 11.6,
   "closed": false
  },
@@ -57931,7 +57931,7 @@
   "evPctAtFlag": 8.38,
   "closeFairPct": 52.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T01:35:13+00:00",
+  "closeSeenAt": "2026-11-29T03:57:16+00:00",
   "clvPct": 31.5,
   "closed": false
  },
@@ -58206,7 +58206,7 @@
   "evPctAtFlag": 4.61,
   "closeFairPct": 27.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T01:35:13+00:00",
+  "closeSeenAt": "2026-11-29T03:57:16+00:00",
   "clvPct": 4.5,
   "closed": false
  },
@@ -58831,7 +58831,7 @@
   "evPctAtFlag": 5.17,
   "closeFairPct": 19.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T01:35:13+00:00",
+  "closeSeenAt": "2026-11-29T03:57:16+00:00",
   "clvPct": 7.52,
   "closed": false
  },
@@ -59008,7 +59008,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T01:35:13+00:00",
   "clvPct": -8.44,
-  "closed": false
+  "closed": true
  },
  {
   "key": "8b06f4d875045427bb05d25baca8f79a|h2h|Chicago St Cougars|None",
@@ -59108,7 +59108,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T01:35:13+00:00",
   "clvPct": -0.45,
-  "closed": false
+  "closed": true
  },
  {
   "key": "c235850d80a527345cb2cb0170ddd871|h2h|Buffalo Bulls|None",
@@ -59408,7 +59408,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T01:35:13+00:00",
   "clvPct": -0.12,
-  "closed": false
+  "closed": true
  },
  {
   "key": "638cefeed67cdd691e1686e024981563|player_threes|Ryan Rollins|1.5|Ryan Rollins Over 1.5|None",
