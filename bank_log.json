@@ -57933,7 +57933,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T20:35:11+00:00",
   "clvPct": 30.5,
-  "closed": false
+  "closed": true
  },
  {
   "key": "f08629281f1510f47d91cc408f86a2a8|player_threes|Donovan Mitchell|2.5|Donovan Mitchell Over 2.5|None",
@@ -59479,10 +59479,10 @@
   "price": 234,
   "fairPctAtFlag": 32.2,
   "evPctAtFlag": 7.44,
-  "closeFairPct": 31.3,
+  "closeFairPct": 30.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T20:35:11+00:00",
-  "clvPct": 4.54,
+  "closeSeenAt": "2026-11-29T22:38:10+00:00",
+  "clvPct": 3.21,
   "closed": false
  },
  {
@@ -59533,7 +59533,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T20:35:11+00:00",
   "clvPct": 2.85,
-  "closed": false
+  "closed": true
  },
  {
   "key": "56b433db7a6487f4c917073e0c29b8f7|h2h|Dartmouth Big Green|None",
@@ -59683,7 +59683,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T20:35:11+00:00",
   "clvPct": 9.38,
-  "closed": false
+  "closed": true
  },
  {
   "key": "69a1dbe9de3d3212c3a7a55be5d204ab|player_receptions|Harrison Wallace III|2.5|Harrison Wallace III Under 2.5|None",
@@ -59708,7 +59708,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T20:35:11+00:00",
   "clvPct": 4.6,
-  "closed": false
+  "closed": true
  },
  {
   "key": "74d9e88c1fd92a4ac2080638ff6609f8|player_threes|Collin Gillespie|2.5|Collin Gillespie Over 2.5|None",
@@ -59733,7 +59733,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T20:35:11+00:00",
   "clvPct": 4.13,
-  "closed": false
+  "closed": true
  },
  {
   "key": "74d9e88c1fd92a4ac2080638ff6609f8|player_threes|Jalen Green|1.5|Jalen Green Over 1.5|None",
@@ -59758,7 +59758,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T20:35:11+00:00",
   "clvPct": 6.26,
-  "closed": false
+  "closed": true
  },
  {
   "key": "99e180a053ac5458a110ad902fa0dd6e|h2h|Sacramento Kings|None",
@@ -59779,10 +59779,10 @@
   "price": 320,
   "fairPctAtFlag": 25.0,
   "evPctAtFlag": 4.99,
-  "closeFairPct": 24.6,
+  "closeFairPct": 23.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-29T20:35:11+00:00",
-  "clvPct": 3.32,
+  "closeSeenAt": "2026-11-29T22:38:10+00:00",
+  "clvPct": -0.04,
   "closed": false
  },
  {
@@ -59808,7 +59808,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-29T20:35:11+00:00",
   "clvPct": 4.55,
-  "closed": false
+  "closed": true
  },
  {
   "key": "0bbc7d3691b970ab8f64500e6a2a9e9a|h2h|Portland Pilots|None",
@@ -59833,6 +59833,31 @@
   "closeSource": "LowVig",
   "closeSeenAt": "2026-11-29T20:35:11+00:00",
   "clvPct": 6.6,
+  "closed": true
+ },
+ {
+  "key": "5aeadcadff3284becae4c7279bd252ec|h2h|New Orleans Pelicans|None",
+  "eventId": "5aeadcadff3284becae4c7279bd252ec",
+  "sport": "NBA",
+  "game": "New Orleans Pelicans at Portland Trail Blazers",
+  "time": "2026-11-29T23:10:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "New Orleans Pelicans",
+  "line": null,
+  "team": "New Orleans Pelicans",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-11-29T22:38:10+00:00",
+  "price": 480,
+  "fairPctAtFlag": 18.6,
+  "evPctAtFlag": 8.1,
+  "closeFairPct": 18.6,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-11-29T22:38:10+00:00",
+  "clvPct": 7.88,
   "closed": false
  }
 ]
