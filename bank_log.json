@@ -60009,5 +60009,30 @@
   "closeSeenAt": "2026-11-29T22:50:09+00:00",
   "clvPct": 7.02,
   "closed": true
+ },
+ {
+  "key": "9a55467e1cd6310ae2af20d8154612e1|h2h|Miami Dolphins|None",
+  "eventId": "9a55467e1cd6310ae2af20d8154612e1",
+  "sport": "NFL",
+  "game": "Miami Dolphins at Denver Broncos",
+  "time": "2026-12-06T18:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Miami Dolphins",
+  "line": null,
+  "team": "Miami Dolphins",
+  "point": null,
+  "book": "fanduel",
+  "bookName": "FanDuel",
+  "flaggedAt": "2026-11-30T04:08:33+00:00",
+  "price": 870,
+  "fairPctAtFlag": 11.0,
+  "evPctAtFlag": 6.9,
+  "closeFairPct": 11.0,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-11-30T04:08:33+00:00",
+  "clvPct": 6.7,
+  "closed": false
  }
 ]
