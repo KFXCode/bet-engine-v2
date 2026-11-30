@@ -60031,7 +60031,7 @@
   "evPctAtFlag": 6.9,
   "closeFairPct": 11.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-30T18:35:12+00:00",
+  "closeSeenAt": "2026-11-30T20:35:10+00:00",
   "clvPct": 8.64,
   "closed": false
  },
@@ -60056,7 +60056,7 @@
   "evPctAtFlag": 8.6,
   "closeFairPct": 11.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-30T18:35:12+00:00",
+  "closeSeenAt": "2026-11-30T20:35:10+00:00",
   "clvPct": 2.6,
   "closed": false
  },
@@ -60079,10 +60079,10 @@
   "price": 460,
   "fairPctAtFlag": 18.6,
   "evPctAtFlag": 4.34,
-  "closeFairPct": 18.6,
+  "closeFairPct": 17.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-30T18:35:12+00:00",
-  "clvPct": 4.16,
+  "closeSeenAt": "2026-11-30T20:35:10+00:00",
+  "clvPct": -3.12,
   "closed": false
  },
  {
@@ -60106,8 +60106,33 @@
   "evPctAtFlag": 4.72,
   "closeFairPct": 27.6,
   "closeSource": "LowVig",
-  "closeSeenAt": "2026-11-30T18:35:12+00:00",
+  "closeSeenAt": "2026-11-30T20:35:10+00:00",
   "clvPct": 4.88,
+  "closed": false
+ },
+ {
+  "key": "d8b63220581133b0c2e5100de69a08dd|h2h|Lindenwood Lions|None",
+  "eventId": "d8b63220581133b0c2e5100de69a08dd",
+  "sport": "NCAAB",
+  "game": "Lindenwood Lions at Missouri St Bears",
+  "time": "2026-12-01T01:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Lindenwood Lions",
+  "line": null,
+  "team": "Lindenwood Lions",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-11-30T20:35:10+00:00",
+  "price": 340,
+  "fairPctAtFlag": 24.4,
+  "evPctAtFlag": 7.3,
+  "closeFairPct": 24.4,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-11-30T20:35:10+00:00",
+  "clvPct": 7.36,
   "closed": false
  }
 ]
