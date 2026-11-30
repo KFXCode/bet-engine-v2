@@ -184543,12 +184543,13 @@
   },
   {
    "away": "Las Vegas Raiders",
-   "clv": null,
+   "closing_price": 210,
+   "clv": -2.257,
    "commence": "2026-11-30T01:20:00Z",
    "edge": 9.493,
    "ev": 0.27528,
    "event": null,
-   "final": null,
+   "final": "16-13",
    "first_seen": "2026-11-24T00:27:38+00:00",
    "group": "Sides",
    "history": [
@@ -184629,7 +184630,7 @@
    "player": null,
    "price": 190,
    "proj": null,
-   "result": null,
+   "result": "W",
    "selection": "away",
    "sport": "NFL",
    "stat_key": null,
@@ -184637,12 +184638,13 @@
   },
   {
    "away": "Las Vegas Raiders",
-   "clv": null,
+   "closing_price": -105,
+   "clv": -1.083,
    "commence": "2026-11-30T01:20:00Z",
    "edge": 7.164,
    "ev": 0.13677,
    "event": null,
-   "final": null,
+   "final": "16-13",
    "first_seen": "2026-11-24T00:27:38+00:00",
    "group": "Sides",
    "history": [
@@ -184723,7 +184725,7 @@
    "player": null,
    "price": -110,
    "proj": null,
-   "result": null,
+   "result": "W",
    "selection": "away",
    "sport": "NFL",
    "stat_key": null,
@@ -187904,7 +187906,7 @@
    "edge": 19.945,
    "ev": 0.69809,
    "event": "eaa993c3d62d6b5aeb6142cdd7862fd5",
-   "final": null,
+   "final": "did not play",
    "first_seen": "2026-11-26T04:20:39+00:00",
    "group": "Props",
    "history": [
@@ -187995,7 +187997,7 @@
    "player": "Brock Bowers",
    "price": 250,
    "proj": 0.664,
-   "result": null,
+   "result": "V",
    "selection": "yes",
    "sport": "NFL",
    "stat_key": "player_anytime_td",
@@ -188087,6 +188089,11 @@
     ],
     [
      "2026-11-30T04:08:16+00:00",
+     370,
+     null
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
      370,
      null
     ]
@@ -188502,12 +188509,13 @@
   },
   {
    "away": "Las Vegas Raiders",
-   "clv": null,
+   "closing_price": -114,
+   "clv": 7.516,
    "commence": "2026-11-30T01:20:00Z",
    "edge": 17.221,
    "ev": 0.37887,
    "event": "eaa993c3d62d6b5aeb6142cdd7862fd5",
-   "final": null,
+   "final": "did not play",
    "first_seen": "2026-11-26T04:20:39+00:00",
    "group": "Props",
    "history": [
@@ -188543,7 +188551,7 @@
    "player": "Denzel Boston",
    "price": 120,
    "proj": 3.45,
-   "result": null,
+   "result": "V",
    "selection": "over",
    "sport": "NFL",
    "stat_key": "player_receptions",
@@ -189156,6 +189164,11 @@
      "2026-11-30T04:08:16+00:00",
      148,
      -200
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
+     148,
+     -200
     ]
    ],
    "home": "Tampa Bay Buccaneers",
@@ -189223,6 +189236,11 @@
     ],
     [
      "2026-11-30T04:08:16+00:00",
+     -113,
+     -113
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
      -113,
      -113
     ]
@@ -190029,6 +190047,11 @@
     ],
     [
      "2026-11-30T04:08:16+00:00",
+     150,
+     -178
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
      150,
      -178
     ]
@@ -193262,12 +193285,13 @@
   },
   {
    "away": "Las Vegas Raiders",
-   "clv": null,
+   "closing_price": -104,
+   "clv": 0.0,
    "commence": "2026-11-30T01:20:00Z",
    "edge": 14.25,
    "ev": 0.27952,
    "event": "eaa993c3d62d6b5aeb6142cdd7862fd5",
-   "final": null,
+   "final": "5",
    "first_seen": "2026-11-28T04:11:47+00:00",
    "group": "Props",
    "history": [
@@ -193298,7 +193322,7 @@
    "player": "KC Concepcion",
    "price": -104,
    "proj": 3.874,
-   "result": null,
+   "result": "L",
    "selection": "under",
    "sport": "NFL",
    "stat_key": "player_receptions",
@@ -194198,12 +194222,13 @@
   },
   {
    "away": "Las Vegas Raiders",
-   "clv": null,
+   "closing_price": -113,
+   "clv": 0.0,
    "commence": "2026-11-30T01:20:00Z",
    "edge": 11.948,
    "ev": 0.22429,
    "event": "eaa993c3d62d6b5aeb6142cdd7862fd5",
-   "final": null,
+   "final": "62",
    "first_seen": "2026-11-28T22:00:58+00:00",
    "group": "Props",
    "history": [
@@ -194244,7 +194269,7 @@
    "player": "KC Concepcion",
    "price": -114,
    "proj": 47.382,
-   "result": null,
+   "result": "L",
    "selection": "under",
    "sport": "NFL",
    "stat_key": "player_reception_yds",
@@ -194367,12 +194392,13 @@
   },
   {
    "away": "Minnesota Timberwolves",
-   "clv": null,
+   "closing_price": -320,
+   "clv": 0.0,
    "commence": "2026-11-30T02:10:00Z",
    "edge": 4.163,
    "ev": 0.05464,
    "event": null,
-   "final": null,
+   "final": "116-98",
    "first_seen": "2026-11-29T10:56:25+00:00",
    "group": "Sides",
    "history": [
@@ -194398,7 +194424,7 @@
    "player": null,
    "price": -320,
    "proj": null,
-   "result": null,
+   "result": "W",
    "selection": "away",
    "sport": "NBA",
    "stat_key": null,
@@ -194719,12 +194745,13 @@
   },
   {
    "away": "Minnesota Timberwolves",
-   "clv": null,
+   "closing_price": 102,
+   "clv": 0.0,
    "commence": "2026-11-30T02:10:00Z",
    "edge": 19.702,
    "ev": 0.39798,
    "event": "99e180a053ac5458a110ad902fa0dd6e",
-   "final": null,
+   "final": "11",
    "first_seen": "2026-11-29T10:56:25+00:00",
    "group": "Props",
    "history": [
@@ -194750,7 +194777,7 @@
    "player": "Rudy Gobert",
    "price": 102,
    "proj": 8.826,
-   "result": null,
+   "result": "L",
    "selection": "under",
    "sport": "NBA",
    "stat_key": "player_rebounds",
@@ -194758,12 +194785,13 @@
   },
   {
    "away": "Minnesota Timberwolves",
-   "clv": null,
+   "closing_price": -130,
+   "clv": 0.0,
    "commence": "2026-11-30T02:10:00Z",
    "edge": 19.676,
    "ev": 0.34812,
    "event": "99e180a053ac5458a110ad902fa0dd6e",
-   "final": null,
+   "final": "22",
    "first_seen": "2026-11-29T10:56:25+00:00",
    "group": "Props",
    "history": [
@@ -194789,7 +194817,7 @@
    "player": "Jonathan Kuminga",
    "price": -130,
    "proj": 20.765,
-   "result": null,
+   "result": "W",
    "selection": "under",
    "sport": "NBA",
    "stat_key": "player_points_rebounds_assists",
@@ -194837,12 +194865,13 @@
   },
   {
    "away": "Minnesota Timberwolves",
-   "clv": null,
+   "closing_price": -132,
+   "clv": 0.0,
    "commence": "2026-11-30T02:10:00Z",
    "edge": 19.074,
    "ev": 0.33524,
    "event": "99e180a053ac5458a110ad902fa0dd6e",
-   "final": null,
+   "final": "15",
    "first_seen": "2026-11-29T10:56:25+00:00",
    "group": "Props",
    "history": [
@@ -194868,7 +194897,7 @@
    "player": "Bones Hyland",
    "price": -132,
    "proj": 10.816,
-   "result": null,
+   "result": "L",
    "selection": "under",
    "sport": "NBA",
    "stat_key": "player_points",
@@ -195579,6 +195608,11 @@
      "2026-11-30T04:08:16+00:00",
      -220,
      184
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
+     -220,
+     184
     ]
    ],
    "home": "Atlanta Falcons",
@@ -195611,6 +195645,11 @@
    "history": [
     [
      "2026-11-30T04:08:16+00:00",
+     -105,
+     -115
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
      -105,
      -115
     ]
@@ -195647,6 +195686,11 @@
      "2026-11-30T04:08:16+00:00",
      275,
      -340
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
+     275,
+     -340
     ]
    ],
    "home": "Tampa Bay Buccaneers",
@@ -195679,6 +195723,11 @@
    "history": [
     [
      "2026-11-30T04:08:16+00:00",
+     -105,
+     -115
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
      -105,
      -115
     ]
@@ -195715,6 +195764,11 @@
      "2026-11-30T04:08:16+00:00",
      240,
      -295
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
+     240,
+     -295
     ]
    ],
    "home": "Tennessee Titans",
@@ -195747,6 +195801,11 @@
    "history": [
     [
      "2026-11-30T04:08:16+00:00",
+     -105,
+     -115
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
      -105,
      -115
     ]
@@ -195783,6 +195842,11 @@
      "2026-11-30T04:08:16+00:00",
      -330,
      265
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
+     -330,
+     265
     ]
    ],
    "home": "Brooklyn Nets",
@@ -195815,6 +195879,11 @@
    "history": [
     [
      "2026-11-30T04:08:16+00:00",
+     -160,
+     120
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
      -160,
      120
     ]
@@ -195851,6 +195920,11 @@
      "2026-11-30T04:08:16+00:00",
      -114,
      -114
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
+     -114,
+     -114
     ]
    ],
    "home": "Los Angeles Rams",
@@ -195883,6 +195957,11 @@
    "history": [
     [
      "2026-11-30T04:08:16+00:00",
+     -114,
+     -114
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
      -114,
      -114
     ]
@@ -195919,6 +195998,11 @@
      "2026-11-30T04:08:16+00:00",
      -102,
      -130
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
+     -102,
+     -130
     ]
    ],
    "home": "Charlotte Hornets",
@@ -195952,6 +196036,11 @@
    "history": [
     [
      "2026-11-30T04:08:16+00:00",
+     240,
+     -300
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
      240,
      -300
     ]
@@ -195990,6 +196079,11 @@
      "2026-11-30T04:08:16+00:00",
      -110,
      -110
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
+     -110,
+     -110
     ]
    ],
    "home": "New Orleans Saints",
@@ -196024,6 +196118,11 @@
    "history": [
     [
      "2026-11-30T04:08:16+00:00",
+     240,
+     -295
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
      240,
      -295
     ]
@@ -196062,6 +196161,11 @@
      "2026-11-30T04:08:16+00:00",
      -105,
      -115
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
+     -105,
+     -115
     ]
    ],
    "home": "Tennessee Titans",
@@ -196096,6 +196200,11 @@
    "history": [
     [
      "2026-11-30T04:08:16+00:00",
+     215,
+     -260
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
      215,
      -260
     ]
@@ -196134,6 +196243,11 @@
      "2026-11-30T04:08:16+00:00",
      -110,
      -110
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
+     -110,
+     -110
     ]
    ],
    "home": "Houston Rockets",
@@ -196168,6 +196282,11 @@
    "history": [
     [
      "2026-11-30T04:08:16+00:00",
+     -110,
+     -110
+    ],
+    [
+     "2026-11-30T20:33:47+00:00",
      -110,
      -110
     ]

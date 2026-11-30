@@ -1,30 +1,30 @@
 {
  "by_lane": {
   "confidence": {
-   "avg_clv": -0.023461538461538492,
-   "clv_beat_rate": 0.25961538461538464,
-   "clv_n": 104,
-   "graded": 122,
+   "avg_clv": -0.023238095238095266,
+   "clv_beat_rate": 0.2571428571428571,
+   "clv_n": 105,
+   "graded": 123,
    "record": {
     "l": 59,
     "p": 0,
     "void": 5,
-    "w": 63
+    "w": 64
    },
-   "win_rate": 0.5163934426229508
+   "win_rate": 0.5203252032520326
   },
   "value": {
-   "avg_clv": 0.08071619684663163,
-   "clv_beat_rate": 0.23698041089345437,
-   "clv_n": 2093,
-   "graded": 2460,
+   "avg_clv": 0.08239647786768206,
+   "clv_beat_rate": 0.23655402189433603,
+   "clv_n": 2101,
+   "graded": 2467,
    "record": {
-    "l": 1229,
+    "l": 1233,
     "p": 1,
-    "void": 77,
-    "w": 1230
+    "void": 79,
+    "w": 1233
    },
-   "win_rate": 0.5002033346888979
+   "win_rate": 0.5
   }
  },
  "by_sport": {
@@ -42,30 +42,30 @@
    "win_rate": 0.4878048780487805
   },
   "NBA Props": {
-   "avg_clv": 0.13652140077821012,
-   "clv_beat_rate": 0.15369649805447472,
-   "clv_n": 514,
-   "graded": 641,
+   "avg_clv": 0.1357292069632495,
+   "clv_beat_rate": 0.1528046421663443,
+   "clv_n": 517,
+   "graded": 644,
    "record": {
-    "l": 314,
+    "l": 316,
     "p": 0,
     "void": 24,
-    "w": 327
+    "w": 328
    },
-   "win_rate": 0.5101404056162246
+   "win_rate": 0.5093167701863354
   },
   "NBA Sides": {
-   "avg_clv": 0.08804968944099378,
-   "clv_beat_rate": 0.11180124223602485,
-   "clv_n": 161,
-   "graded": 199,
+   "avg_clv": 0.08750617283950618,
+   "clv_beat_rate": 0.1111111111111111,
+   "clv_n": 162,
+   "graded": 200,
    "record": {
     "l": 107,
     "p": 0,
     "void": 0,
-    "w": 92
+    "w": 93
    },
-   "win_rate": 0.4623115577889447
+   "win_rate": 0.465
   },
   "NCAAB Cosmic": {
    "avg_clv": 0.06374999999999999,
@@ -133,38 +133,38 @@
    "win_rate": 0.3950617283950617
   },
   "NFL Props": {
-   "avg_clv": 0.03688846153846154,
-   "clv_beat_rate": 0.09807692307692308,
-   "clv_n": 520,
-   "graded": 647,
+   "avg_clv": 0.05104780114722753,
+   "clv_beat_rate": 0.0994263862332696,
+   "clv_n": 523,
+   "graded": 649,
    "record": {
-    "l": 333,
+    "l": 335,
     "p": 0,
-    "void": 58,
+    "void": 60,
     "w": 314
    },
-   "win_rate": 0.4853168469860896
+   "win_rate": 0.48382126348228044
   },
   "NFL Sides": {
-   "avg_clv": -0.12609134615384615,
-   "clv_beat_rate": 0.3701923076923077,
-   "clv_n": 208,
-   "graded": 244,
+   "avg_clv": -0.14079523809523808,
+   "clv_beat_rate": 0.36666666666666664,
+   "clv_n": 210,
+   "graded": 246,
    "record": {
     "l": 125,
     "p": 1,
     "void": 0,
-    "w": 118
+    "w": 120
    },
-   "win_rate": 0.48559670781893005
+   "win_rate": 0.4897959183673469
   }
  },
  "diagnostics": [
-  "NFL player logs: cache already current (6975 player-games, looked back 21 days)",
-  "NBA player logs: cache already current (14116 player-games, looked back 21 days)"
+  "NBA player logs: added 1 box scores, 14135 player-games cached",
+  "NFL player logs: added 1 box scores, 6991 player-games cached"
  ],
- "generated_at": "2026-11-30T04:08:16+00:00",
- "graded_through": "Week of Nov 23",
+ "generated_at": "2026-11-30T20:33:47+00:00",
+ "graded_through": "Week of Nov 30",
  "groups": {
   "Cosmic": {
    "avg_clv": -0.02516470588235294,
@@ -5710,10 +5710,10 @@
    "win_rate": 0.45751633986928103
   },
   "Props": {
-   "avg_clv": 0.08641586073500968,
-   "clv_beat_rate": 0.12572533849129594,
-   "clv_n": 1034,
-   "graded": 1288,
+   "avg_clv": 0.09314423076923077,
+   "clv_beat_rate": 0.12596153846153846,
+   "clv_n": 1040,
+   "graded": 1293,
    "label": "Player props",
    "picks": [
     {
@@ -28777,6 +28777,24 @@
     {
      "closing_price": null,
      "clv": null,
+     "edge": 19.945,
+     "ev": 0.69809,
+     "final": "did not play",
+     "game": "Las Vegas Raiders @ Cleveland Browns",
+     "group": "Props",
+     "lane": "value",
+     "market": "Anytime TD",
+     "pick": "Brock Bowers anytime TD",
+     "player": "Brock Bowers",
+     "price": 250,
+     "proj": 0.664,
+     "result": "V",
+     "sport": "NFL",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": null,
+     "clv": null,
      "edge": 19.909,
      "ev": 0.47384,
      "final": "1",
@@ -28917,6 +28935,24 @@
      "result": "L",
      "sport": "NFL",
      "week": "Week of Nov 23"
+    },
+    {
+     "closing_price": -114,
+     "clv": 7.516,
+     "edge": 17.221,
+     "ev": 0.37887,
+     "final": "did not play",
+     "game": "Las Vegas Raiders @ Cleveland Browns",
+     "group": "Props",
+     "lane": "value",
+     "market": "Receptions",
+     "pick": "Denzel Boston Over 2.5 receptions",
+     "player": "Denzel Boston",
+     "price": 120,
+     "proj": 3.45,
+     "result": "V",
+     "sport": "NFL",
+     "week": "Week of Nov 30"
     },
     {
      "closing_price": -102,
@@ -29855,6 +29891,24 @@
      "week": "Week of Nov 23"
     },
     {
+     "closing_price": -104,
+     "clv": 0.0,
+     "edge": 14.25,
+     "ev": 0.27952,
+     "final": "5",
+     "game": "Las Vegas Raiders @ Cleveland Browns",
+     "group": "Props",
+     "lane": "value",
+     "market": "Receptions",
+     "pick": "KC Concepcion Under 4.5 receptions",
+     "player": "KC Concepcion",
+     "price": -104,
+     "proj": 3.874,
+     "result": "L",
+     "sport": "NFL",
+     "week": "Week of Nov 30"
+    },
+    {
      "closing_price": -115,
      "clv": 1.022,
      "edge": 7.502,
@@ -30035,6 +30089,24 @@
      "week": "Week of Nov 23"
     },
     {
+     "closing_price": -113,
+     "clv": 0.0,
+     "edge": 11.948,
+     "ev": 0.22429,
+     "final": "62",
+     "game": "Las Vegas Raiders @ Cleveland Browns",
+     "group": "Props",
+     "lane": "value",
+     "market": "Receiving yards",
+     "pick": "KC Concepcion Under 51.5 receiving yards",
+     "player": "KC Concepcion",
+     "price": -114,
+     "proj": 47.382,
+     "result": "L",
+     "sport": "NFL",
+     "week": "Week of Nov 30"
+    },
+    {
      "closing_price": -102,
      "clv": 0.0,
      "edge": 10.961,
@@ -30071,6 +30143,42 @@
      "week": "Week of Nov 23"
     },
     {
+     "closing_price": 102,
+     "clv": 0.0,
+     "edge": 19.702,
+     "ev": 0.39798,
+     "final": "11",
+     "game": "Minnesota Timberwolves @ Sacramento Kings",
+     "group": "Props",
+     "lane": "value",
+     "market": "Rebounds",
+     "pick": "Rudy Gobert Under 10.5 rebounds",
+     "player": "Rudy Gobert",
+     "price": 102,
+     "proj": 8.826,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -130,
+     "clv": 0.0,
+     "edge": 19.676,
+     "ev": 0.34812,
+     "final": "22",
+     "game": "Minnesota Timberwolves @ Sacramento Kings",
+     "group": "Props",
+     "lane": "value",
+     "market": "Pts+Reb+Ast",
+     "pick": "Jonathan Kuminga Under 25.5 pts+reb+ast",
+     "player": "Jonathan Kuminga",
+     "price": -130,
+     "proj": 20.765,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
      "closing_price": -112,
      "clv": 0.0,
      "edge": 19.326,
@@ -30087,6 +30195,24 @@
      "result": "W",
      "sport": "NBA",
      "week": "Week of Nov 23"
+    },
+    {
+     "closing_price": -132,
+     "clv": 0.0,
+     "edge": 19.074,
+     "ev": 0.33524,
+     "final": "15",
+     "game": "Minnesota Timberwolves @ Sacramento Kings",
+     "group": "Props",
+     "lane": "value",
+     "market": "Points",
+     "pick": "Bones Hyland Under 14.5 points",
+     "player": "Bones Hyland",
+     "price": -132,
+     "proj": 10.816,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
     },
     {
      "closing_price": -102,
@@ -30378,19 +30504,19 @@
     }
    ],
    "record": {
-    "l": 647,
+    "l": 651,
     "p": 0,
-    "void": 82,
-    "w": 641
+    "void": 84,
+    "w": 642
    },
    "threshold": 7.0,
-   "win_rate": 0.49767080745341613
+   "win_rate": 0.4965197215777262
   },
   "Sides": {
-   "avg_clv": 0.06633276010318143,
-   "clv_beat_rate": 0.3379191745485813,
-   "clv_n": 1163,
-   "graded": 1294,
+   "avg_clv": 0.0632975986277873,
+   "clv_beat_rate": 0.33704974271012006,
+   "clv_n": 1166,
+   "graded": 1297,
    "label": "Moneyline & spread",
    "picks": [
     {
@@ -53128,6 +53254,42 @@
      "week": "Week of Nov 23"
     },
     {
+     "closing_price": 210,
+     "clv": -2.257,
+     "edge": 9.493,
+     "ev": 0.27528,
+     "final": "16-13",
+     "game": "Las Vegas Raiders @ Cleveland Browns",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Moneyline",
+     "pick": "Las Vegas Raiders ML",
+     "player": null,
+     "price": 190,
+     "proj": null,
+     "result": "W",
+     "sport": "NFL",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -105,
+     "clv": -1.083,
+     "edge": 7.164,
+     "ev": 0.13677,
+     "final": "16-13",
+     "game": "Las Vegas Raiders @ Cleveland Browns",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Spread",
+     "pick": "Las Vegas Raiders +4.5",
+     "player": null,
+     "price": -110,
+     "proj": null,
+     "result": "W",
+     "sport": "NFL",
+     "week": "Week of Nov 30"
+    },
+    {
      "closing_price": -114,
      "clv": -0.434,
      "edge": 11.568,
@@ -53684,22 +53846,40 @@
      "result": "W",
      "sport": "NBA",
      "week": "Week of Nov 23"
+    },
+    {
+     "closing_price": -320,
+     "clv": 0.0,
+     "edge": 4.163,
+     "ev": 0.05464,
+     "final": "116-98",
+     "game": "Minnesota Timberwolves @ Sacramento Kings",
+     "group": "Sides",
+     "lane": "confidence",
+     "market": "Moneyline",
+     "pick": "Minnesota Timberwolves ML",
+     "player": null,
+     "price": -320,
+     "proj": null,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
     }
    ],
    "record": {
     "l": 641,
     "p": 1,
     "void": 0,
-    "w": 652
+    "w": 655
    },
    "threshold": 5.0,
-   "win_rate": 0.5042536736272235
+   "win_rate": 0.5054012345679012
   }
  },
  "note": "Sides and props are tracked separately: different models, different data, different thresholds, so a blended number would hide one behind the other. Picks are recorded when published, at the price published. Closing-line value compares that price with the last price seen before kickoff, with the book's margin divided out. Win rate counts wins and losses only. A prop on a player who never took the field is voided by the book and is excluded from the record rather than counted.",
  "pending": {
   "Cosmic": 65,
-  "Props": 160,
-  "Sides": 238
+  "Props": 153,
+  "Sides": 235
  }
 }
