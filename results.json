@@ -14,17 +14,17 @@
    "win_rate": 0.5203252032520326
   },
   "value": {
-   "avg_clv": 0.08231811697574894,
-   "clv_beat_rate": 0.23632905373276272,
-   "clv_n": 2103,
-   "graded": 2472,
+   "avg_clv": 0.08220085470085471,
+   "clv_beat_rate": 0.23599240265906932,
+   "clv_n": 2106,
+   "graded": 2480,
    "record": {
-    "l": 1236,
+    "l": 1243,
     "p": 1,
     "void": 79,
-    "w": 1235
+    "w": 1236
    },
-   "win_rate": 0.49979765277215704
+   "win_rate": 0.49858814037918514
   }
  },
  "by_sport": {
@@ -45,14 +45,14 @@
    "avg_clv": 0.13546718146718145,
    "clv_beat_rate": 0.1525096525096525,
    "clv_n": 518,
-   "graded": 648,
+   "graded": 650,
    "record": {
-    "l": 319,
+    "l": 321,
     "p": 0,
     "void": 24,
     "w": 329
    },
-   "win_rate": 0.5077160493827161
+   "win_rate": 0.5061538461538462
   },
   "NBA Sides": {
    "avg_clv": 0.08696932515337423,
@@ -120,57 +120,57 @@
    "win_rate": 0.522867737948084
   },
   "NFL Cosmic": {
-   "avg_clv": -0.2505652173913044,
-   "clv_beat_rate": 0.3333333333333333,
-   "clv_n": 69,
-   "graded": 82,
+   "avg_clv": -0.2785857142857143,
+   "clv_beat_rate": 0.32857142857142857,
+   "clv_n": 70,
+   "graded": 84,
    "record": {
-    "l": 49,
+    "l": 50,
     "p": 1,
     "void": 0,
-    "w": 32
+    "w": 33
    },
-   "win_rate": 0.3950617283950617
+   "win_rate": 0.39759036144578314
   },
   "NFL Props": {
-   "avg_clv": 0.05104780114722753,
-   "clv_beat_rate": 0.0994263862332696,
-   "clv_n": 523,
-   "graded": 649,
+   "avg_clv": 0.050756653992395435,
+   "clv_beat_rate": 0.09885931558935361,
+   "clv_n": 526,
+   "graded": 654,
    "record": {
-    "l": 335,
+    "l": 339,
     "p": 0,
     "void": 60,
-    "w": 314
+    "w": 315
    },
-   "win_rate": 0.48382126348228044
+   "win_rate": 0.481651376146789
   },
   "NFL Sides": {
    "avg_clv": -0.14079523809523808,
    "clv_beat_rate": 0.36666666666666664,
    "clv_n": 210,
-   "graded": 246,
+   "graded": 247,
    "record": {
-    "l": 125,
+    "l": 126,
     "p": 1,
     "void": 0,
     "w": 120
    },
-   "win_rate": 0.4897959183673469
+   "win_rate": 0.4878048780487805
   }
  },
  "diagnostics": [
-  "NBA player logs: cache already current (14238 player-games, looked back 21 days)",
-  "NFL player logs: cache already current (6764 player-games, looked back 21 days)"
+  "NFL player logs: cache already current (6783 player-games, looked back 21 days)",
+  "NBA player logs: cache already current (14284 player-games, looked back 21 days)"
  ],
- "generated_at": "2026-12-01T03:18:37+00:00",
+ "generated_at": "2026-12-01T11:22:17+00:00",
  "graded_through": "Week of Nov 30",
  "groups": {
   "Cosmic": {
-   "avg_clv": -0.02496887159533074,
-   "clv_beat_rate": 0.2918287937743191,
-   "clv_n": 257,
-   "graded": 309,
+   "avg_clv": -0.033445736434108524,
+   "clv_beat_rate": 0.29069767441860467,
+   "clv_n": 258,
+   "graded": 311,
    "label": "Cosmic picks",
    "picks": [
     {
@@ -5664,6 +5664,24 @@
      "week": "Week of Nov 23"
     },
     {
+     "closing_price": 150,
+     "clv": -2.212,
+     "edge": 0.582,
+     "ev": 0.01373,
+     "final": "38-20",
+     "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+     "group": "Cosmic",
+     "lane": "cosmic",
+     "market": "Moneyline",
+     "pick": "Carolina Panthers ML",
+     "player": null,
+     "price": 136,
+     "proj": null,
+     "result": "W",
+     "sport": "NFL",
+     "week": "Week of Nov 30"
+    },
+    {
      "closing_price": -102,
      "clv": 0.0,
      "edge": 4.96,
@@ -5734,22 +5752,40 @@
      "result": "W",
      "sport": "NBA",
      "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": null,
+     "clv": null,
+     "edge": 17.047,
+     "ev": 0.32268,
+     "final": "38-20",
+     "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+     "group": "Cosmic",
+     "lane": "cosmic",
+     "market": "Spread",
+     "pick": "Tampa Bay Buccaneers +5.5",
+     "player": null,
+     "price": -112,
+     "proj": null,
+     "result": "L",
+     "sport": "NFL",
+     "week": "Week of Nov 30"
     }
    ],
    "record": {
-    "l": 167,
+    "l": 168,
     "p": 1,
     "void": 0,
-    "w": 141
+    "w": 142
    },
    "threshold": null,
-   "win_rate": 0.4577922077922078
+   "win_rate": 0.45806451612903226
   },
   "Props": {
-   "avg_clv": 0.09305475504322767,
-   "clv_beat_rate": 0.12584053794428435,
-   "clv_n": 1041,
-   "graded": 1297,
+   "avg_clv": 0.09278735632183908,
+   "clv_beat_rate": 0.12547892720306514,
+   "clv_n": 1044,
+   "graded": 1304,
    "label": "Player props",
    "picks": [
     {
@@ -28849,6 +28885,24 @@
     {
      "closing_price": null,
      "clv": null,
+     "edge": 19.755,
+     "ev": 0.90874,
+     "final": "0 TD",
+     "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+     "group": "Props",
+     "lane": "value",
+     "market": "Anytime TD",
+     "pick": "Ted Hurst III anytime TD",
+     "player": "Ted Hurst III",
+     "price": 360,
+     "proj": 0.536,
+     "result": "L",
+     "sport": "NFL",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": null,
+     "clv": null,
      "edge": 19.436,
      "ev": 1.55488,
      "final": "1 TD",
@@ -29135,6 +29189,42 @@
      "week": "Week of Nov 23"
     },
     {
+     "closing_price": 148,
+     "clv": 0.0,
+     "edge": 15.326,
+     "ev": 0.38007,
+     "final": "3",
+     "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+     "group": "Props",
+     "lane": "value",
+     "market": "Receptions",
+     "pick": "Ted Hurst III Under 1.5 receptions",
+     "player": "Ted Hurst III",
+     "price": 148,
+     "proj": 1.834,
+     "result": "L",
+     "sport": "NFL",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -113,
+     "clv": 0.0,
+     "edge": 14.869,
+     "ev": 0.27912,
+     "final": "198",
+     "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+     "group": "Props",
+     "lane": "value",
+     "market": "Rushing yards",
+     "pick": "Chuba Hubbard Under 66.5 rushing yards",
+     "player": "Chuba Hubbard",
+     "price": -114,
+     "proj": 56.501,
+     "result": "L",
+     "sport": "NFL",
+     "week": "Week of Nov 30"
+    },
+    {
      "closing_price": -140,
      "clv": 0.0,
      "edge": 14.843,
@@ -29313,6 +29403,24 @@
      "result": "L",
      "sport": "NFL",
      "week": "Week of Nov 23"
+    },
+    {
+     "closing_price": -122,
+     "clv": 0.0,
+     "edge": 19.716,
+     "ev": 0.35877,
+     "final": "5",
+     "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+     "group": "Props",
+     "lane": "value",
+     "market": "Receptions",
+     "pick": "Chris Godwin Jr. Over 2.5 receptions",
+     "player": "Chris Godwin Jr.",
+     "price": -122,
+     "proj": 3.899,
+     "result": "W",
+     "sport": "NFL",
+     "week": "Week of Nov 30"
     },
     {
      "closing_price": -130,
@@ -30577,6 +30685,24 @@
     {
      "closing_price": null,
      "clv": null,
+     "edge": 17.852,
+     "ev": 0.35705,
+     "final": "14",
+     "game": "New Orleans Pelicans @ Sacramento Kings",
+     "group": "Props",
+     "lane": "value",
+     "market": "Points",
+     "pick": "Keegan Murray Under 13.5 points",
+     "player": "Keegan Murray",
+     "price": 100,
+     "proj": 11.713,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": null,
+     "clv": null,
      "edge": 17.089,
      "ev": 0.25226,
      "final": "17",
@@ -30609,22 +30735,58 @@
      "result": "L",
      "sport": "NBA",
      "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": null,
+     "clv": null,
+     "edge": 12.803,
+     "ev": 0.24033,
+     "final": "41",
+     "game": "New Orleans Pelicans @ Sacramento Kings",
+     "group": "Props",
+     "lane": "value",
+     "market": "Pts+Reb+Ast",
+     "pick": "Darius Acuff Jr. Under 38.5 pts+reb+ast",
+     "player": "Darius Acuff Jr.",
+     "price": -114,
+     "proj": 35.302,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": null,
+     "clv": null,
+     "edge": 10.957,
+     "ev": 0.2074,
+     "final": "77",
+     "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+     "group": "Props",
+     "lane": "value",
+     "market": "Receiving yards",
+     "pick": "Tetairoa McMillan Under 73.5 receiving yards",
+     "player": "Tetairoa McMillan",
+     "price": -112,
+     "proj": 67.33,
+     "result": "L",
+     "sport": "NFL",
+     "week": "Week of Nov 30"
     }
    ],
    "record": {
-    "l": 654,
+    "l": 660,
     "p": 0,
     "void": 84,
-    "w": 643
+    "w": 644
    },
    "threshold": 7.0,
-   "win_rate": 0.49575944487278334
+   "win_rate": 0.4938650306748466
   },
   "Sides": {
    "avg_clv": 0.0632433590402742,
    "clv_beat_rate": 0.33676092544987146,
    "clv_n": 1167,
-   "graded": 1298,
+   "graded": 1299,
    "label": "Moneyline & spread",
    "picks": [
     {
@@ -53990,22 +54152,40 @@
      "result": "W",
      "sport": "NBA",
      "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": null,
+     "clv": null,
+     "edge": 17.047,
+     "ev": 0.32268,
+     "final": "38-20",
+     "game": "Carolina Panthers @ Tampa Bay Buccaneers",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Spread",
+     "pick": "Tampa Bay Buccaneers +5.5",
+     "player": null,
+     "price": -112,
+     "proj": null,
+     "result": "L",
+     "sport": "NFL",
+     "week": "Week of Nov 30"
     }
    ],
    "record": {
-    "l": 641,
+    "l": 642,
     "p": 1,
     "void": 0,
     "w": 656
    },
    "threshold": 5.0,
-   "win_rate": 0.5057825751734772
+   "win_rate": 0.5053929121725732
   }
  },
  "note": "Sides and props are tracked separately: different models, different data, different thresholds, so a blended number would hide one behind the other. Picks are recorded when published, at the price published. Closing-line value compares that price with the last price seen before kickoff, with the book's margin divided out. Win rate counts wins and losses only. A prop on a player who never took the field is voided by the book and is excluded from the record rather than counted.",
  "pending": {
   "Cosmic": 64,
-  "Props": 162,
+  "Props": 174,
   "Sides": 255
  }
 }
