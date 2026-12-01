@@ -14,58 +14,58 @@
    "win_rate": 0.5203252032520326
   },
   "value": {
-   "avg_clv": 0.08239647786768206,
-   "clv_beat_rate": 0.23655402189433603,
-   "clv_n": 2101,
-   "graded": 2467,
+   "avg_clv": 0.08231811697574894,
+   "clv_beat_rate": 0.23632905373276272,
+   "clv_n": 2103,
+   "graded": 2472,
    "record": {
-    "l": 1233,
+    "l": 1236,
     "p": 1,
     "void": 79,
-    "w": 1233
+    "w": 1235
    },
-   "win_rate": 0.5
+   "win_rate": 0.49979765277215704
   }
  },
  "by_sport": {
   "NBA Cosmic": {
-   "avg_clv": 0.13839655172413792,
-   "clv_beat_rate": 0.15517241379310345,
-   "clv_n": 58,
-   "graded": 82,
+   "avg_clv": 0.1337833333333333,
+   "clv_beat_rate": 0.15,
+   "clv_n": 60,
+   "graded": 84,
    "record": {
-    "l": 42,
+    "l": 43,
     "p": 0,
     "void": 0,
-    "w": 40
+    "w": 41
    },
-   "win_rate": 0.4878048780487805
+   "win_rate": 0.4880952380952381
   },
   "NBA Props": {
-   "avg_clv": 0.1357292069632495,
-   "clv_beat_rate": 0.1528046421663443,
-   "clv_n": 517,
-   "graded": 644,
+   "avg_clv": 0.13546718146718145,
+   "clv_beat_rate": 0.1525096525096525,
+   "clv_n": 518,
+   "graded": 648,
    "record": {
-    "l": 316,
+    "l": 319,
     "p": 0,
     "void": 24,
-    "w": 328
+    "w": 329
    },
-   "win_rate": 0.5093167701863354
+   "win_rate": 0.5077160493827161
   },
   "NBA Sides": {
-   "avg_clv": 0.08750617283950618,
-   "clv_beat_rate": 0.1111111111111111,
-   "clv_n": 162,
-   "graded": 200,
+   "avg_clv": 0.08696932515337423,
+   "clv_beat_rate": 0.11042944785276074,
+   "clv_n": 163,
+   "graded": 201,
    "record": {
     "l": 107,
     "p": 0,
     "void": 0,
-    "w": 93
+    "w": 94
    },
-   "win_rate": 0.465
+   "win_rate": 0.46766169154228854
   },
   "NCAAB Cosmic": {
    "avg_clv": 0.06374999999999999,
@@ -160,17 +160,17 @@
   }
  },
  "diagnostics": [
-  "NBA player logs: added 1 box scores, 14135 player-games cached",
-  "NFL player logs: added 1 box scores, 6991 player-games cached"
+  "NBA player logs: cache already current (14238 player-games, looked back 21 days)",
+  "NFL player logs: cache already current (6764 player-games, looked back 21 days)"
  ],
- "generated_at": "2026-11-30T20:33:47+00:00",
+ "generated_at": "2026-12-01T03:18:37+00:00",
  "graded_through": "Week of Nov 30",
  "groups": {
   "Cosmic": {
-   "avg_clv": -0.02516470588235294,
-   "clv_beat_rate": 0.29411764705882354,
-   "clv_n": 255,
-   "graded": 307,
+   "avg_clv": -0.02496887159533074,
+   "clv_beat_rate": 0.2918287937743191,
+   "clv_n": 257,
+   "graded": 309,
    "label": "Cosmic picks",
    "picks": [
     {
@@ -5698,22 +5698,58 @@
      "result": "L",
      "sport": "NCAAB",
      "week": "Week of Nov 23"
+    },
+    {
+     "closing_price": 215,
+     "clv": 0.0,
+     "edge": 4.671,
+     "ev": 0.14715,
+     "final": "105-110",
+     "game": "Los Angeles Lakers @ Houston Rockets",
+     "group": "Cosmic",
+     "lane": "cosmic",
+     "market": "Moneyline",
+     "pick": "Los Angeles Lakers ML",
+     "player": null,
+     "price": 215,
+     "proj": null,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -110,
+     "clv": 0.0,
+     "edge": 4.723,
+     "ev": 0.09017,
+     "final": "105-110",
+     "game": "Los Angeles Lakers @ Houston Rockets",
+     "group": "Cosmic",
+     "lane": "cosmic",
+     "market": "Spread",
+     "pick": "Los Angeles Lakers +7.5",
+     "player": null,
+     "price": -110,
+     "proj": null,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
     }
    ],
    "record": {
-    "l": 166,
+    "l": 167,
     "p": 1,
     "void": 0,
-    "w": 140
+    "w": 141
    },
    "threshold": null,
-   "win_rate": 0.45751633986928103
+   "win_rate": 0.4577922077922078
   },
   "Props": {
-   "avg_clv": 0.09314423076923077,
-   "clv_beat_rate": 0.12596153846153846,
-   "clv_n": 1040,
-   "graded": 1293,
+   "avg_clv": 0.09305475504322767,
+   "clv_beat_rate": 0.12584053794428435,
+   "clv_n": 1041,
+   "graded": 1297,
    "label": "Player props",
    "picks": [
     {
@@ -30501,22 +30537,94 @@
      "result": "L",
      "sport": "NBA",
      "week": "Week of Nov 23"
+    },
+    {
+     "closing_price": -102,
+     "clv": 0.0,
+     "edge": 12.258,
+     "ev": 0.24276,
+     "final": "10",
+     "game": "Washington Wizards @ Charlotte Hornets",
+     "group": "Props",
+     "lane": "value",
+     "market": "Rebounds",
+     "pick": "Anthony Davis Under 9.5 rebounds",
+     "player": "Anthony Davis",
+     "price": -102,
+     "proj": 8.65,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": null,
+     "clv": null,
+     "edge": 18.09,
+     "ev": 0.23411,
+     "final": "11",
+     "game": "San Antonio Spurs @ Milwaukee Bucks",
+     "group": "Props",
+     "lane": "value",
+     "market": "Rebounds",
+     "pick": "Stephon Castle Under 10.5 rebounds",
+     "player": "Stephon Castle",
+     "price": -340,
+     "proj": 5.896,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": null,
+     "clv": null,
+     "edge": 17.089,
+     "ev": 0.25226,
+     "final": "17",
+     "game": "San Antonio Spurs @ Milwaukee Bucks",
+     "group": "Props",
+     "lane": "value",
+     "market": "Points",
+     "pick": "Devin Vassell Under 17.5 points",
+     "player": "Devin Vassell",
+     "price": -210,
+     "proj": 12.561,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": null,
+     "clv": null,
+     "edge": 16.824,
+     "ev": 0.31583,
+     "final": "26",
+     "game": "San Antonio Spurs @ Milwaukee Bucks",
+     "group": "Props",
+     "lane": "value",
+     "market": "Pts+Reb+Ast",
+     "pick": "De'Aaron Fox Under 25.5 pts+reb+ast",
+     "player": "De'Aaron Fox",
+     "price": -114,
+     "proj": 21.958,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
     }
    ],
    "record": {
-    "l": 651,
+    "l": 654,
     "p": 0,
     "void": 84,
-    "w": 642
+    "w": 643
    },
    "threshold": 7.0,
-   "win_rate": 0.4965197215777262
+   "win_rate": 0.49575944487278334
   },
   "Sides": {
-   "avg_clv": 0.0632975986277873,
-   "clv_beat_rate": 0.33704974271012006,
-   "clv_n": 1166,
-   "graded": 1297,
+   "avg_clv": 0.0632433590402742,
+   "clv_beat_rate": 0.33676092544987146,
+   "clv_n": 1167,
+   "graded": 1298,
    "label": "Moneyline & spread",
    "picks": [
     {
@@ -53864,22 +53972,40 @@
      "result": "W",
      "sport": "NBA",
      "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -330,
+     "clv": 0.0,
+     "edge": 12.206,
+     "ev": 0.15905,
+     "final": "109-101",
+     "game": "Oklahoma City Thunder @ Brooklyn Nets",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Moneyline",
+     "pick": "Oklahoma City Thunder ML",
+     "player": null,
+     "price": -330,
+     "proj": null,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
     }
    ],
    "record": {
     "l": 641,
     "p": 1,
     "void": 0,
-    "w": 655
+    "w": 656
    },
    "threshold": 5.0,
-   "win_rate": 0.5054012345679012
+   "win_rate": 0.5057825751734772
   }
  },
  "note": "Sides and props are tracked separately: different models, different data, different thresholds, so a blended number would hide one behind the other. Picks are recorded when published, at the price published. Closing-line value compares that price with the last price seen before kickoff, with the book's margin divided out. Win rate counts wins and losses only. A prop on a player who never took the field is voided by the book and is excluded from the record rather than counted.",
  "pending": {
-  "Cosmic": 65,
-  "Props": 153,
-  "Sides": 235
+  "Cosmic": 64,
+  "Props": 162,
+  "Sides": 255
  }
 }
