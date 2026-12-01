@@ -60031,7 +60031,7 @@
   "evPctAtFlag": 6.9,
   "closeFairPct": 11.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-30T23:45:10+00:00",
+  "closeSeenAt": "2026-12-01T00:35:10+00:00",
   "clvPct": 8.64,
   "closed": false
  },
@@ -60054,10 +60054,10 @@
   "price": 800,
   "fairPctAtFlag": 12.1,
   "evPctAtFlag": 8.6,
-  "closeFairPct": 11.9,
+  "closeFairPct": 12.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-30T23:45:10+00:00",
-  "clvPct": 7.1,
+  "closeSeenAt": "2026-12-01T00:35:10+00:00",
+  "clvPct": 8.0,
   "closed": false
  },
  {
@@ -60081,7 +60081,7 @@
   "evPctAtFlag": 4.34,
   "closeFairPct": 17.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-30T23:45:10+00:00",
+  "closeSeenAt": "2026-12-01T00:35:10+00:00",
   "clvPct": 0.24,
   "closed": false
  },
@@ -60104,10 +60104,10 @@
   "price": 280,
   "fairPctAtFlag": 27.6,
   "evPctAtFlag": 4.72,
-  "closeFairPct": 27.6,
-  "closeSource": "LowVig",
-  "closeSeenAt": "2026-11-30T23:45:10+00:00",
-  "clvPct": 4.88,
+  "closeFairPct": 27.0,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-01T00:35:10+00:00",
+  "clvPct": 2.6,
   "closed": false
  },
  {
@@ -60129,10 +60129,10 @@
   "price": 340,
   "fairPctAtFlag": 24.4,
   "evPctAtFlag": 7.3,
-  "closeFairPct": 24.4,
+  "closeFairPct": 24.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-30T23:45:10+00:00",
-  "clvPct": 7.36,
+  "closeSeenAt": "2026-12-01T00:35:10+00:00",
+  "clvPct": 6.04,
   "closed": false
  },
  {
@@ -60158,7 +60158,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-30T23:45:10+00:00",
   "clvPct": 12.35,
-  "closed": false
+  "closed": true
  },
  {
   "key": "d9f21ab3a43255f67dd938ca8cb7fed9|player_assists|Kevin Durant|3.5|Kevin Durant Under 3.5|None",
@@ -60181,7 +60181,7 @@
   "evPctAtFlag": 5.06,
   "closeFairPct": 53.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-30T23:45:10+00:00",
+  "closeSeenAt": "2026-12-01T00:35:10+00:00",
   "clvPct": 5.05,
   "closed": false
  },
@@ -60204,10 +60204,10 @@
   "price": -111,
   "fairPctAtFlag": 55.3,
   "evPctAtFlag": 5.11,
-  "closeFairPct": 53.2,
+  "closeFairPct": 54.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-30T23:45:10+00:00",
-  "clvPct": 1.13,
+  "closeSeenAt": "2026-12-01T00:35:10+00:00",
+  "clvPct": 3.03,
   "closed": false
  },
  {
@@ -60231,7 +60231,7 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 27.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-30T23:45:10+00:00",
+  "closeSeenAt": "2026-12-01T00:35:10+00:00",
   "clvPct": 4.62,
   "closed": false
  },
@@ -60258,7 +60258,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-11-30T23:45:10+00:00",
   "clvPct": 5.29,
-  "closed": false
+  "closed": true
  },
  {
   "key": "162f2ba4faa79fcb40684730850ad756|player_assists|Sion James|2.5|Sion James Over 2.5|None",
@@ -60283,7 +60283,7 @@
   "closeSource": "BetOnline",
   "closeSeenAt": "2026-11-30T23:45:10+00:00",
   "clvPct": 4.88,
-  "closed": false
+  "closed": true
  },
  {
   "key": "162f2ba4faa79fcb40684730850ad756|player_threes|Sion James|0.5|Sion James Under 0.5|None",
@@ -60308,7 +60308,7 @@
   "closeSource": "BetOnline",
   "closeSeenAt": "2026-11-30T23:45:10+00:00",
   "clvPct": 6.47,
-  "closed": false
+  "closed": true
  },
  {
   "key": "8d7d3f1801bfae92801ef12a01683623|player_threes|Brayden Burries|1.5|Brayden Burries Over 1.5|None",
@@ -60331,8 +60331,108 @@
   "evPctAtFlag": 4.74,
   "closeFairPct": 40.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-11-30T23:45:10+00:00",
+  "closeSeenAt": "2026-12-01T00:35:10+00:00",
   "clvPct": 4.78,
+  "closed": false
+ },
+ {
+  "key": "d9f21ab3a43255f67dd938ca8cb7fed9|player_assists|Alperen Sengun|6.5|Alperen Sengun Under 6.5|None",
+  "eventId": "d9f21ab3a43255f67dd938ca8cb7fed9",
+  "sport": "NBA",
+  "game": "Los Angeles Lakers at Houston Rockets",
+  "time": "2026-12-01T00:40:00Z",
+  "market": "Assists",
+  "marketKey": "player_assists",
+  "player": "Alperen Sengun",
+  "name": "Under",
+  "line": 6.5,
+  "team": "Alperen Sengun Under 6.5",
+  "point": null,
+  "book": "betmgm",
+  "bookName": "BetMGM",
+  "flaggedAt": "2026-12-01T00:35:10+00:00",
+  "price": -125,
+  "fairPctAtFlag": 58.5,
+  "evPctAtFlag": 5.23,
+  "closeFairPct": 58.5,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-01T00:35:10+00:00",
+  "clvPct": 5.3,
+  "closed": false
+ },
+ {
+  "key": "d9f21ab3a43255f67dd938ca8cb7fed9|player_assists|Tari Eason|1.5|Tari Eason Over 1.5|None",
+  "eventId": "d9f21ab3a43255f67dd938ca8cb7fed9",
+  "sport": "NBA",
+  "game": "Los Angeles Lakers at Houston Rockets",
+  "time": "2026-12-01T00:40:00Z",
+  "market": "Assists",
+  "marketKey": "player_assists",
+  "player": "Tari Eason",
+  "name": "Over",
+  "line": 1.5,
+  "team": "Tari Eason Over 1.5",
+  "point": null,
+  "book": "draftkings",
+  "bookName": "DraftKings",
+  "flaggedAt": "2026-12-01T00:35:10+00:00",
+  "price": 146,
+  "fairPctAtFlag": 43.7,
+  "evPctAtFlag": 7.59,
+  "closeFairPct": 43.7,
+  "closeSource": "BetOnline",
+  "closeSeenAt": "2026-12-01T00:35:10+00:00",
+  "clvPct": 7.5,
+  "closed": false
+ },
+ {
+  "key": "d9f21ab3a43255f67dd938ca8cb7fed9|player_points|Austin Reaves|20.5|Austin Reaves Under 20.5|None",
+  "eventId": "d9f21ab3a43255f67dd938ca8cb7fed9",
+  "sport": "NBA",
+  "game": "Los Angeles Lakers at Houston Rockets",
+  "time": "2026-12-01T00:40:00Z",
+  "market": "Points",
+  "marketKey": "player_points",
+  "player": "Austin Reaves",
+  "name": "Under",
+  "line": 20.5,
+  "team": "Austin Reaves Under 20.5",
+  "point": null,
+  "book": "betmgm",
+  "bookName": "BetMGM",
+  "flaggedAt": "2026-12-01T00:35:10+00:00",
+  "price": -111,
+  "fairPctAtFlag": 55.1,
+  "evPctAtFlag": 4.75,
+  "closeFairPct": 55.1,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-01T00:35:10+00:00",
+  "clvPct": 4.74,
+  "closed": false
+ },
+ {
+  "key": "c0731b6c03ea0b01b78ee4293d1f0b9c|h2h|Brooklyn Nets|None",
+  "eventId": "c0731b6c03ea0b01b78ee4293d1f0b9c",
+  "sport": "NBA",
+  "game": "Oklahoma City Thunder at Brooklyn Nets",
+  "time": "2026-12-01T00:40:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Brooklyn Nets",
+  "line": null,
+  "team": "Brooklyn Nets",
+  "point": null,
+  "book": "williamhill_us",
+  "bookName": "Caesars",
+  "flaggedAt": "2026-12-01T00:35:10+00:00",
+  "price": 300,
+  "fairPctAtFlag": 26.2,
+  "evPctAtFlag": 4.77,
+  "closeFairPct": 26.2,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-01T00:35:10+00:00",
+  "clvPct": 4.8,
   "closed": false
  }
 ]
