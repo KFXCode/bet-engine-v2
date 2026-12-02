@@ -60031,7 +60031,7 @@
   "evPctAtFlag": 6.9,
   "closeFairPct": 11.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-01T23:45:10+00:00",
+  "closeSeenAt": "2026-12-02T00:35:12+00:00",
   "clvPct": 8.64,
   "closed": false
  },
@@ -60108,7 +60108,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-01T23:45:10+00:00",
   "clvPct": -13.74,
-  "closed": false
+  "closed": true
  },
  {
   "key": "d8b63220581133b0c2e5100de69a08dd|h2h|Lindenwood Lions|None",
@@ -60231,7 +60231,7 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 27.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-01T23:45:10+00:00",
+  "closeSeenAt": "2026-12-02T00:35:12+00:00",
   "clvPct": 4.62,
   "closed": false
  },
@@ -60458,7 +60458,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-01T23:45:10+00:00",
   "clvPct": 6.37,
-  "closed": false
+  "closed": true
  },
  {
   "key": "346d590d183d18f9374a32640d2accef|h2h|Brown Bears|None",
@@ -60483,7 +60483,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-01T23:45:10+00:00",
   "clvPct": 22.25,
-  "closed": false
+  "closed": true
  },
  {
   "key": "59e5d96a0b390b2e0ee539327347a2cb|h2h|UTEP Miners|None",
@@ -60504,10 +60504,10 @@
   "price": 310,
   "fairPctAtFlag": 26.1,
   "evPctAtFlag": 6.83,
-  "closeFairPct": 24.1,
+  "closeFairPct": 23.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-01T23:45:10+00:00",
-  "clvPct": -1.19,
+  "closeSeenAt": "2026-12-02T00:35:12+00:00",
+  "clvPct": -2.01,
   "closed": false
  },
  {
@@ -60531,7 +60531,7 @@
   "evPctAtFlag": 4.21,
   "closeFairPct": 38.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-01T23:45:10+00:00",
+  "closeSeenAt": "2026-12-02T00:35:12+00:00",
   "clvPct": 2.31,
   "closed": false
  },
@@ -60556,7 +60556,7 @@
   "evPctAtFlag": 4.05,
   "closeFairPct": 15.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-01T23:45:10+00:00",
+  "closeSeenAt": "2026-12-02T00:35:12+00:00",
   "clvPct": 10.93,
   "closed": false
  },
@@ -60579,10 +60579,10 @@
   "price": 760,
   "fairPctAtFlag": 12.1,
   "evPctAtFlag": 4.03,
-  "closeFairPct": 12.3,
+  "closeFairPct": 11.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-01T23:45:10+00:00",
-  "clvPct": 5.78,
+  "closeSeenAt": "2026-12-02T00:35:12+00:00",
+  "clvPct": 2.34,
   "closed": false
  },
  {
@@ -60606,7 +60606,7 @@
   "evPctAtFlag": 4.06,
   "closeFairPct": 31.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-01T23:45:10+00:00",
+  "closeSeenAt": "2026-12-02T00:35:12+00:00",
   "clvPct": 4.52,
   "closed": false
  },
@@ -60629,10 +60629,10 @@
   "price": -132,
   "fairPctAtFlag": 59.5,
   "evPctAtFlag": 4.6,
-  "closeFairPct": 57.9,
+  "closeFairPct": 56.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-01T23:45:10+00:00",
-  "clvPct": 1.76,
+  "closeSeenAt": "2026-12-02T00:35:12+00:00",
+  "clvPct": -0.7,
   "closed": false
  },
  {
@@ -60654,10 +60654,10 @@
   "price": 138,
   "fairPctAtFlag": 45.1,
   "evPctAtFlag": 7.36,
-  "closeFairPct": 43.4,
+  "closeFairPct": 40.5,
   "closeSource": "BetOnline",
-  "closeSeenAt": "2026-12-01T23:45:10+00:00",
-  "clvPct": 3.29,
+  "closeSeenAt": "2026-12-02T00:35:12+00:00",
+  "clvPct": -3.61,
   "closed": false
  },
  {
@@ -60683,7 +60683,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-01T23:45:10+00:00",
   "clvPct": 5.27,
-  "closed": false
+  "closed": true
  },
  {
   "key": "cdcd33d08f6e250c73b3b7250b031a0f|h2h|The Citadel Bulldogs|None",
@@ -60708,7 +60708,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-01T23:45:10+00:00",
   "clvPct": 6.65,
-  "closed": false
+  "closed": true
  },
  {
   "key": "968478b41b6e76e76d67c222a52b2506|player_assists|Aaron Nesmith|1.5|Aaron Nesmith Over 1.5|None",
@@ -60733,7 +60733,7 @@
   "closeSource": "BetOnline",
   "closeSeenAt": "2026-12-01T23:45:10+00:00",
   "clvPct": 6.2,
-  "closed": false
+  "closed": true
  },
  {
   "key": "968478b41b6e76e76d67c222a52b2506|player_threes|Sam Merrill|1.5|Sam Merrill Under 1.5|None",
@@ -60758,7 +60758,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-01T23:45:10+00:00",
   "clvPct": 4.01,
-  "closed": false
+  "closed": true
  },
  {
   "key": "9624072633d6831ccec878409de3e7f8|player_threes|Aaron Wiggins|2.5|Aaron Wiggins Over 2.5|None",
@@ -60779,10 +60779,10 @@
   "price": 138,
   "fairPctAtFlag": 44.5,
   "evPctAtFlag": 5.95,
-  "closeFairPct": 44.5,
+  "closeFairPct": 42.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-01T23:45:10+00:00",
-  "clvPct": 5.91,
+  "closeSeenAt": "2026-12-02T00:35:12+00:00",
+  "clvPct": 2.1,
   "closed": false
  },
  {
@@ -60804,10 +60804,10 @@
   "price": 235,
   "fairPctAtFlag": 31.2,
   "evPctAtFlag": 4.61,
-  "closeFairPct": 31.2,
+  "closeFairPct": 30.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-01T23:45:10+00:00",
-  "clvPct": 4.52,
+  "closeSeenAt": "2026-12-02T00:35:12+00:00",
+  "clvPct": 2.85,
   "closed": false
  },
  {
@@ -60831,7 +60831,7 @@
   "evPctAtFlag": 4.07,
   "closeFairPct": 45.6,
   "closeSource": "BetOnline",
-  "closeSeenAt": "2026-12-01T23:45:10+00:00",
+  "closeSeenAt": "2026-12-02T00:35:12+00:00",
   "clvPct": 3.97,
   "closed": false
  },
@@ -60856,8 +60856,83 @@
   "evPctAtFlag": 6.11,
   "closeFairPct": 45.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-01T23:45:10+00:00",
+  "closeSeenAt": "2026-12-02T00:35:12+00:00",
   "clvPct": 6.22,
+  "closed": false
+ },
+ {
+  "key": "9624072633d6831ccec878409de3e7f8|player_points|Klay Thompson|12.5|Klay Thompson Under 12.5|None",
+  "eventId": "9624072633d6831ccec878409de3e7f8",
+  "sport": "NBA",
+  "game": "Atlanta Hawks at Miami Heat",
+  "time": "2026-12-02T00:40:00Z",
+  "market": "Points",
+  "marketKey": "player_points",
+  "player": "Klay Thompson",
+  "name": "Under",
+  "line": 12.5,
+  "team": "Klay Thompson Under 12.5",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-02T00:35:12+00:00",
+  "price": -106,
+  "fairPctAtFlag": 53.9,
+  "evPctAtFlag": 4.78,
+  "closeFairPct": 53.9,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-02T00:35:12+00:00",
+  "clvPct": 4.75,
+  "closed": false
+ },
+ {
+  "key": "9624072633d6831ccec878409de3e7f8|player_threes|Jalen Johnson|1.5|Jalen Johnson Over 1.5|None",
+  "eventId": "9624072633d6831ccec878409de3e7f8",
+  "sport": "NBA",
+  "game": "Atlanta Hawks at Miami Heat",
+  "time": "2026-12-02T00:40:00Z",
+  "market": "Threes made",
+  "marketKey": "player_threes",
+  "player": "Jalen Johnson",
+  "name": "Over",
+  "line": 1.5,
+  "team": "Jalen Johnson Over 1.5",
+  "point": null,
+  "book": "draftkings",
+  "bookName": "DraftKings",
+  "flaggedAt": "2026-12-02T00:35:12+00:00",
+  "price": 155,
+  "fairPctAtFlag": 43.1,
+  "evPctAtFlag": 9.96,
+  "closeFairPct": 43.1,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-02T00:35:12+00:00",
+  "clvPct": 9.91,
+  "closed": false
+ },
+ {
+  "key": "53f52d3ce935c2d20ea97b9fa1ee197d|player_assists|Alperen Sengun|6.5|Alperen Sengun Over 6.5|None",
+  "eventId": "53f52d3ce935c2d20ea97b9fa1ee197d",
+  "sport": "NBA",
+  "game": "Toronto Raptors at Houston Rockets",
+  "time": "2026-12-02T01:40:00Z",
+  "market": "Assists",
+  "marketKey": "player_assists",
+  "player": "Alperen Sengun",
+  "name": "Over",
+  "line": 6.5,
+  "team": "Alperen Sengun Over 6.5",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-02T00:35:12+00:00",
+  "price": 108,
+  "fairPctAtFlag": 50.4,
+  "evPctAtFlag": 4.84,
+  "closeFairPct": 50.4,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-02T00:35:12+00:00",
+  "clvPct": 4.83,
   "closed": false
  }
 ]
