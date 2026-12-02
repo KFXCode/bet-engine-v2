@@ -14,17 +14,17 @@
    "win_rate": 0.5203252032520326
   },
   "value": {
-   "avg_clv": 0.08431683168316832,
-   "clv_beat_rate": 0.23526638378123527,
-   "clv_n": 2121,
-   "graded": 2495,
+   "avg_clv": 0.08059332393041843,
+   "clv_beat_rate": 0.23460272684532205,
+   "clv_n": 2127,
+   "graded": 2501,
    "record": {
     "l": 1250,
     "p": 1,
     "void": 79,
-    "w": 1244
+    "w": 1250
    },
-   "win_rate": 0.4987971130713713
+   "win_rate": 0.5
   }
  },
  "by_sport": {
@@ -42,30 +42,30 @@
    "win_rate": 0.4880952380952381
   },
   "NBA Props": {
-   "avg_clv": 0.14400948766603416,
-   "clv_beat_rate": 0.15370018975332067,
-   "clv_n": 527,
-   "graded": 659,
+   "avg_clv": 0.12871992481203007,
+   "clv_beat_rate": 0.15225563909774437,
+   "clv_n": 532,
+   "graded": 664,
    "record": {
     "l": 325,
     "p": 0,
     "void": 24,
-    "w": 334
+    "w": 339
    },
-   "win_rate": 0.5068285280728376
+   "win_rate": 0.5105421686746988
   },
   "NBA Sides": {
-   "avg_clv": 0.08696932515337423,
-   "clv_beat_rate": 0.11042944785276074,
-   "clv_n": 163,
-   "graded": 201,
+   "avg_clv": 0.08643902439024391,
+   "clv_beat_rate": 0.10975609756097561,
+   "clv_n": 164,
+   "graded": 202,
    "record": {
     "l": 107,
     "p": 0,
     "void": 0,
-    "w": 94
+    "w": 95
    },
-   "win_rate": 0.46766169154228854
+   "win_rate": 0.47029702970297027
   },
   "NCAAB Cosmic": {
    "avg_clv": 0.06374999999999999,
@@ -160,10 +160,10 @@
   }
  },
  "diagnostics": [
-  "NBA player logs: added 6 box scores, 14404 player-games cached",
+  "NBA player logs: cache already current (14444 player-games, looked back 21 days)",
   "NFL player logs: cache already current (6762 player-games, looked back 21 days)"
  ],
- "generated_at": "2026-12-02T05:04:45+00:00",
+ "generated_at": "2026-12-02T17:49:42+00:00",
  "graded_through": "Week of Nov 30",
  "groups": {
   "Cosmic": {
@@ -5782,10 +5782,10 @@
    "win_rate": 0.45806451612903226
   },
   "Props": {
-   "avg_clv": 0.09742735042735041,
-   "clv_beat_rate": 0.12630579297245964,
-   "clv_n": 1053,
-   "graded": 1313,
+   "avg_clv": 0.0899593572778828,
+   "clv_beat_rate": 0.12570888468809074,
+   "clv_n": 1058,
+   "graded": 1318,
    "label": "Player props",
    "picks": [
     {
@@ -30773,6 +30773,24 @@
      "week": "Week of Nov 30"
     },
     {
+     "closing_price": -125,
+     "clv": 0.0,
+     "edge": 19.867,
+     "ev": 0.3576,
+     "final": "2",
+     "game": "Minnesota Timberwolves @ Portland Trail Blazers",
+     "group": "Props",
+     "lane": "value",
+     "market": "Assists",
+     "pick": "Terrence Shannon Jr. Under 3.5 assists",
+     "player": "Terrence Shannon Jr.",
+     "price": -125,
+     "proj": 2.469,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
      "closing_price": -112,
      "clv": 0.0,
      "edge": 19.527,
@@ -30786,6 +30804,24 @@
      "player": "Giannis Antetokounmpo",
      "price": -112,
      "proj": 26.14,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": 110,
+     "clv": 0.0,
+     "edge": 19.289,
+     "ev": 0.40507,
+     "final": "1",
+     "game": "Minnesota Timberwolves @ Portland Trail Blazers",
+     "group": "Props",
+     "lane": "value",
+     "market": "Rebounds",
+     "pick": "Terrence Shannon Jr. Under 3.5 rebounds",
+     "player": "Terrence Shannon Jr.",
+     "price": 110,
+     "proj": 2.896,
      "result": "W",
      "sport": "NBA",
      "week": "Week of Nov 30"
@@ -30863,6 +30899,24 @@
      "week": "Week of Nov 30"
     },
     {
+     "closing_price": -130,
+     "clv": 0.0,
+     "edge": 16.569,
+     "ev": 0.29314,
+     "final": "8",
+     "game": "Minnesota Timberwolves @ Portland Trail Blazers",
+     "group": "Props",
+     "lane": "value",
+     "market": "Pts+Reb+Ast",
+     "pick": "Sidy Cissoko Under 15.5 pts+reb+ast",
+     "player": "Sidy Cissoko",
+     "price": -130,
+     "proj": 12.164,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
      "closing_price": -106,
      "clv": 0.0,
      "edge": 15.569,
@@ -30877,6 +30931,42 @@
      "price": -106,
      "proj": 7.318,
      "result": "L",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -146,
+     "clv": 0.0,
+     "edge": 14.927,
+     "ev": 0.2515,
+     "final": "0",
+     "game": "Utah Jazz @ Golden State Warriors",
+     "group": "Props",
+     "lane": "value",
+     "market": "Rebounds",
+     "pick": "Josh Green Under 2.5 rebounds",
+     "player": "Josh Green",
+     "price": -146,
+     "proj": 1.736,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": 100,
+     "clv": -7.414,
+     "edge": 14.726,
+     "ev": 0.25397,
+     "final": "2",
+     "game": "Utah Jazz @ Golden State Warriors",
+     "group": "Props",
+     "lane": "value",
+     "market": "Points",
+     "pick": "Josh Green Under 5.5 points",
+     "player": "Josh Green",
+     "price": -138,
+     "proj": 4.226,
+     "result": "W",
      "sport": "NBA",
      "week": "Week of Nov 30"
     },
@@ -30939,16 +31029,16 @@
     "l": 664,
     "p": 0,
     "void": 84,
-    "w": 649
+    "w": 654
    },
    "threshold": 7.0,
-   "win_rate": 0.49428789032749426
+   "win_rate": 0.496206373292868
   },
   "Sides": {
-   "avg_clv": 0.06291986359761295,
-   "clv_beat_rate": 0.3350383631713555,
-   "clv_n": 1173,
-   "graded": 1305,
+   "avg_clv": 0.06286626916524701,
+   "clv_beat_rate": 0.33475298126064734,
+   "clv_n": 1174,
+   "graded": 1306,
    "label": "Moneyline & spread",
    "picks": [
     {
@@ -54336,6 +54426,24 @@
     {
      "closing_price": -110,
      "clv": 0.0,
+     "edge": 10.558,
+     "ev": 0.20155,
+     "final": "113-104",
+     "game": "Minnesota Timberwolves @ Portland Trail Blazers",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Spread",
+     "pick": "Minnesota Timberwolves +3.5",
+     "player": null,
+     "price": -110,
+     "proj": null,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -110,
+     "clv": 0.0,
      "edge": 6.998,
      "ev": 0.1336,
      "final": "57-92",
@@ -54446,16 +54554,16 @@
     "l": 645,
     "p": 1,
     "void": 0,
-    "w": 659
+    "w": 660
    },
    "threshold": 5.0,
-   "win_rate": 0.5053680981595092
+   "win_rate": 0.5057471264367817
   }
  },
  "note": "Sides and props are tracked separately: different models, different data, different thresholds, so a blended number would hide one behind the other. Picks are recorded when published, at the price published. Closing-line value compares that price with the last price seen before kickoff, with the book's margin divided out. Win rate counts wins and losses only. A prop on a player who never took the field is voided by the book and is excluded from the record rather than counted.",
  "pending": {
-  "Cosmic": 64,
-  "Props": 165,
-  "Sides": 249
+  "Cosmic": 75,
+  "Props": 201,
+  "Sides": 278
  }
 }
