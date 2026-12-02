@@ -14,17 +14,17 @@
    "win_rate": 0.5203252032520326
   },
   "value": {
-   "avg_clv": 0.08220085470085471,
-   "clv_beat_rate": 0.23599240265906932,
-   "clv_n": 2106,
-   "graded": 2480,
+   "avg_clv": 0.08431683168316832,
+   "clv_beat_rate": 0.23526638378123527,
+   "clv_n": 2121,
+   "graded": 2495,
    "record": {
-    "l": 1243,
+    "l": 1250,
     "p": 1,
     "void": 79,
-    "w": 1236
+    "w": 1244
    },
-   "win_rate": 0.49858814037918514
+   "win_rate": 0.4987971130713713
   }
  },
  "by_sport": {
@@ -42,17 +42,17 @@
    "win_rate": 0.4880952380952381
   },
   "NBA Props": {
-   "avg_clv": 0.13546718146718145,
-   "clv_beat_rate": 0.1525096525096525,
-   "clv_n": 518,
-   "graded": 650,
+   "avg_clv": 0.14400948766603416,
+   "clv_beat_rate": 0.15370018975332067,
+   "clv_n": 527,
+   "graded": 659,
    "record": {
-    "l": 321,
+    "l": 325,
     "p": 0,
     "void": 24,
-    "w": 329
+    "w": 334
    },
-   "win_rate": 0.5061538461538462
+   "win_rate": 0.5068285280728376
   },
   "NBA Sides": {
    "avg_clv": 0.08696932515337423,
@@ -81,17 +81,17 @@
    "win_rate": 0.42857142857142855
   },
   "NCAAB Sides": {
-   "avg_clv": 0.16865714285714284,
-   "clv_beat_rate": 0.08571428571428572,
-   "clv_n": 35,
-   "graded": 42,
+   "avg_clv": 0.14397560975609755,
+   "clv_beat_rate": 0.07317073170731707,
+   "clv_n": 41,
+   "graded": 48,
    "record": {
-    "l": 23,
+    "l": 26,
     "p": 0,
     "void": 0,
-    "w": 19
+    "w": 22
    },
-   "win_rate": 0.4523809523809524
+   "win_rate": 0.4583333333333333
   },
   "NCAAF Cosmic": {
    "avg_clv": 0.01793103448275863,
@@ -160,10 +160,10 @@
   }
  },
  "diagnostics": [
-  "NFL player logs: cache already current (6783 player-games, looked back 21 days)",
-  "NBA player logs: cache already current (14284 player-games, looked back 21 days)"
+  "NBA player logs: added 6 box scores, 14404 player-games cached",
+  "NFL player logs: cache already current (6762 player-games, looked back 21 days)"
  ],
- "generated_at": "2026-12-01T11:22:17+00:00",
+ "generated_at": "2026-12-02T05:04:45+00:00",
  "graded_through": "Week of Nov 30",
  "groups": {
   "Cosmic": {
@@ -5782,10 +5782,10 @@
    "win_rate": 0.45806451612903226
   },
   "Props": {
-   "avg_clv": 0.09278735632183908,
-   "clv_beat_rate": 0.12547892720306514,
-   "clv_n": 1044,
-   "graded": 1304,
+   "avg_clv": 0.09742735042735041,
+   "clv_beat_rate": 0.12630579297245964,
+   "clv_n": 1053,
+   "graded": 1313,
    "label": "Player props",
    "picks": [
     {
@@ -30771,22 +30771,184 @@
      "result": "L",
      "sport": "NFL",
      "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -112,
+     "clv": 0.0,
+     "edge": 19.527,
+     "ev": 0.36961,
+     "final": "27",
+     "game": "Atlanta Hawks @ Miami Heat",
+     "group": "Props",
+     "lane": "value",
+     "market": "Points",
+     "pick": "Giannis Antetokounmpo Under 29.5 points",
+     "player": "Giannis Antetokounmpo",
+     "price": -112,
+     "proj": 26.14,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -120,
+     "clv": 0.0,
+     "edge": 18.863,
+     "ev": 0.34582,
+     "final": "6",
+     "game": "New York Knicks @ Chicago Bulls",
+     "group": "Props",
+     "lane": "value",
+     "market": "Points",
+     "pick": "Buddy Hield Under 13.5 points",
+     "player": "Buddy Hield",
+     "price": -120,
+     "proj": 10.189,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -108,
+     "clv": 0.99,
+     "edge": 18.554,
+     "ev": 0.36395,
+     "final": "21",
+     "game": "Toronto Raptors @ Houston Rockets",
+     "group": "Props",
+     "lane": "value",
+     "market": "Pts+Reb+Ast",
+     "pick": "Jakob Poeltl Under 20.5 pts+reb+ast",
+     "player": "Jakob Poeltl",
+     "price": -104,
+     "proj": 17.367,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -114,
+     "clv": 0.0,
+     "edge": 17.795,
+     "ev": 0.33404,
+     "final": "1",
+     "game": "Toronto Raptors @ Houston Rockets",
+     "group": "Props",
+     "lane": "value",
+     "market": "Assists",
+     "pick": "Reed Sheppard Under 3.5 assists",
+     "player": "Reed Sheppard",
+     "price": -114,
+     "proj": 2.672,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -136,
+     "clv": 0.0,
+     "edge": 17.312,
+     "ev": 0.30042,
+     "final": "5",
+     "game": "Indiana Pacers @ Cleveland Cavaliers",
+     "group": "Props",
+     "lane": "value",
+     "market": "Points",
+     "pick": "Ivica Zubac Under 14.5 points",
+     "player": "Ivica Zubac",
+     "price": -136,
+     "proj": 11.305,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -106,
+     "clv": 0.0,
+     "edge": 15.569,
+     "ev": 0.30256,
+     "final": "9",
+     "game": "Atlanta Hawks @ Miami Heat",
+     "group": "Props",
+     "lane": "value",
+     "market": "Assists",
+     "pick": "Davion Mitchell Under 8.5 assists",
+     "player": "Davion Mitchell",
+     "price": -106,
+     "proj": 7.318,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -125,
+     "clv": 4.731,
+     "edge": 14.64,
+     "ev": 0.28993,
+     "final": "16",
+     "game": "Memphis Grizzlies @ Philadelphia 76ers",
+     "group": "Props",
+     "lane": "value",
+     "market": "Points",
+     "pick": "Dominick Barlow Under 6.5 points",
+     "player": "Dominick Barlow",
+     "price": -102,
+     "proj": 5.836,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -132,
+     "clv": 0.0,
+     "edge": 13.479,
+     "ev": 0.2369,
+     "final": "9",
+     "game": "Atlanta Hawks @ Miami Heat",
+     "group": "Props",
+     "lane": "value",
+     "market": "Pts+Reb+Ast",
+     "pick": "Kingston Flemings Under 17.5 pts+reb+ast",
+     "player": "Kingston Flemings",
+     "price": -132,
+     "proj": 14.474,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -112,
+     "clv": 0.0,
+     "edge": 9.04,
+     "ev": 0.17111,
+     "final": "31",
+     "game": "Memphis Grizzlies @ Philadelphia 76ers",
+     "group": "Props",
+     "lane": "value",
+     "market": "Pts+Reb+Ast",
+     "pick": "Cedric Coward Under 28.5 pts+reb+ast",
+     "player": "Cedric Coward",
+     "price": -112,
+     "proj": 26.95,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
     }
    ],
    "record": {
-    "l": 660,
+    "l": 664,
     "p": 0,
     "void": 84,
-    "w": 644
+    "w": 649
    },
    "threshold": 7.0,
-   "win_rate": 0.4938650306748466
+   "win_rate": 0.49428789032749426
   },
   "Sides": {
-   "avg_clv": 0.0632433590402742,
-   "clv_beat_rate": 0.33676092544987146,
-   "clv_n": 1167,
-   "graded": 1299,
+   "avg_clv": 0.06291986359761295,
+   "clv_beat_rate": 0.3350383631713555,
+   "clv_n": 1173,
+   "graded": 1305,
    "label": "Moneyline & spread",
    "picks": [
     {
@@ -54170,22 +54332,130 @@
      "result": "L",
      "sport": "NFL",
      "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -110,
+     "clv": 0.0,
+     "edge": 6.998,
+     "ev": 0.1336,
+     "final": "57-92",
+     "game": "Columbia Lions @ St. John's Red Storm",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Spread",
+     "pick": "St. John's Red Storm -28.5",
+     "player": null,
+     "price": -110,
+     "proj": null,
+     "result": "W",
+     "sport": "NCAAB",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -300,
+     "clv": 0.0,
+     "edge": 12.745,
+     "ev": 0.16994,
+     "final": "74-61",
+     "game": "Pittsburgh Panthers @ Missouri Tigers",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Moneyline",
+     "pick": "Missouri Tigers ML",
+     "player": null,
+     "price": -300,
+     "proj": null,
+     "result": "L",
+     "sport": "NCAAB",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -106,
+     "clv": 0.0,
+     "edge": 14.377,
+     "ev": 0.27939,
+     "final": "74-61",
+     "game": "Pittsburgh Panthers @ Missouri Tigers",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Spread",
+     "pick": "Missouri Tigers -7.5",
+     "player": null,
+     "price": -106,
+     "proj": null,
+     "result": "L",
+     "sport": "NCAAB",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -106,
+     "clv": 0.0,
+     "edge": 10.854,
+     "ev": 0.21094,
+     "final": "72-66",
+     "game": "Ole Miss Rebels @ Virginia Tech Hokies",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Spread",
+     "pick": "Virginia Tech Hokies -1.5",
+     "player": null,
+     "price": -106,
+     "proj": null,
+     "result": "L",
+     "sport": "NCAAB",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": 146,
+     "clv": 0.0,
+     "edge": 11.776,
+     "ev": 0.28969,
+     "final": "74-63",
+     "game": "Duke Blue Devils @ Florida Gators",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Moneyline",
+     "pick": "Duke Blue Devils ML",
+     "player": null,
+     "price": 146,
+     "proj": null,
+     "result": "W",
+     "sport": "NCAAB",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -102,
+     "clv": 0.0,
+     "edge": 15.522,
+     "ev": 0.3074,
+     "final": "74-63",
+     "game": "Duke Blue Devils @ Florida Gators",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Spread",
+     "pick": "Duke Blue Devils +3.5",
+     "player": null,
+     "price": -102,
+     "proj": null,
+     "result": "W",
+     "sport": "NCAAB",
+     "week": "Week of Nov 30"
     }
    ],
    "record": {
-    "l": 642,
+    "l": 645,
     "p": 1,
     "void": 0,
-    "w": 656
+    "w": 659
    },
    "threshold": 5.0,
-   "win_rate": 0.5053929121725732
+   "win_rate": 0.5053680981595092
   }
  },
  "note": "Sides and props are tracked separately: different models, different data, different thresholds, so a blended number would hide one behind the other. Picks are recorded when published, at the price published. Closing-line value compares that price with the last price seen before kickoff, with the book's margin divided out. Win rate counts wins and losses only. A prop on a player who never took the field is voided by the book and is excluded from the record rather than counted.",
  "pending": {
   "Cosmic": 64,
-  "Props": 174,
-  "Sides": 255
+  "Props": 165,
+  "Sides": 249
  }
 }

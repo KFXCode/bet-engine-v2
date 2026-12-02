@@ -195666,6 +195666,11 @@
      "2026-12-01T11:22:17+00:00",
      -110,
      -110
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
+     -110,
+     -110
     ]
    ],
    "home": "Denver Broncos",
@@ -195710,6 +195715,11 @@
      "2026-12-01T11:22:17+00:00",
      280,
      -350
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
+     280,
+     -350
     ]
    ],
    "home": "Tampa Bay Buccaneers",
@@ -195752,6 +195762,11 @@
     ],
     [
      "2026-12-01T11:22:17+00:00",
+     -105,
+     -115
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
      -105,
      -115
     ]
@@ -195803,6 +195818,11 @@
      "2026-12-01T11:22:17+00:00",
      240,
      -295
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
+     240,
+     -295
     ]
    ],
    "home": "Tennessee Titans",
@@ -195850,6 +195870,11 @@
     ],
     [
      "2026-12-01T11:22:17+00:00",
+     -105,
+     -115
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
      -105,
      -115
     ]
@@ -195985,6 +196010,11 @@
      "2026-12-01T11:22:17+00:00",
      -114,
      -114
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
+     -114,
+     -114
     ]
    ],
    "home": "Los Angeles Rams",
@@ -196114,6 +196144,11 @@
      "2026-12-01T11:22:17+00:00",
      260,
      -320
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
+     260,
+     -320
     ]
    ],
    "home": "New Orleans Saints",
@@ -196163,6 +196198,11 @@
     ],
     [
      "2026-12-01T11:22:17+00:00",
+     -105,
+     -115
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
      -105,
      -115
     ]
@@ -196216,6 +196256,11 @@
      "2026-12-01T11:22:17+00:00",
      240,
      -295
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
+     240,
+     -295
     ]
    ],
    "home": "Tennessee Titans",
@@ -196265,6 +196310,11 @@
     ],
     [
      "2026-12-01T11:22:17+00:00",
+     -105,
+     -115
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
      -105,
      -115
     ]
@@ -196460,6 +196510,11 @@
      "2026-12-01T11:22:17+00:00",
      260,
      -320
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
+     260,
+     -320
     ]
    ],
    "home": "New Orleans Saints",
@@ -196499,6 +196554,11 @@
      "2026-12-01T11:22:17+00:00",
      -105,
      -115
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
+     -105,
+     -115
     ]
    ],
    "home": "New Orleans Saints",
@@ -196536,6 +196596,11 @@
     ],
     [
      "2026-12-01T11:22:17+00:00",
+     -330,
+     265
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
      -330,
      265
     ]
@@ -196598,12 +196663,13 @@
   },
   {
    "away": "Columbia Lions",
-   "clv": null,
+   "closing_price": -110,
+   "clv": 0.0,
    "commence": "2026-12-01T23:30:00Z",
    "edge": 6.998,
    "ev": 0.1336,
    "event": null,
-   "final": null,
+   "final": "57-92",
    "first_seen": "2026-12-01T03:18:37+00:00",
    "group": "Sides",
    "history": [
@@ -196629,7 +196695,7 @@
    "player": null,
    "price": -110,
    "proj": null,
-   "result": null,
+   "result": "W",
    "selection": "home",
    "sport": "NCAAB",
    "stat_key": null,
@@ -196676,12 +196742,13 @@
   },
   {
    "away": "Pittsburgh Panthers",
-   "clv": null,
+   "closing_price": -300,
+   "clv": 0.0,
    "commence": "2026-12-02T00:00:00Z",
    "edge": 12.745,
    "ev": 0.16994,
    "event": null,
-   "final": null,
+   "final": "74-61",
    "first_seen": "2026-12-01T03:18:37+00:00",
    "group": "Sides",
    "history": [
@@ -196707,7 +196774,7 @@
    "player": null,
    "price": -300,
    "proj": null,
-   "result": null,
+   "result": "L",
    "selection": "home",
    "sport": "NCAAB",
    "stat_key": null,
@@ -196715,12 +196782,13 @@
   },
   {
    "away": "Pittsburgh Panthers",
-   "clv": null,
+   "closing_price": -106,
+   "clv": 0.0,
    "commence": "2026-12-02T00:00:00Z",
    "edge": 14.377,
    "ev": 0.27939,
    "event": null,
-   "final": null,
+   "final": "74-61",
    "first_seen": "2026-12-01T03:18:37+00:00",
    "group": "Sides",
    "history": [
@@ -196746,7 +196814,7 @@
    "player": null,
    "price": -106,
    "proj": null,
-   "result": null,
+   "result": "L",
    "selection": "home",
    "sport": "NCAAB",
    "stat_key": null,
@@ -197100,12 +197168,13 @@
   },
   {
    "away": "Ole Miss Rebels",
-   "clv": null,
+   "closing_price": -106,
+   "clv": 0.0,
    "commence": "2026-12-02T02:00:00Z",
    "edge": 10.854,
    "ev": 0.21094,
    "event": null,
-   "final": null,
+   "final": "72-66",
    "first_seen": "2026-12-01T03:18:37+00:00",
    "group": "Sides",
    "history": [
@@ -197131,7 +197200,7 @@
    "player": null,
    "price": -106,
    "proj": null,
-   "result": null,
+   "result": "L",
    "selection": "home",
    "sport": "NCAAB",
    "stat_key": null,
@@ -197139,12 +197208,13 @@
   },
   {
    "away": "Duke Blue Devils",
-   "clv": null,
+   "closing_price": 146,
+   "clv": 0.0,
    "commence": "2026-12-02T02:30:00Z",
    "edge": 11.776,
    "ev": 0.28969,
    "event": null,
-   "final": null,
+   "final": "74-63",
    "first_seen": "2026-12-01T03:18:37+00:00",
    "group": "Sides",
    "history": [
@@ -197170,7 +197240,7 @@
    "player": null,
    "price": 146,
    "proj": null,
-   "result": null,
+   "result": "W",
    "selection": "away",
    "sport": "NCAAB",
    "stat_key": null,
@@ -197178,12 +197248,13 @@
   },
   {
    "away": "Duke Blue Devils",
-   "clv": null,
+   "closing_price": -102,
+   "clv": 0.0,
    "commence": "2026-12-02T02:30:00Z",
    "edge": 15.522,
    "ev": 0.3074,
    "event": null,
-   "final": null,
+   "final": "74-63",
    "first_seen": "2026-12-01T03:18:37+00:00",
    "group": "Sides",
    "history": [
@@ -197209,7 +197280,7 @@
    "player": null,
    "price": -102,
    "proj": null,
-   "result": null,
+   "result": "W",
    "selection": "away",
    "sport": "NCAAB",
    "stat_key": null,
@@ -197233,6 +197304,11 @@
     ],
     [
      "2026-12-01T11:22:17+00:00",
+     -154,
+     116
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
      -154,
      116
     ]
@@ -197272,6 +197348,11 @@
     ],
     [
      "2026-12-01T11:22:17+00:00",
+     -225,
+     164
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
      -225,
      164
     ]
@@ -197369,6 +197450,11 @@
      "2026-12-01T11:22:17+00:00",
      -114,
      -114
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
+     -114,
+     -114
     ]
    ],
    "home": "Chicago Bears",
@@ -197446,6 +197532,16 @@
      "2026-12-01T11:22:17+00:00",
      900,
      null
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
+     500,
+     null
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
+     900,
+     null
     ]
    ],
    "home": "Seattle Seahawks",
@@ -197513,6 +197609,11 @@
      "2026-12-01T11:22:17+00:00",
      116,
      -154
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
+     116,
+     -154
     ]
    ],
    "home": "Seattle Seahawks",
@@ -197578,6 +197679,11 @@
     ],
     [
      "2026-12-01T11:22:17+00:00",
+     -114,
+     -114
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
      -114,
      -114
     ]
@@ -197706,6 +197812,11 @@
      "2026-12-01T11:22:17+00:00",
      -118,
      -104
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
+     -118,
+     -104
     ]
    ],
    "home": "Atlanta Hawks",
@@ -197761,12 +197872,13 @@
   },
   {
    "away": "Atlanta Hawks",
-   "clv": null,
+   "closing_price": -112,
+   "clv": 0.0,
    "commence": "2026-12-02T00:40:00Z",
    "edge": 19.527,
    "ev": 0.36961,
    "event": "9624072633d6831ccec878409de3e7f8",
-   "final": null,
+   "final": "27",
    "first_seen": "2026-12-01T11:22:17+00:00",
    "group": "Props",
    "history": [
@@ -197787,7 +197899,7 @@
    "player": "Giannis Antetokounmpo",
    "price": -112,
    "proj": 26.14,
-   "result": null,
+   "result": "W",
    "selection": "under",
    "sport": "NBA",
    "stat_key": "player_points",
@@ -197829,12 +197941,13 @@
   },
   {
    "away": "New York Knicks",
-   "clv": null,
+   "closing_price": -120,
+   "clv": 0.0,
    "commence": "2026-12-02T01:10:00Z",
    "edge": 18.863,
    "ev": 0.34582,
    "event": "0afc051c7af2551d2155356da71536b6",
-   "final": null,
+   "final": "6",
    "first_seen": "2026-12-01T11:22:17+00:00",
    "group": "Props",
    "history": [
@@ -197855,7 +197968,7 @@
    "player": "Buddy Hield",
    "price": -120,
    "proj": 10.189,
-   "result": null,
+   "result": "W",
    "selection": "under",
    "sport": "NBA",
    "stat_key": "player_points",
@@ -197863,12 +197976,13 @@
   },
   {
    "away": "Toronto Raptors",
-   "clv": null,
+   "closing_price": -108,
+   "clv": 0.99,
    "commence": "2026-12-02T01:40:00Z",
    "edge": 18.554,
    "ev": 0.36395,
    "event": "53f52d3ce935c2d20ea97b9fa1ee197d",
-   "final": null,
+   "final": "21",
    "first_seen": "2026-12-01T11:22:17+00:00",
    "group": "Props",
    "history": [
@@ -197894,7 +198008,7 @@
    "player": "Jakob Poeltl",
    "price": -104,
    "proj": 17.367,
-   "result": null,
+   "result": "L",
    "selection": "under",
    "sport": "NBA",
    "stat_key": "player_points_rebounds_assists",
@@ -197902,12 +198016,13 @@
   },
   {
    "away": "Toronto Raptors",
-   "clv": null,
+   "closing_price": -114,
+   "clv": 0.0,
    "commence": "2026-12-02T01:40:00Z",
    "edge": 17.795,
    "ev": 0.33404,
    "event": "53f52d3ce935c2d20ea97b9fa1ee197d",
-   "final": null,
+   "final": "1",
    "first_seen": "2026-12-01T11:22:17+00:00",
    "group": "Props",
    "history": [
@@ -197928,7 +198043,7 @@
    "player": "Reed Sheppard",
    "price": -114,
    "proj": 2.672,
-   "result": null,
+   "result": "W",
    "selection": "under",
    "sport": "NBA",
    "stat_key": "player_assists",
@@ -197947,6 +198062,11 @@
    "history": [
     [
      "2026-12-01T11:22:17+00:00",
+     280,
+     null
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
      280,
      null
     ]
@@ -197970,12 +198090,13 @@
   },
   {
    "away": "Indiana Pacers",
-   "clv": null,
+   "closing_price": -136,
+   "clv": 0.0,
    "commence": "2026-12-02T00:10:00Z",
    "edge": 17.312,
    "ev": 0.30042,
    "event": "968478b41b6e76e76d67c222a52b2506",
-   "final": null,
+   "final": "5",
    "first_seen": "2026-12-01T11:22:17+00:00",
    "group": "Props",
    "history": [
@@ -197996,7 +198117,7 @@
    "player": "Ivica Zubac",
    "price": -136,
    "proj": 11.305,
-   "result": null,
+   "result": "W",
    "selection": "under",
    "sport": "NBA",
    "stat_key": "player_points",
@@ -198038,12 +198159,13 @@
   },
   {
    "away": "Atlanta Hawks",
-   "clv": null,
+   "closing_price": -106,
+   "clv": 0.0,
    "commence": "2026-12-02T00:40:00Z",
    "edge": 15.569,
    "ev": 0.30256,
    "event": "9624072633d6831ccec878409de3e7f8",
-   "final": null,
+   "final": "9",
    "first_seen": "2026-12-01T11:22:17+00:00",
    "group": "Props",
    "history": [
@@ -198064,7 +198186,7 @@
    "player": "Davion Mitchell",
    "price": -106,
    "proj": 7.318,
-   "result": null,
+   "result": "L",
    "selection": "under",
    "sport": "NBA",
    "stat_key": "player_assists",
@@ -198145,12 +198267,13 @@
   },
   {
    "away": "Memphis Grizzlies",
-   "clv": null,
+   "closing_price": -125,
+   "clv": 4.731,
    "commence": "2026-12-02T00:10:00Z",
    "edge": 14.64,
    "ev": 0.28993,
    "event": "3247d10b995acdf0f33dcc9a9a41b199",
-   "final": null,
+   "final": "16",
    "first_seen": "2026-12-01T11:22:17+00:00",
    "group": "Props",
    "history": [
@@ -198176,7 +198299,7 @@
    "player": "Dominick Barlow",
    "price": -102,
    "proj": 5.836,
-   "result": null,
+   "result": "L",
    "selection": "under",
    "sport": "NBA",
    "stat_key": "player_points",
@@ -198184,12 +198307,13 @@
   },
   {
    "away": "Atlanta Hawks",
-   "clv": null,
+   "closing_price": -132,
+   "clv": 0.0,
    "commence": "2026-12-02T00:40:00Z",
    "edge": 13.479,
    "ev": 0.2369,
    "event": "9624072633d6831ccec878409de3e7f8",
-   "final": null,
+   "final": "9",
    "first_seen": "2026-12-01T11:22:17+00:00",
    "group": "Props",
    "history": [
@@ -198210,7 +198334,7 @@
    "player": "Kingston Flemings",
    "price": -132,
    "proj": 14.474,
-   "result": null,
+   "result": "W",
    "selection": "under",
    "sport": "NBA",
    "stat_key": "player_points_rebounds_assists",
@@ -198229,6 +198353,11 @@
    "history": [
     [
      "2026-12-01T11:22:17+00:00",
+     480,
+     null
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
      480,
      null
     ]
@@ -198265,6 +198394,11 @@
      "2026-12-01T11:22:17+00:00",
      -122,
      -106
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
+     -122,
+     -106
     ]
    ],
    "home": "Atlanta Falcons",
@@ -198297,6 +198431,11 @@
    "history": [
     [
      "2026-12-01T11:22:17+00:00",
+     102,
+     -136
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
      102,
      -136
     ]
@@ -198333,6 +198472,11 @@
      "2026-12-01T11:22:17+00:00",
      -114,
      -114
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
+     -114,
+     -114
     ]
    ],
    "home": "Atlanta Falcons",
@@ -198354,12 +198498,13 @@
   },
   {
    "away": "Memphis Grizzlies",
-   "clv": null,
+   "closing_price": -112,
+   "clv": 0.0,
    "commence": "2026-12-02T00:10:00Z",
    "edge": 9.04,
    "ev": 0.17111,
    "event": "3247d10b995acdf0f33dcc9a9a41b199",
-   "final": null,
+   "final": "31",
    "first_seen": "2026-12-01T11:22:17+00:00",
    "group": "Props",
    "history": [
@@ -198380,7 +198525,7 @@
    "player": "Cedric Coward",
    "price": -112,
    "proj": 26.95,
-   "result": null,
+   "result": "L",
    "selection": "under",
    "sport": "NBA",
    "stat_key": "player_points_rebounds_assists",
@@ -198400,6 +198545,11 @@
    "history": [
     [
      "2026-12-01T11:22:17+00:00",
+     -104,
+     -112
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
      -104,
      -112
     ]
@@ -198436,6 +198586,11 @@
    "history": [
     [
      "2026-12-01T11:22:17+00:00",
+     -118,
+     -104
+    ],
+    [
+     "2026-12-02T05:04:45+00:00",
      -118,
      -104
     ]
