@@ -60031,7 +60031,7 @@
   "evPctAtFlag": 6.9,
   "closeFairPct": 11.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T15:16:32+00:00",
+  "closeSeenAt": "2026-12-02T16:05:14+00:00",
   "clvPct": 8.64,
   "closed": false
  },
@@ -60231,7 +60231,7 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 27.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T15:16:32+00:00",
+  "closeSeenAt": "2026-12-02T16:05:14+00:00",
   "clvPct": 4.62,
   "closed": false
  },
@@ -60956,7 +60956,7 @@
   "evPctAtFlag": 8.82,
   "closeFairPct": 13.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T15:16:32+00:00",
+  "closeSeenAt": "2026-12-02T16:05:14+00:00",
   "clvPct": 4.0,
   "closed": false
  },
@@ -60981,7 +60981,7 @@
   "evPctAtFlag": 6.2,
   "closeFairPct": 33.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T15:16:32+00:00",
+  "closeSeenAt": "2026-12-02T16:05:14+00:00",
   "clvPct": 7.25,
   "closed": false
  },
@@ -61004,10 +61004,10 @@
   "price": 550,
   "fairPctAtFlag": 16.2,
   "evPctAtFlag": 5.37,
-  "closeFairPct": 16.6,
+  "closeFairPct": 16.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T15:16:32+00:00",
-  "clvPct": 7.9,
+  "closeSeenAt": "2026-12-02T16:05:14+00:00",
+  "clvPct": 9.85,
   "closed": false
  },
  {
@@ -61031,7 +61031,7 @@
   "evPctAtFlag": 8.43,
   "closeFairPct": 18.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T15:16:32+00:00",
+  "closeSeenAt": "2026-12-02T16:05:14+00:00",
   "clvPct": 8.67,
   "closed": false
  },
@@ -61054,10 +61054,35 @@
   "price": 1200,
   "fairPctAtFlag": 8.4,
   "evPctAtFlag": 9.15,
-  "closeFairPct": 8.4,
+  "closeFairPct": 8.2,
+  "closeSource": "LowVig",
+  "closeSeenAt": "2026-12-02T16:05:14+00:00",
+  "clvPct": 6.6,
+  "closed": false
+ },
+ {
+  "key": "d1397f6836338d80ac362c9e85b28c8e|h2h|South Carolina Upstate Spartans|None",
+  "eventId": "d1397f6836338d80ac362c9e85b28c8e",
+  "sport": "NCAAB",
+  "game": "Georgia Southern Eagles at South Carolina Upstate Spartans",
+  "time": "2026-12-03T00:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "South Carolina Upstate Spartans",
+  "line": null,
+  "team": "South Carolina Upstate Spartans",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-02T16:05:14+00:00",
+  "price": 165,
+  "fairPctAtFlag": 39.5,
+  "evPctAtFlag": 4.62,
+  "closeFairPct": 39.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T15:16:32+00:00",
-  "clvPct": 9.2,
+  "closeSeenAt": "2026-12-02T16:05:14+00:00",
+  "clvPct": 4.68,
   "closed": false
  }
 ]
