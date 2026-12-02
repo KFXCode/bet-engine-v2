@@ -60031,7 +60031,7 @@
   "evPctAtFlag": 6.9,
   "closeFairPct": 11.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T00:35:12+00:00",
+  "closeSeenAt": "2026-12-02T13:47:50+00:00",
   "clvPct": 8.64,
   "closed": false
  },
@@ -60231,7 +60231,7 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 27.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T00:35:12+00:00",
+  "closeSeenAt": "2026-12-02T13:47:50+00:00",
   "clvPct": 4.62,
   "closed": false
  },
@@ -60508,7 +60508,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-02T00:35:12+00:00",
   "clvPct": -2.01,
-  "closed": false
+  "closed": true
  },
  {
   "key": "4637c08fac960e514089e8dce0ebaac3|h2h|Duke Blue Devils|None",
@@ -60533,7 +60533,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-02T00:35:12+00:00",
   "clvPct": 2.31,
-  "closed": false
+  "closed": true
  },
  {
   "key": "6109ba6156a70a274f6c68c981a89663|h2h|Oregon Ducks|None",
@@ -60558,7 +60558,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-02T00:35:12+00:00",
   "clvPct": 10.93,
-  "closed": false
+  "closed": true
  },
  {
   "key": "36729573a8fa9bea01f15122ed48bfb4|h2h|UT-Arlington Mavericks|None",
@@ -60583,7 +60583,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-02T00:35:12+00:00",
   "clvPct": 2.34,
-  "closed": false
+  "closed": true
  },
  {
   "key": "4cbd112fa1a3d3c8ff25496ea1d3d878|h2h|Northwestern Wildcats|None",
@@ -60608,7 +60608,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-02T00:35:12+00:00",
   "clvPct": 4.52,
-  "closed": false
+  "closed": true
  },
  {
   "key": "9624072633d6831ccec878409de3e7f8|player_assists|Dyson Daniels|5.5|Dyson Daniels Over 5.5|None",
@@ -60633,7 +60633,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-02T00:35:12+00:00",
   "clvPct": -0.7,
-  "closed": false
+  "closed": true
  },
  {
   "key": "9624072633d6831ccec878409de3e7f8|player_assists|Klay Thompson|1.5|Klay Thompson Under 1.5|None",
@@ -60658,7 +60658,7 @@
   "closeSource": "BetOnline",
   "closeSeenAt": "2026-12-02T00:35:12+00:00",
   "clvPct": -3.61,
-  "closed": false
+  "closed": true
  },
  {
   "key": "344367b3e8a66615c9965b38e6b17f70|h2h|Drexel Dragons|None",
@@ -60783,7 +60783,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-02T00:35:12+00:00",
   "clvPct": 2.1,
-  "closed": false
+  "closed": true
  },
  {
   "key": "cc139bd079840111d83d62bc353b6f46|h2h|San Jose Sharks|None",
@@ -60808,7 +60808,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-02T00:35:12+00:00",
   "clvPct": 2.85,
-  "closed": false
+  "closed": true
  },
  {
   "key": "0afc051c7af2551d2155356da71536b6|player_assists|Jalen Smith|1.5|Jalen Smith Under 1.5|None",
@@ -60833,7 +60833,7 @@
   "closeSource": "BetOnline",
   "closeSeenAt": "2026-12-02T00:35:12+00:00",
   "clvPct": 3.97,
-  "closed": false
+  "closed": true
  },
  {
   "key": "0afc051c7af2551d2155356da71536b6|player_threes|Mikal Bridges|1.5|Mikal Bridges Over 1.5|None",
@@ -60858,7 +60858,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-02T00:35:12+00:00",
   "clvPct": 6.22,
-  "closed": false
+  "closed": true
  },
  {
   "key": "9624072633d6831ccec878409de3e7f8|player_points|Klay Thompson|12.5|Klay Thompson Under 12.5|None",
@@ -60883,7 +60883,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-02T00:35:12+00:00",
   "clvPct": 4.75,
-  "closed": false
+  "closed": true
  },
  {
   "key": "9624072633d6831ccec878409de3e7f8|player_threes|Jalen Johnson|1.5|Jalen Johnson Over 1.5|None",
@@ -60908,7 +60908,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-02T00:35:12+00:00",
   "clvPct": 9.91,
-  "closed": false
+  "closed": true
  },
  {
   "key": "53f52d3ce935c2d20ea97b9fa1ee197d|player_assists|Alperen Sengun|6.5|Alperen Sengun Over 6.5|None",
@@ -60933,6 +60933,106 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-02T00:35:12+00:00",
   "clvPct": 4.83,
+  "closed": true
+ },
+ {
+  "key": "879ba90885cce758963da331d6a64a78|h2h|Ball State Cardinals|None",
+  "eventId": "879ba90885cce758963da331d6a64a78",
+  "sport": "NCAAB",
+  "game": "Ball State Cardinals at Akron Zips",
+  "time": "2026-12-03T00:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Ball State Cardinals",
+  "line": null,
+  "team": "Ball State Cardinals",
+  "point": null,
+  "book": "espnbet",
+  "bookName": "ESPN Bet",
+  "flaggedAt": "2026-12-02T13:47:50+00:00",
+  "price": 700,
+  "fairPctAtFlag": 13.6,
+  "evPctAtFlag": 8.82,
+  "closeFairPct": 13.6,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-02T13:47:50+00:00",
+  "clvPct": 8.8,
+  "closed": false
+ },
+ {
+  "key": "553f927b33101f213f02080af0b0aa8f|h2h|Philadelphia 76ers|None",
+  "eventId": "553f927b33101f213f02080af0b0aa8f",
+  "sport": "NBA",
+  "game": "Denver Nuggets at Philadelphia 76ers",
+  "time": "2026-12-03T00:10:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Philadelphia 76ers",
+  "line": null,
+  "team": "Philadelphia 76ers",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-02T13:47:50+00:00",
+  "price": 225,
+  "fairPctAtFlag": 32.7,
+  "evPctAtFlag": 6.2,
+  "closeFairPct": 32.7,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-02T13:47:50+00:00",
+  "clvPct": 6.28,
+  "closed": false
+ },
+ {
+  "key": "b2964a40c3da5b5249820ce8f6797cff|h2h|Louisiana Tech Bulldogs|None",
+  "eventId": "b2964a40c3da5b5249820ce8f6797cff",
+  "sport": "NCAAB",
+  "game": "Louisiana Tech Bulldogs at Texas State Bobcats",
+  "time": "2026-12-03T01:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Louisiana Tech Bulldogs",
+  "line": null,
+  "team": "Louisiana Tech Bulldogs",
+  "point": null,
+  "book": "draftkings",
+  "bookName": "DraftKings",
+  "flaggedAt": "2026-12-02T13:47:50+00:00",
+  "price": 550,
+  "fairPctAtFlag": 16.2,
+  "evPctAtFlag": 5.37,
+  "closeFairPct": 16.2,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-02T13:47:50+00:00",
+  "clvPct": 5.3,
+  "closed": false
+ },
+ {
+  "key": "08eea00093454e2dd82966653810392e|h2h|Brooklyn Nets|None",
+  "eventId": "08eea00093454e2dd82966653810392e",
+  "sport": "NBA",
+  "game": "Brooklyn Nets at Oklahoma City Thunder",
+  "time": "2026-12-03T01:10:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Brooklyn Nets",
+  "line": null,
+  "team": "Brooklyn Nets",
+  "point": null,
+  "book": "espnbet",
+  "bookName": "ESPN Bet",
+  "flaggedAt": "2026-12-02T13:47:50+00:00",
+  "price": 475,
+  "fairPctAtFlag": 18.9,
+  "evPctAtFlag": 8.43,
+  "closeFairPct": 18.9,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-02T13:47:50+00:00",
+  "clvPct": 8.67,
   "closed": false
  }
 ]
