@@ -60031,7 +60031,7 @@
   "evPctAtFlag": 6.9,
   "closeFairPct": 11.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T13:47:50+00:00",
+  "closeSeenAt": "2026-12-02T15:16:32+00:00",
   "clvPct": 8.64,
   "closed": false
  },
@@ -60231,7 +60231,7 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 27.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T13:47:50+00:00",
+  "closeSeenAt": "2026-12-02T15:16:32+00:00",
   "clvPct": 4.62,
   "closed": false
  },
@@ -60954,10 +60954,10 @@
   "price": 700,
   "fairPctAtFlag": 13.6,
   "evPctAtFlag": 8.82,
-  "closeFairPct": 13.6,
+  "closeFairPct": 13.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T13:47:50+00:00",
-  "clvPct": 8.8,
+  "closeSeenAt": "2026-12-02T15:16:32+00:00",
+  "clvPct": 4.0,
   "closed": false
  },
  {
@@ -60979,10 +60979,10 @@
   "price": 225,
   "fairPctAtFlag": 32.7,
   "evPctAtFlag": 6.2,
-  "closeFairPct": 32.7,
+  "closeFairPct": 33.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T13:47:50+00:00",
-  "clvPct": 6.28,
+  "closeSeenAt": "2026-12-02T15:16:32+00:00",
+  "clvPct": 7.25,
   "closed": false
  },
  {
@@ -61004,10 +61004,10 @@
   "price": 550,
   "fairPctAtFlag": 16.2,
   "evPctAtFlag": 5.37,
-  "closeFairPct": 16.2,
+  "closeFairPct": 16.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T13:47:50+00:00",
-  "clvPct": 5.3,
+  "closeSeenAt": "2026-12-02T15:16:32+00:00",
+  "clvPct": 7.9,
   "closed": false
  },
  {
@@ -61031,8 +61031,33 @@
   "evPctAtFlag": 8.43,
   "closeFairPct": 18.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T13:47:50+00:00",
+  "closeSeenAt": "2026-12-02T15:16:32+00:00",
   "clvPct": 8.67,
+  "closed": false
+ },
+ {
+  "key": "ee847772b19f78893a19acaebdfd4906|h2h|UL Monroe Warhawks|None",
+  "eventId": "ee847772b19f78893a19acaebdfd4906",
+  "sport": "NCAAB",
+  "game": "UL Monroe Warhawks at Lamar Cardinals",
+  "time": "2026-12-03T00:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "UL Monroe Warhawks",
+  "line": null,
+  "team": "UL Monroe Warhawks",
+  "point": null,
+  "book": "espnbet",
+  "bookName": "ESPN Bet",
+  "flaggedAt": "2026-12-02T15:16:32+00:00",
+  "price": 1200,
+  "fairPctAtFlag": 8.4,
+  "evPctAtFlag": 9.15,
+  "closeFairPct": 8.4,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-02T15:16:32+00:00",
+  "clvPct": 9.2,
   "closed": false
  }
 ]
