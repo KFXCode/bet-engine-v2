@@ -60031,7 +60031,7 @@
   "evPctAtFlag": 6.9,
   "closeFairPct": 10.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T17:52:40+00:00",
+  "closeSeenAt": "2026-12-02T18:35:12+00:00",
   "clvPct": -1.06,
   "closed": false
  },
@@ -60231,7 +60231,7 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 27.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T17:52:40+00:00",
+  "closeSeenAt": "2026-12-02T18:35:12+00:00",
   "clvPct": 4.25,
   "closed": false
  },
@@ -60956,7 +60956,7 @@
   "evPctAtFlag": 8.82,
   "closeFairPct": 13.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T17:52:40+00:00",
+  "closeSeenAt": "2026-12-02T18:35:12+00:00",
   "clvPct": 7.2,
   "closed": false
  },
@@ -60979,10 +60979,10 @@
   "price": 225,
   "fairPctAtFlag": 32.7,
   "evPctAtFlag": 6.2,
-  "closeFairPct": 32.4,
+  "closeFairPct": 28.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T17:52:40+00:00",
-  "clvPct": 5.3,
+  "closeSeenAt": "2026-12-02T18:35:12+00:00",
+  "clvPct": -7.05,
   "closed": false
  },
  {
@@ -61006,7 +61006,7 @@
   "evPctAtFlag": 5.37,
   "closeFairPct": 17.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T17:52:40+00:00",
+  "closeSeenAt": "2026-12-02T18:35:12+00:00",
   "clvPct": 16.35,
   "closed": false
  },
@@ -61029,10 +61029,10 @@
   "price": 475,
   "fairPctAtFlag": 18.9,
   "evPctAtFlag": 8.43,
-  "closeFairPct": 18.4,
+  "closeFairPct": 18.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T17:52:40+00:00",
-  "clvPct": 5.8,
+  "closeSeenAt": "2026-12-02T18:35:12+00:00",
+  "clvPct": 6.37,
   "closed": false
  },
  {
@@ -61056,7 +61056,7 @@
   "evPctAtFlag": 9.15,
   "closeFairPct": 8.2,
   "closeSource": "LowVig",
-  "closeSeenAt": "2026-12-02T17:52:40+00:00",
+  "closeSeenAt": "2026-12-02T18:35:12+00:00",
   "clvPct": 6.6,
   "closed": false
  },
@@ -61081,7 +61081,7 @@
   "evPctAtFlag": 4.62,
   "closeFairPct": 39.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T17:52:40+00:00",
+  "closeSeenAt": "2026-12-02T18:35:12+00:00",
   "clvPct": 4.68,
   "closed": false
  },
@@ -61106,7 +61106,7 @@
   "evPctAtFlag": 4.45,
   "closeFairPct": 10.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T17:52:40+00:00",
+  "closeSeenAt": "2026-12-02T18:35:12+00:00",
   "clvPct": 4.0,
   "closed": false
  },
@@ -61131,7 +61131,7 @@
   "evPctAtFlag": 6.29,
   "closeFairPct": 10.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T17:52:40+00:00",
+  "closeSeenAt": "2026-12-02T18:35:12+00:00",
   "clvPct": 6.0,
   "closed": false
  },
@@ -61154,10 +61154,35 @@
   "price": 600,
   "fairPctAtFlag": 15.5,
   "evPctAtFlag": 8.33,
-  "closeFairPct": 15.5,
+  "closeFairPct": 14.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-02T17:52:40+00:00",
-  "clvPct": 8.5,
+  "closeSeenAt": "2026-12-02T18:35:12+00:00",
+  "clvPct": 0.8,
+  "closed": false
+ },
+ {
+  "key": "dff2d965dcd6eaf286ec34a1be7bb4ec|h2h|New Hampshire Wildcats|None",
+  "eventId": "dff2d965dcd6eaf286ec34a1be7bb4ec",
+  "sport": "NCAAB",
+  "game": "Harvard Crimson at New Hampshire Wildcats",
+  "time": "2026-12-02T23:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "New Hampshire Wildcats",
+  "line": null,
+  "team": "New Hampshire Wildcats",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-02T18:35:12+00:00",
+  "price": 210,
+  "fairPctAtFlag": 33.7,
+  "evPctAtFlag": 4.41,
+  "closeFairPct": 33.7,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-02T18:35:12+00:00",
+  "clvPct": 4.47,
   "closed": false
  }
 ]
