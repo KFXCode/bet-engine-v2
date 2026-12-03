@@ -60031,7 +60031,7 @@
   "evPctAtFlag": 6.9,
   "closeFairPct": 10.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-03T18:35:10+00:00",
+  "closeSeenAt": "2026-12-03T19:54:05+00:00",
   "clvPct": -1.06,
   "closed": false
  },
@@ -60231,7 +60231,7 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 28.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-03T18:35:10+00:00",
+  "closeSeenAt": "2026-12-03T19:54:05+00:00",
   "clvPct": 6.5,
   "closed": false
  },
@@ -61704,10 +61704,10 @@
   "price": 188,
   "fairPctAtFlag": 36.3,
   "evPctAtFlag": 4.66,
-  "closeFairPct": 34.4,
+  "closeFairPct": 35.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-03T18:35:10+00:00",
-  "clvPct": -0.93,
+  "closeSeenAt": "2026-12-03T19:54:05+00:00",
+  "clvPct": 1.95,
   "closed": false
  },
  {
@@ -61729,10 +61729,10 @@
   "price": 260,
   "fairPctAtFlag": 29.2,
   "evPctAtFlag": 5.12,
-  "closeFairPct": 29.2,
+  "closeFairPct": 27.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-03T18:35:10+00:00",
-  "clvPct": 5.12,
+  "closeSeenAt": "2026-12-03T19:54:05+00:00",
+  "clvPct": -1.72,
   "closed": false
  }
 ]
