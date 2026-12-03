@@ -60031,7 +60031,7 @@
   "evPctAtFlag": 6.9,
   "closeFairPct": 10.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-03T22:50:11+00:00",
+  "closeSeenAt": "2026-12-03T23:45:15+00:00",
   "clvPct": -1.06,
   "closed": false
  },
@@ -60231,7 +60231,7 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 28.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-03T22:50:11+00:00",
+  "closeSeenAt": "2026-12-03T23:45:15+00:00",
   "clvPct": 6.5,
   "closed": false
  },
@@ -61704,10 +61704,10 @@
   "price": 188,
   "fairPctAtFlag": 36.3,
   "evPctAtFlag": 4.66,
-  "closeFairPct": 35.4,
+  "closeFairPct": 35.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-03T22:50:11+00:00",
-  "clvPct": 1.95,
+  "closeSeenAt": "2026-12-03T23:45:15+00:00",
+  "clvPct": 1.66,
   "closed": false
  },
  {
@@ -61731,7 +61731,7 @@
   "evPctAtFlag": 5.12,
   "closeFairPct": 29.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-03T22:50:11+00:00",
+  "closeSeenAt": "2026-12-03T23:45:15+00:00",
   "clvPct": 5.48,
   "closed": false
  },
@@ -61758,7 +61758,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-03T22:50:11+00:00",
   "clvPct": -3.25,
-  "closed": false
+  "closed": true
  },
  {
   "key": "8710b631f69438db26a552b01d05929e|player_threes|AJ Dybantsa|1.5|AJ Dybantsa Over 1.5|None",
@@ -61781,7 +61781,7 @@
   "evPctAtFlag": 7.58,
   "closeFairPct": 41.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-03T22:50:11+00:00",
+  "closeSeenAt": "2026-12-03T23:45:15+00:00",
   "clvPct": 7.64,
   "closed": false
  },
@@ -61804,10 +61804,35 @@
   "price": -122,
   "fairPctAtFlag": 57.2,
   "evPctAtFlag": 4.02,
-  "closeFairPct": 57.2,
+  "closeFairPct": 56.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-03T22:50:11+00:00",
-  "clvPct": 4.09,
+  "closeSeenAt": "2026-12-03T23:45:15+00:00",
+  "clvPct": 3.36,
+  "closed": false
+ },
+ {
+  "key": "74a492badcfb5a143c15071563f351b9|h2h|Columbus Blue Jackets|None",
+  "eventId": "74a492badcfb5a143c15071563f351b9",
+  "sport": "NHL",
+  "game": "Columbus Blue Jackets at Carolina Hurricanes",
+  "time": "2026-12-04T00:10:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Columbus Blue Jackets",
+  "line": null,
+  "team": "Columbus Blue Jackets",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-03T23:45:15+00:00",
+  "price": 270,
+  "fairPctAtFlag": 28.7,
+  "evPctAtFlag": 6.14,
+  "closeFairPct": 28.7,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-03T23:45:15+00:00",
+  "clvPct": 6.19,
   "closed": false
  }
 ]
