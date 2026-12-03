@@ -60031,7 +60031,7 @@
   "evPctAtFlag": 6.9,
   "closeFairPct": 10.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-03T21:50:18+00:00",
+  "closeSeenAt": "2026-12-03T22:50:11+00:00",
   "clvPct": -1.06,
   "closed": false
  },
@@ -60231,7 +60231,7 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 28.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-03T21:50:18+00:00",
+  "closeSeenAt": "2026-12-03T22:50:11+00:00",
   "clvPct": 6.5,
   "closed": false
  },
@@ -61706,7 +61706,7 @@
   "evPctAtFlag": 4.66,
   "closeFairPct": 35.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-03T21:50:18+00:00",
+  "closeSeenAt": "2026-12-03T22:50:11+00:00",
   "clvPct": 1.95,
   "closed": false
  },
@@ -61731,7 +61731,7 @@
   "evPctAtFlag": 5.12,
   "closeFairPct": 29.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-03T21:50:18+00:00",
+  "closeSeenAt": "2026-12-03T22:50:11+00:00",
   "clvPct": 5.48,
   "closed": false
  },
@@ -61754,10 +61754,10 @@
   "price": 150,
   "fairPctAtFlag": 42.9,
   "evPctAtFlag": 7.22,
-  "closeFairPct": 42.9,
-  "closeSource": "LowVig",
-  "closeSeenAt": "2026-12-03T21:50:18+00:00",
-  "clvPct": 7.25,
+  "closeFairPct": 38.7,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-03T22:50:11+00:00",
+  "clvPct": -3.25,
   "closed": false
  },
  {
@@ -61781,8 +61781,33 @@
   "evPctAtFlag": 7.58,
   "closeFairPct": 41.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-03T21:50:18+00:00",
+  "closeSeenAt": "2026-12-03T22:50:11+00:00",
   "clvPct": 7.64,
+  "closed": false
+ },
+ {
+  "key": "06e52a676b516186989e3b181a37c8a7|player_receptions|Josh Downs|3.5|Josh Downs Under 3.5|None",
+  "eventId": "06e52a676b516186989e3b181a37c8a7",
+  "sport": "NFL",
+  "game": "Kansas City Chiefs at Los Angeles Rams",
+  "time": "2026-12-04T01:15:00Z",
+  "market": "Receptions",
+  "marketKey": "player_receptions",
+  "player": "Josh Downs",
+  "name": "Under",
+  "line": 3.5,
+  "team": "Josh Downs Under 3.5",
+  "point": null,
+  "book": "draftkings",
+  "bookName": "DraftKings",
+  "flaggedAt": "2026-12-03T22:50:11+00:00",
+  "price": -122,
+  "fairPctAtFlag": 57.2,
+  "evPctAtFlag": 4.02,
+  "closeFairPct": 57.2,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-03T22:50:11+00:00",
+  "clvPct": 4.09,
   "closed": false
  }
 ]
