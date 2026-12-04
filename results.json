@@ -14,15 +14,15 @@
    "win_rate": 0.5241935483870968
   },
   "value": {
-   "avg_clv": 0.07802218114602588,
-   "clv_beat_rate": 0.23151571164510165,
-   "clv_n": 2164,
-   "graded": 2535,
+   "avg_clv": 0.07997745052922227,
+   "clv_beat_rate": 0.23147722043258168,
+   "clv_n": 2173,
+   "graded": 2545,
    "record": {
-    "l": 1267,
+    "l": 1272,
     "p": 1,
     "void": 82,
-    "w": 1267
+    "w": 1272
    },
    "win_rate": 0.5
   }
@@ -42,17 +42,17 @@
    "win_rate": 0.5113636363636364
   },
   "NBA Props": {
-   "avg_clv": 0.11851978417266187,
-   "clv_beat_rate": 0.14928057553956833,
-   "clv_n": 556,
-   "graded": 685,
+   "avg_clv": 0.1205222816399287,
+   "clv_beat_rate": 0.1497326203208556,
+   "clv_n": 561,
+   "graded": 690,
    "record": {
-    "l": 338,
+    "l": 341,
     "p": 0,
     "void": 27,
-    "w": 347
+    "w": 349
    },
-   "win_rate": 0.5065693430656935
+   "win_rate": 0.5057971014492754
   },
   "NBA Sides": {
    "avg_clv": 0.08194219653179191,
@@ -120,30 +120,30 @@
    "win_rate": 0.522867737948084
   },
   "NFL Cosmic": {
-   "avg_clv": -0.2785857142857143,
-   "clv_beat_rate": 0.32857142857142857,
-   "clv_n": 70,
-   "graded": 84,
+   "avg_clv": -0.27466197183098595,
+   "clv_beat_rate": 0.323943661971831,
+   "clv_n": 71,
+   "graded": 85,
    "record": {
-    "l": 50,
+    "l": 51,
     "p": 1,
     "void": 0,
     "w": 33
    },
-   "win_rate": 0.39759036144578314
+   "win_rate": 0.39285714285714285
   },
   "NFL Props": {
-   "avg_clv": 0.050756653992395435,
-   "clv_beat_rate": 0.09885931558935361,
-   "clv_n": 526,
-   "graded": 654,
+   "avg_clv": 0.05647735849056604,
+   "clv_beat_rate": 0.1,
+   "clv_n": 530,
+   "graded": 659,
    "record": {
-    "l": 339,
+    "l": 341,
     "p": 0,
     "void": 60,
-    "w": 315
+    "w": 318
    },
-   "win_rate": 0.481651376146789
+   "win_rate": 0.48254931714719274
   },
   "NFL Sides": {
    "avg_clv": -0.14079523809523808,
@@ -160,17 +160,17 @@
   }
  },
  "diagnostics": [
-  "NBA player logs: cache already current (14673 player-games, looked back 21 days)",
-  "NFL player logs: cache already current (6762 player-games, looked back 21 days)"
+  "NFL player logs: cache already current (6781 player-games, looked back 21 days)",
+  "NBA player logs: cache already current (14738 player-games, looked back 21 days)"
  ],
- "generated_at": "2026-12-03T21:43:13+00:00",
+ "generated_at": "2026-12-04T11:14:00+00:00",
  "graded_through": "Week of Nov 30",
  "groups": {
   "Cosmic": {
-   "avg_clv": -0.03268560606060606,
-   "clv_beat_rate": 0.2840909090909091,
-   "clv_n": 264,
-   "graded": 317,
+   "avg_clv": -0.0325622641509434,
+   "clv_beat_rate": 0.2830188679245283,
+   "clv_n": 265,
+   "graded": 318,
    "label": "Cosmic picks",
    "picks": [
     {
@@ -5718,6 +5718,24 @@
      "week": "Week of Nov 23"
     },
     {
+     "closing_price": -104,
+     "clv": 0.0,
+     "edge": 18.955,
+     "ev": 0.3718,
+     "final": "17-10",
+     "game": "Kansas City Chiefs @ Los Angeles Rams",
+     "group": "Cosmic",
+     "lane": "cosmic",
+     "market": "Moneyline",
+     "pick": "Los Angeles Rams ML",
+     "player": null,
+     "price": -104,
+     "proj": null,
+     "result": "L",
+     "sport": "NFL",
+     "week": "Week of Nov 30"
+    },
+    {
      "closing_price": 215,
      "clv": 0.0,
      "edge": 4.671,
@@ -5881,19 +5899,19 @@
     }
    ],
    "record": {
-    "l": 170,
+    "l": 171,
     "p": 1,
     "void": 0,
     "w": 146
    },
    "threshold": null,
-   "win_rate": 0.4620253164556962
+   "win_rate": 0.4605678233438486
   },
   "Props": {
-   "avg_clv": 0.08557763401109057,
-   "clv_beat_rate": 0.12476894639556377,
-   "clv_n": 1082,
-   "graded": 1339,
+   "avg_clv": 0.08940971585701192,
+   "clv_beat_rate": 0.12557286892758937,
+   "clv_n": 1091,
+   "graded": 1349,
    "label": "Player props",
    "picks": [
     {
@@ -30755,6 +30773,60 @@
      "week": "Week of Nov 23"
     },
     {
+     "closing_price": -186,
+     "clv": 3.235,
+     "edge": 19.614,
+     "ev": 0.31873,
+     "final": "2",
+     "game": "Kansas City Chiefs @ Los Angeles Rams",
+     "group": "Props",
+     "lane": "value",
+     "market": "Receptions",
+     "pick": "Blake Corum Under 2.5 receptions",
+     "player": "Blake Corum",
+     "price": -160,
+     "proj": 1.489,
+     "result": "W",
+     "sport": "NFL",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -113,
+     "clv": 0.0,
+     "edge": 18.47,
+     "ev": 0.34672,
+     "final": "3",
+     "game": "Kansas City Chiefs @ Los Angeles Rams",
+     "group": "Props",
+     "lane": "value",
+     "market": "Receiving yards",
+     "pick": "Blake Corum Under 15.5 receiving yards",
+     "player": "Blake Corum",
+     "price": -114,
+     "proj": 12.525,
+     "result": "W",
+     "sport": "NFL",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -114,
+     "clv": 0.0,
+     "edge": 15.122,
+     "ev": 0.28387,
+     "final": "107",
+     "game": "Kansas City Chiefs @ Los Angeles Rams",
+     "group": "Props",
+     "lane": "value",
+     "market": "Rushing yards",
+     "pick": "Blake Corum Under 73.5 rushing yards",
+     "player": "Blake Corum",
+     "price": -114,
+     "proj": 62.491,
+     "result": "L",
+     "sport": "NFL",
+     "week": "Week of Nov 30"
+    },
+    {
      "closing_price": -102,
      "clv": 0.0,
      "edge": 12.258,
@@ -30770,6 +30842,24 @@
      "proj": 8.65,
      "result": "L",
      "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -225,
+     "clv": 0.0,
+     "edge": 18.491,
+     "ev": 0.26709,
+     "final": "3",
+     "game": "Kansas City Chiefs @ Los Angeles Rams",
+     "group": "Props",
+     "lane": "value",
+     "market": "Receptions",
+     "pick": "Emmett Johnson Over 1.5 receptions",
+     "player": "Emmett Johnson",
+     "price": -225,
+     "proj": 3.63,
+     "result": "W",
+     "sport": "NFL",
      "week": "Week of Nov 30"
     },
     {
@@ -30986,6 +31076,24 @@
      "proj": 2.672,
      "result": "W",
      "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": null,
+     "clv": null,
+     "edge": 17.364,
+     "ev": 0.65984,
+     "final": "0 TD",
+     "game": "Kansas City Chiefs @ Los Angeles Rams",
+     "group": "Props",
+     "lane": "value",
+     "market": "Anytime TD",
+     "pick": "Emmett Johnson anytime TD",
+     "player": "Emmett Johnson",
+     "price": 280,
+     "proj": 0.574,
+     "result": "L",
+     "sport": "NFL",
      "week": "Week of Nov 30"
     },
     {
@@ -31563,16 +31671,106 @@
      "result": "L",
      "sport": "NBA",
      "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -115,
+     "clv": 0.0,
+     "edge": 16.026,
+     "ev": 0.29961,
+     "final": "5",
+     "game": "Cleveland Cavaliers @ Chicago Bulls",
+     "group": "Props",
+     "lane": "value",
+     "market": "Rebounds",
+     "pick": "Jaylon Tyson Under 4.5 rebounds",
+     "player": "Jaylon Tyson",
+     "price": -115,
+     "proj": 3.59,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -125,
+     "clv": 0.0,
+     "edge": 13.746,
+     "ev": 0.24742,
+     "final": "15",
+     "game": "Utah Jazz @ Portland Trail Blazers",
+     "group": "Props",
+     "lane": "value",
+     "market": "Pts+Reb+Ast",
+     "pick": "Brice Sensabaugh Under 22.5 pts+reb+ast",
+     "player": "Brice Sensabaugh",
+     "price": -125,
+     "proj": 18.757,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": 112,
+     "clv": 1.716,
+     "edge": 11.729,
+     "ev": 0.25803,
+     "final": "2",
+     "game": "Washington Wizards @ Miami Heat",
+     "group": "Props",
+     "lane": "value",
+     "market": "Assists",
+     "pick": "Pelle Larsson Over 3.5 assists",
+     "player": "Pelle Larsson",
+     "price": 120,
+     "proj": 4.027,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -136,
+     "clv": 0.0,
+     "edge": 10.08,
+     "ev": 0.17492,
+     "final": "22",
+     "game": "Utah Jazz @ Portland Trail Blazers",
+     "group": "Props",
+     "lane": "value",
+     "market": "Points",
+     "pick": "Darryn Peterson Under 18.5 points",
+     "player": "Darryn Peterson",
+     "price": -136,
+     "proj": 16.356,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -146,
+     "clv": 0.0,
+     "edge": 9.856,
+     "ev": 0.16607,
+     "final": "0",
+     "game": "Utah Jazz @ Portland Trail Blazers",
+     "group": "Props",
+     "lane": "value",
+     "market": "Rebounds",
+     "pick": "Brice Sensabaugh Under 4.5 rebounds",
+     "player": "Brice Sensabaugh",
+     "price": -146,
+     "proj": 3.646,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
     }
    ],
    "record": {
-    "l": 677,
+    "l": 682,
     "p": 0,
     "void": 87,
-    "w": 662
+    "w": 667
    },
    "threshold": 7.0,
-   "win_rate": 0.4943988050784167
+   "win_rate": 0.49444032616753153
   },
   "Sides": {
    "avg_clv": 0.06212542087542087,
@@ -55354,8 +55552,8 @@
  },
  "note": "Sides and props are tracked separately: different models, different data, different thresholds, so a blended number would hide one behind the other. Picks are recorded when published, at the price published. Closing-line value compares that price with the last price seen before kickoff, with the book's margin divided out. Win rate counts wins and losses only. A prop on a player who never took the field is voided by the book and is excluded from the record rather than counted.",
  "pending": {
-  "Cosmic": 74,
-  "Props": 200,
-  "Sides": 275
+  "Cosmic": 73,
+  "Props": 193,
+  "Sides": 280
  }
 }

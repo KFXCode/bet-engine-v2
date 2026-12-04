@@ -60031,7 +60031,7 @@
   "evPctAtFlag": 6.9,
   "closeFairPct": 10.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-04T01:25:04+00:00",
+  "closeSeenAt": "2026-12-04T11:14:10+00:00",
   "clvPct": -1.06,
   "closed": false
  },
@@ -60231,7 +60231,7 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 28.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-04T01:25:04+00:00",
+  "closeSeenAt": "2026-12-04T11:14:10+00:00",
   "clvPct": 6.5,
   "closed": false
  },
@@ -61733,7 +61733,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-04T01:25:04+00:00",
   "clvPct": 5.48,
-  "closed": false
+  "closed": true
  },
  {
   "key": "666c5f86d3a66590f5bfd9a9c81bb436|h2h|Vermont Catamounts|None",
@@ -61883,6 +61883,31 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-04T01:25:04+00:00",
   "clvPct": 4.15,
+  "closed": true
+ },
+ {
+  "key": "9af19762d8ba8abd4f060915e666b3c8|h2h|Kansas St Wildcats|None",
+  "eventId": "9af19762d8ba8abd4f060915e666b3c8",
+  "sport": "NCAAB",
+  "game": "Kansas St Wildcats at Seton Hall Pirates",
+  "time": "2026-12-05T00:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Kansas St Wildcats",
+  "line": null,
+  "team": "Kansas St Wildcats",
+  "point": null,
+  "book": "williamhill_us",
+  "bookName": "Caesars",
+  "flaggedAt": "2026-12-04T11:14:10+00:00",
+  "price": 345,
+  "fairPctAtFlag": 23.7,
+  "evPctAtFlag": 5.31,
+  "closeFairPct": 23.7,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-04T11:14:10+00:00",
+  "clvPct": 5.47,
   "closed": false
  }
 ]
