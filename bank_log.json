@@ -60031,7 +60031,7 @@
   "evPctAtFlag": 6.9,
   "closeFairPct": 10.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-04T00:35:13+00:00",
+  "closeSeenAt": "2026-12-04T01:25:04+00:00",
   "clvPct": -1.06,
   "closed": false
  },
@@ -60231,7 +60231,7 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 28.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-04T00:35:13+00:00",
+  "closeSeenAt": "2026-12-04T01:25:04+00:00",
   "clvPct": 6.5,
   "closed": false
  },
@@ -61708,7 +61708,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-04T00:35:13+00:00",
   "clvPct": 3.1,
-  "closed": false
+  "closed": true
  },
  {
   "key": "23b633245bbe06d66ab847708b80de95|h2h|Sacramento St Hornets|None",
@@ -61731,7 +61731,7 @@
   "evPctAtFlag": 5.12,
   "closeFairPct": 29.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-04T00:35:13+00:00",
+  "closeSeenAt": "2026-12-04T01:25:04+00:00",
   "clvPct": 5.48,
   "closed": false
  },
@@ -61783,7 +61783,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-04T00:35:13+00:00",
   "clvPct": 4.78,
-  "closed": false
+  "closed": true
  },
  {
   "key": "06e52a676b516186989e3b181a37c8a7|player_receptions|Josh Downs|3.5|Josh Downs Under 3.5|None",
@@ -61808,7 +61808,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-04T00:35:13+00:00",
   "clvPct": 2.99,
-  "closed": false
+  "closed": true
  },
  {
   "key": "74a492badcfb5a143c15071563f351b9|h2h|Columbus Blue Jackets|None",
@@ -61858,7 +61858,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-04T00:35:13+00:00",
   "clvPct": 7.5,
-  "closed": false
+  "closed": true
  },
  {
   "key": "c2d0bca6e7481862bbe33b6af92850ed|player_threes|Ace Bailey|1.5|Ace Bailey Under 1.5|None",
@@ -61881,7 +61881,7 @@
   "evPctAtFlag": 4.16,
   "closeFairPct": 44.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-04T00:35:13+00:00",
+  "closeSeenAt": "2026-12-04T01:25:04+00:00",
   "clvPct": 4.15,
   "closed": false
  }
