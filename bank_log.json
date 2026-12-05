@@ -60029,10 +60029,10 @@
   "price": 870,
   "fairPctAtFlag": 11.0,
   "evPctAtFlag": 6.9,
-  "closeFairPct": 9.9,
+  "closeFairPct": 10.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T21:57:36+00:00",
-  "clvPct": -3.97,
+  "closeSeenAt": "2026-12-05T22:09:14+00:00",
+  "clvPct": -3.0,
   "closed": false
  },
  {
@@ -60229,10 +60229,10 @@
   "price": 275,
   "fairPctAtFlag": 27.9,
   "evPctAtFlag": 4.48,
-  "closeFairPct": 28.4,
+  "closeFairPct": 27.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T21:57:36+00:00",
-  "clvPct": 6.5,
+  "closeSeenAt": "2026-12-05T22:09:14+00:00",
+  "clvPct": 1.63,
   "closed": false
  },
  {
@@ -62054,10 +62054,10 @@
   "price": 285,
   "fairPctAtFlag": 27.1,
   "evPctAtFlag": 4.47,
-  "closeFairPct": 27.1,
+  "closeFairPct": 26.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T21:57:36+00:00",
-  "clvPct": 4.33,
+  "closeSeenAt": "2026-12-05T22:09:14+00:00",
+  "clvPct": 2.41,
   "closed": false
  },
  {
@@ -62231,7 +62231,7 @@
   "evPctAtFlag": 4.0,
   "closeFairPct": 50.0,
   "closeSource": "LowVig",
-  "closeSeenAt": "2026-12-05T21:57:36+00:00",
+  "closeSeenAt": "2026-12-05T22:09:14+00:00",
   "clvPct": 4.0,
   "closed": false
  },
@@ -62281,7 +62281,7 @@
   "evPctAtFlag": 4.41,
   "closeFairPct": 11.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T21:57:36+00:00",
+  "closeSeenAt": "2026-12-05T22:09:14+00:00",
   "clvPct": 5.3,
   "closed": false
  },
@@ -62306,7 +62306,7 @@
   "evPctAtFlag": 4.38,
   "closeFairPct": 39.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T21:57:36+00:00",
+  "closeSeenAt": "2026-12-05T22:09:14+00:00",
   "clvPct": 3.48,
   "closed": false
  },
@@ -62358,7 +62358,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-05T21:57:36+00:00",
   "clvPct": 3.4,
-  "closed": false
+  "closed": true
  },
  {
   "key": "660e53501179ad96e6e960f9b259529e|player_points|Mitchell Robinson|4.5|Mitchell Robinson Over 4.5|None",
@@ -62381,7 +62381,7 @@
   "evPctAtFlag": 4.57,
   "closeFairPct": 51.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T21:57:36+00:00",
+  "closeSeenAt": "2026-12-05T22:09:14+00:00",
   "clvPct": 4.55,
   "closed": false
  },
@@ -62406,7 +62406,7 @@
   "evPctAtFlag": 6.74,
   "closeFairPct": 45.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T21:57:36+00:00",
+  "closeSeenAt": "2026-12-05T22:09:14+00:00",
   "clvPct": 6.69,
   "closed": false
  },
@@ -62431,7 +62431,7 @@
   "evPctAtFlag": 8.09,
   "closeFairPct": 53.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T21:57:36+00:00",
+  "closeSeenAt": "2026-12-05T22:09:14+00:00",
   "clvPct": 8.07,
   "closed": false
  }

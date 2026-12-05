@@ -14,17 +14,17 @@
    "win_rate": 0.5241935483870968
   },
   "value": {
-   "avg_clv": 0.07668040293040293,
-   "clv_beat_rate": 0.2303113553113553,
-   "clv_n": 2184,
-   "graded": 2557,
+   "avg_clv": 0.07683493369913123,
+   "clv_beat_rate": 0.23045267489711935,
+   "clv_n": 2187,
+   "graded": 2560,
    "record": {
-    "l": 1275,
+    "l": 1276,
     "p": 1,
     "void": 82,
-    "w": 1281
+    "w": 1283
    },
-   "win_rate": 0.5011737089201878
+   "win_rate": 0.5013677217663149
   }
  },
  "by_sport": {
@@ -81,17 +81,17 @@
    "win_rate": 0.375
   },
   "NCAAB Sides": {
-   "avg_clv": 0.06744897959183672,
-   "clv_beat_rate": 0.061224489795918366,
-   "clv_n": 49,
-   "graded": 56,
+   "avg_clv": 0.07448076923076924,
+   "clv_beat_rate": 0.07692307692307693,
+   "clv_n": 52,
+   "graded": 59,
    "record": {
-    "l": 29,
+    "l": 30,
     "p": 0,
     "void": 0,
-    "w": 27
+    "w": 29
    },
-   "win_rate": 0.48214285714285715
+   "win_rate": 0.4915254237288136
   },
   "NCAAF Cosmic": {
    "avg_clv": 0.01793103448275863,
@@ -160,10 +160,10 @@
   }
  },
  "diagnostics": [
-  "NBA player logs: added 1 box scores, 14776 player-games cached",
+  "NBA player logs: cache already current (14776 player-games, looked back 21 days)",
   "NFL player logs: cache already current (6760 player-games, looked back 21 days)"
  ],
- "generated_at": "2026-12-05T16:38:56+00:00",
+ "generated_at": "2026-12-05T22:09:00+00:00",
  "graded_through": "Week of Nov 30",
  "groups": {
   "Cosmic": {
@@ -31935,10 +31935,10 @@
    "win_rate": 0.49557522123893805
   },
   "Sides": {
-   "avg_clv": 0.059390100671140936,
-   "clv_beat_rate": 0.3296979865771812,
-   "clv_n": 1192,
-   "graded": 1325,
+   "avg_clv": 0.0597163179916318,
+   "clv_beat_rate": 0.3297071129707113,
+   "clv_n": 1195,
+   "graded": 1328,
    "label": "Moneyline & spread",
    "picks": [
     {
@@ -55774,6 +55774,42 @@
      "week": "Week of Nov 30"
     },
     {
+     "closing_price": 126,
+     "clv": 3.994,
+     "edge": 15.402,
+     "ev": 0.38505,
+     "final": "62-64",
+     "game": "Arizona Wildcats @ St. John's Red Storm",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Moneyline",
+     "pick": "Arizona Wildcats ML",
+     "player": null,
+     "price": 150,
+     "proj": null,
+     "result": "L",
+     "sport": "NCAAB",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -102,
+     "clv": -3.426,
+     "edge": 18.019,
+     "ev": 0.33289,
+     "final": "62-64",
+     "game": "Arizona Wildcats @ St. John's Red Storm",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Spread",
+     "pick": "Arizona Wildcats +4.5",
+     "player": null,
+     "price": -118,
+     "proj": null,
+     "result": "W",
+     "sport": "NCAAB",
+     "week": "Week of Nov 30"
+    },
+    {
      "closing_price": null,
      "clv": null,
      "edge": 9.052,
@@ -55790,22 +55826,40 @@
      "result": "W",
      "sport": "NBA",
      "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -102,
+     "clv": 0.0,
+     "edge": 5.263,
+     "ev": 0.10423,
+     "final": "50-70",
+     "game": "Tarleton State Texans @ Pittsburgh Panthers",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Spread",
+     "pick": "Tarleton State Texans +22.5",
+     "player": null,
+     "price": -102,
+     "proj": null,
+     "result": "W",
+     "sport": "NCAAB",
+     "week": "Week of Nov 30"
     }
    ],
    "record": {
-    "l": 650,
+    "l": 651,
     "p": 1,
     "void": 0,
-    "w": 674
+    "w": 676
    },
    "threshold": 5.0,
-   "win_rate": 0.5090634441087614
+   "win_rate": 0.5094197437829691
   }
  },
  "note": "Sides and props are tracked separately: different models, different data, different thresholds, so a blended number would hide one behind the other. Picks are recorded when published, at the price published. Closing-line value compares that price with the last price seen before kickoff, with the book's margin divided out. Win rate counts wins and losses only. A prop on a player who never took the field is voided by the book and is excluded from the record rather than counted.",
  "pending": {
-  "Cosmic": 75,
-  "Props": 192,
-  "Sides": 292
+  "Cosmic": 77,
+  "Props": 205,
+  "Sides": 306
  }
 }
