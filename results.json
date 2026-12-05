@@ -14,58 +14,58 @@
    "win_rate": 0.5241935483870968
   },
   "value": {
-   "avg_clv": 0.07997745052922227,
-   "clv_beat_rate": 0.23147722043258168,
-   "clv_n": 2173,
-   "graded": 2545,
+   "avg_clv": 0.07729023383768913,
+   "clv_beat_rate": 0.23062815222375058,
+   "clv_n": 2181,
+   "graded": 2553,
    "record": {
-    "l": 1272,
+    "l": 1274,
     "p": 1,
     "void": 82,
-    "w": 1272
+    "w": 1278
    },
-   "win_rate": 0.5
+   "win_rate": 0.5007836990595611
   }
  },
  "by_sport": {
   "NBA Cosmic": {
-   "avg_clv": 0.125421875,
-   "clv_beat_rate": 0.140625,
-   "clv_n": 64,
-   "graded": 88,
+   "avg_clv": 0.10551515151515152,
+   "clv_beat_rate": 0.13636363636363635,
+   "clv_n": 66,
+   "graded": 90,
    "record": {
     "l": 43,
     "p": 0,
     "void": 0,
-    "w": 45
+    "w": 47
    },
-   "win_rate": 0.5113636363636364
+   "win_rate": 0.5222222222222223
   },
   "NBA Props": {
-   "avg_clv": 0.1205222816399287,
-   "clv_beat_rate": 0.1497326203208556,
-   "clv_n": 561,
-   "graded": 690,
+   "avg_clv": 0.11575929203539823,
+   "clv_beat_rate": 0.1486725663716814,
+   "clv_n": 565,
+   "graded": 694,
    "record": {
-    "l": 341,
+    "l": 342,
     "p": 0,
     "void": 27,
-    "w": 349
+    "w": 352
    },
-   "win_rate": 0.5057971014492754
+   "win_rate": 0.5072046109510087
   },
   "NBA Sides": {
-   "avg_clv": 0.08194219653179191,
-   "clv_beat_rate": 0.10404624277456648,
-   "clv_n": 173,
-   "graded": 211,
+   "avg_clv": 0.0790919540229885,
+   "clv_beat_rate": 0.10344827586206896,
+   "clv_n": 174,
+   "graded": 212,
    "record": {
     "l": 109,
     "p": 0,
     "void": 0,
-    "w": 102
+    "w": 103
    },
-   "win_rate": 0.4834123222748815
+   "win_rate": 0.4858490566037736
   },
   "NCAAB Cosmic": {
    "avg_clv": 0.05464285714285714,
@@ -81,17 +81,17 @@
    "win_rate": 0.375
   },
   "NCAAB Sides": {
-   "avg_clv": 0.12832608695652173,
-   "clv_beat_rate": 0.06521739130434782,
-   "clv_n": 46,
-   "graded": 53,
+   "avg_clv": 0.06744897959183672,
+   "clv_beat_rate": 0.061224489795918366,
+   "clv_n": 49,
+   "graded": 56,
    "record": {
-    "l": 28,
+    "l": 29,
     "p": 0,
     "void": 0,
-    "w": 25
+    "w": 27
    },
-   "win_rate": 0.4716981132075472
+   "win_rate": 0.48214285714285715
   },
   "NCAAF Cosmic": {
    "avg_clv": 0.01793103448275863,
@@ -160,17 +160,17 @@
   }
  },
  "diagnostics": [
-  "NBA player logs: cache already current (14738 player-games, looked back 21 days)",
-  "NFL player logs: cache already current (6781 player-games, looked back 21 days)"
+  "NBA player logs: cache already current (14757 player-games, looked back 21 days)",
+  "NFL player logs: cache already current (6760 player-games, looked back 21 days)"
  ],
- "generated_at": "2026-12-04T16:29:00+00:00",
+ "generated_at": "2026-12-05T03:48:49+00:00",
  "graded_through": "Week of Nov 30",
  "groups": {
   "Cosmic": {
-   "avg_clv": -0.0325622641509434,
-   "clv_beat_rate": 0.2830188679245283,
-   "clv_n": 265,
-   "graded": 318,
+   "avg_clv": -0.036299625468164794,
+   "clv_beat_rate": 0.2808988764044944,
+   "clv_n": 267,
+   "graded": 320,
    "label": "Cosmic picks",
    "picks": [
     {
@@ -5790,6 +5790,42 @@
      "week": "Week of Nov 30"
     },
     {
+     "closing_price": -102,
+     "clv": -0.649,
+     "edge": 10.637,
+     "ev": 0.20865,
+     "final": "98-107",
+     "game": "Philadelphia 76ers @ Atlanta Hawks",
+     "group": "Cosmic",
+     "lane": "cosmic",
+     "market": "Moneyline",
+     "pick": "Atlanta Hawks ML",
+     "player": null,
+     "price": -104,
+     "proj": null,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -115,
+     "clv": -0.414,
+     "edge": 11.439,
+     "ev": 0.21133,
+     "final": "98-107",
+     "game": "Philadelphia 76ers @ Atlanta Hawks",
+     "group": "Cosmic",
+     "lane": "cosmic",
+     "market": "Spread",
+     "pick": "Atlanta Hawks +1.5",
+     "player": null,
+     "price": -118,
+     "proj": null,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
      "closing_price": 210,
      "clv": 0.0,
      "edge": 11.084,
@@ -5902,16 +5938,16 @@
     "l": 171,
     "p": 1,
     "void": 0,
-    "w": 146
+    "w": 148
    },
    "threshold": null,
-   "win_rate": 0.4605678233438486
+   "win_rate": 0.46394984326018807
   },
   "Props": {
-   "avg_clv": 0.08940971585701192,
-   "clv_beat_rate": 0.12557286892758937,
-   "clv_n": 1091,
-   "graded": 1349,
+   "avg_clv": 0.08706575342465754,
+   "clv_beat_rate": 0.12511415525114156,
+   "clv_n": 1095,
+   "graded": 1353,
    "label": "Player props",
    "picks": [
     {
@@ -31673,6 +31709,24 @@
      "week": "Week of Nov 30"
     },
     {
+     "closing_price": -118,
+     "clv": -2.209,
+     "edge": 16.301,
+     "ev": 0.2884,
+     "final": "23",
+     "game": "Philadelphia 76ers @ Atlanta Hawks",
+     "group": "Props",
+     "lane": "value",
+     "market": "Points",
+     "pick": "Jalen Johnson Under 23.5 points",
+     "player": "Jalen Johnson",
+     "price": -130,
+     "proj": 20.325,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
      "closing_price": -115,
      "clv": 0.0,
      "edge": 16.026,
@@ -31687,6 +31741,42 @@
      "price": -115,
      "proj": 3.59,
      "result": "L",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": 108,
+     "clv": 0.0,
+     "edge": 15.318,
+     "ev": 0.31862,
+     "final": "7",
+     "game": "Philadelphia 76ers @ Atlanta Hawks",
+     "group": "Props",
+     "lane": "value",
+     "market": "Rebounds",
+     "pick": "Joel Embiid Under 9.5 rebounds",
+     "player": "Joel Embiid",
+     "price": 108,
+     "proj": 8.573,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -130,
+     "clv": 0.0,
+     "edge": 15.038,
+     "ev": 0.26606,
+     "final": "6",
+     "game": "Philadelphia 76ers @ Atlanta Hawks",
+     "group": "Props",
+     "lane": "value",
+     "market": "Assists",
+     "pick": "Jalen Johnson Under 7.5 assists",
+     "player": "Jalen Johnson",
+     "price": -130,
+     "proj": 5.957,
+     "result": "W",
      "sport": "NBA",
      "week": "Week of Nov 30"
     },
@@ -31761,22 +31851,40 @@
      "result": "W",
      "sport": "NBA",
      "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -125,
+     "clv": 0.0,
+     "edge": 16.899,
+     "ev": 0.30418,
+     "final": "40",
+     "game": "Philadelphia 76ers @ Atlanta Hawks",
+     "group": "Props",
+     "lane": "value",
+     "market": "Pts+Reb+Ast",
+     "pick": "Joel Embiid Under 38.5 pts+reb+ast",
+     "player": "Joel Embiid",
+     "price": -125,
+     "proj": 33.168,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
     }
    ],
    "record": {
-    "l": 682,
+    "l": 683,
     "p": 0,
     "void": 87,
-    "w": 667
+    "w": 670
    },
    "threshold": 7.0,
-   "win_rate": 0.49444032616753153
+   "win_rate": 0.49519586104951957
   },
   "Sides": {
-   "avg_clv": 0.06212542087542087,
-   "clv_beat_rate": 0.33080808080808083,
-   "clv_n": 1188,
-   "graded": 1320,
+   "avg_clv": 0.059390100671140936,
+   "clv_beat_rate": 0.3296979865771812,
+   "clv_n": 1192,
+   "graded": 1324,
    "label": "Moneyline & spread",
    "picks": [
     {
@@ -55288,6 +55396,24 @@
      "week": "Week of Nov 30"
     },
     {
+     "closing_price": -115,
+     "clv": -0.414,
+     "edge": 11.439,
+     "ev": 0.21133,
+     "final": "98-107",
+     "game": "Philadelphia 76ers @ Atlanta Hawks",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Spread",
+     "pick": "Atlanta Hawks +1.5",
+     "player": null,
+     "price": -118,
+     "proj": null,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
      "closing_price": -106,
      "clv": 0.0,
      "edge": 9.897,
@@ -55538,22 +55664,76 @@
      "result": "L",
      "sport": "NCAAB",
      "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -110,
+     "clv": 0.0,
+     "edge": 14.114,
+     "ev": 0.26946,
+     "final": "46-78",
+     "game": "Harvard Crimson @ Duke Blue Devils",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Spread",
+     "pick": "Duke Blue Devils -32.5",
+     "player": null,
+     "price": -110,
+     "proj": null,
+     "result": "L",
+     "sport": "NCAAB",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -205,
+     "clv": -2.598,
+     "edge": 6.343,
+     "ev": 0.09101,
+     "final": "68-90",
+     "game": "UConn Huskies @ Illinois Fighting Illini",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Moneyline",
+     "pick": "Illinois Fighting Illini ML",
+     "player": null,
+     "price": -230,
+     "proj": null,
+     "result": "W",
+     "sport": "NCAAB",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -114,
+     "clv": 0.0,
+     "edge": 6.808,
+     "ev": 0.1278,
+     "final": "68-90",
+     "game": "UConn Huskies @ Illinois Fighting Illini",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Spread",
+     "pick": "Illinois Fighting Illini -4.5",
+     "player": null,
+     "price": -114,
+     "proj": null,
+     "result": "W",
+     "sport": "NCAAB",
+     "week": "Week of Nov 30"
     }
    ],
    "record": {
-    "l": 649,
+    "l": 650,
     "p": 1,
     "void": 0,
-    "w": 670
+    "w": 673
    },
    "threshold": 5.0,
-   "win_rate": 0.5079605761940864
+   "win_rate": 0.5086923658352229
   }
  },
  "note": "Sides and props are tracked separately: different models, different data, different thresholds, so a blended number would hide one behind the other. Picks are recorded when published, at the price published. Closing-line value compares that price with the last price seen before kickoff, with the book's margin divided out. Win rate counts wins and losses only. A prop on a player who never took the field is voided by the book and is excluded from the record rather than counted.",
  "pending": {
-  "Cosmic": 73,
-  "Props": 193,
-  "Sides": 280
+  "Cosmic": 75,
+  "Props": 195,
+  "Sides": 293
  }
 }
