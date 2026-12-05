@@ -60031,7 +60031,7 @@
   "evPctAtFlag": 6.9,
   "closeFairPct": 10.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-04T23:45:21+00:00",
+  "closeSeenAt": "2026-12-05T00:35:10+00:00",
   "clvPct": -1.06,
   "closed": false
  },
@@ -60231,7 +60231,7 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 28.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-04T23:45:21+00:00",
+  "closeSeenAt": "2026-12-05T00:35:10+00:00",
   "clvPct": 6.5,
   "closed": false
  },
@@ -61908,7 +61908,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-04T23:45:21+00:00",
   "clvPct": 14.81,
-  "closed": false
+  "closed": true
  },
  {
   "key": "717863657a9295fdab358f1a1381eaef|h2h|New Haven Chargers|None",
@@ -61958,6 +61958,31 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-04T23:45:21+00:00",
   "clvPct": 5.56,
+  "closed": false
+ },
+ {
+  "key": "efc7c7c4a8de1f77ebb8ecd5d7282038|player_threes|Devin Vassell|1.5|Devin Vassell Under 1.5|None",
+  "eventId": "efc7c7c4a8de1f77ebb8ecd5d7282038",
+  "sport": "NBA",
+  "game": "San Antonio Spurs at Dallas Mavericks",
+  "time": "2026-12-05T02:40:00Z",
+  "market": "Threes made",
+  "marketKey": "player_threes",
+  "player": "Devin Vassell",
+  "name": "Under",
+  "line": 1.5,
+  "team": "Devin Vassell Under 1.5",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-05T00:35:10+00:00",
+  "price": 138,
+  "fairPctAtFlag": 43.9,
+  "evPctAtFlag": 4.48,
+  "closeFairPct": 43.9,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-05T00:35:10+00:00",
+  "clvPct": 4.48,
   "closed": false
  }
 ]
