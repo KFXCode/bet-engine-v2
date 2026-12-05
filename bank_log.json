@@ -60031,7 +60031,7 @@
   "evPctAtFlag": 6.9,
   "closeFairPct": 9.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T18:35:10+00:00",
+  "closeSeenAt": "2026-12-05T19:20:09+00:00",
   "clvPct": -3.97,
   "closed": false
  },
@@ -60231,7 +60231,7 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 28.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T18:35:10+00:00",
+  "closeSeenAt": "2026-12-05T19:20:09+00:00",
   "clvPct": 6.5,
   "closed": false
  },
@@ -61954,10 +61954,10 @@
   "price": 115,
   "fairPctAtFlag": 49.1,
   "evPctAtFlag": 5.58,
-  "closeFairPct": 45.9,
+  "closeFairPct": 47.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T18:35:10+00:00",
-  "clvPct": -1.32,
+  "closeSeenAt": "2026-12-05T19:20:09+00:00",
+  "clvPct": 1.05,
   "closed": false
  },
  {
@@ -62006,7 +62006,7 @@
   "evPctAtFlag": 4.16,
   "closeFairPct": 10.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T18:35:10+00:00",
+  "closeSeenAt": "2026-12-05T19:20:09+00:00",
   "clvPct": 5.06,
   "closed": false
  },
@@ -62056,7 +62056,7 @@
   "evPctAtFlag": 4.47,
   "closeFairPct": 27.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T18:35:10+00:00",
+  "closeSeenAt": "2026-12-05T19:20:09+00:00",
   "clvPct": 4.33,
   "closed": false
  },
@@ -62083,7 +62083,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-05T18:35:10+00:00",
   "clvPct": 3.87,
-  "closed": false
+  "closed": true
  },
  {
   "key": "d2defa38d70d7725fd449be9988c922e|h2h|South Carolina Upstate Spartans|None",
@@ -62108,7 +62108,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-05T18:35:10+00:00",
   "clvPct": 4.4,
-  "closed": false
+  "closed": true
  },
  {
   "key": "ecf86402b7d4ff4f0464f30627ba5d0c|h2h|Green Bay Phoenix|None",
@@ -62133,7 +62133,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-05T18:35:10+00:00",
   "clvPct": 5.4,
-  "closed": false
+  "closed": true
  },
  {
   "key": "12001c6f8f4cf28a94e874ea0788c682|h2h|Saint Mary's Gaels|None",
@@ -62156,7 +62156,7 @@
   "evPctAtFlag": 7.46,
   "closeFairPct": 26.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T18:35:10+00:00",
+  "closeSeenAt": "2026-12-05T19:20:09+00:00",
   "clvPct": 0.88,
   "closed": false
  },
@@ -62183,7 +62183,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-05T18:35:10+00:00",
   "clvPct": -1.96,
-  "closed": false
+  "closed": true
  },
  {
   "key": "ab11f64272cb9d5a8ce34679c97d1437|h2h|Bucknell Bison|None",
@@ -62208,7 +62208,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-05T18:35:10+00:00",
   "clvPct": 1.92,
-  "closed": false
+  "closed": true
  },
  {
   "key": "642621e985622dd4f02ef507ccfc34d3|totals|Over:153.5/Under:153.5|Under 153.5|None",
@@ -62231,7 +62231,7 @@
   "evPctAtFlag": 4.0,
   "closeFairPct": 50.0,
   "closeSource": "LowVig",
-  "closeSeenAt": "2026-12-05T18:35:10+00:00",
+  "closeSeenAt": "2026-12-05T19:20:09+00:00",
   "clvPct": 4.0,
   "closed": false
  },
@@ -62256,7 +62256,7 @@
   "evPctAtFlag": 5.56,
   "closeFairPct": 29.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T18:35:10+00:00",
+  "closeSeenAt": "2026-12-05T19:20:09+00:00",
   "clvPct": 6.92,
   "closed": false
  },
@@ -62281,7 +62281,7 @@
   "evPctAtFlag": 4.41,
   "closeFairPct": 11.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T18:35:10+00:00",
+  "closeSeenAt": "2026-12-05T19:20:09+00:00",
   "clvPct": 4.4,
   "closed": false
  },
@@ -62306,8 +62306,58 @@
   "evPctAtFlag": 4.38,
   "closeFairPct": 40.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T18:35:10+00:00",
+  "closeSeenAt": "2026-12-05T19:20:09+00:00",
   "clvPct": 4.26,
+  "closed": false
+ },
+ {
+  "key": "bb9ea7822daa3a7d3a9da6ac17ba83bd|h2h|Sacramento St Hornets|None",
+  "eventId": "bb9ea7822daa3a7d3a9da6ac17ba83bd",
+  "sport": "NCAAB",
+  "game": "Sacramento St Hornets at Utah Valley Wolverines",
+  "time": "2026-12-05T21:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Sacramento St Hornets",
+  "line": null,
+  "team": "Sacramento St Hornets",
+  "point": null,
+  "book": "fanduel",
+  "bookName": "FanDuel",
+  "flaggedAt": "2026-12-05T19:20:09+00:00",
+  "price": 310,
+  "fairPctAtFlag": 25.5,
+  "evPctAtFlag": 4.41,
+  "closeFairPct": 25.5,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-05T19:20:09+00:00",
+  "clvPct": 4.55,
+  "closed": false
+ },
+ {
+  "key": "ad58b3027c6099682c7fccf1f7057672|h2h|Samford Bulldogs|None",
+  "eventId": "ad58b3027c6099682c7fccf1f7057672",
+  "sport": "NCAAB",
+  "game": "Samford Bulldogs at Tennessee Tech Golden Eagles",
+  "time": "2026-12-05T22:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Samford Bulldogs",
+  "line": null,
+  "team": "Samford Bulldogs",
+  "point": null,
+  "book": "fanduel",
+  "bookName": "FanDuel",
+  "flaggedAt": "2026-12-05T19:20:09+00:00",
+  "price": 340,
+  "fairPctAtFlag": 23.8,
+  "evPctAtFlag": 4.89,
+  "closeFairPct": 23.8,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-05T19:20:09+00:00",
+  "clvPct": 4.72,
   "closed": false
  }
 ]
