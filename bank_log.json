@@ -60031,7 +60031,7 @@
   "evPctAtFlag": 6.9,
   "closeFairPct": 10.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T00:35:10+00:00",
+  "closeSeenAt": "2026-12-05T02:38:02+00:00",
   "clvPct": -1.06,
   "closed": false
  },
@@ -60231,7 +60231,7 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 28.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T00:35:10+00:00",
+  "closeSeenAt": "2026-12-05T02:38:02+00:00",
   "clvPct": 6.5,
   "closed": false
  },
@@ -61954,10 +61954,10 @@
   "price": 115,
   "fairPctAtFlag": 49.1,
   "evPctAtFlag": 5.58,
-  "closeFairPct": 49.1,
+  "closeFairPct": 49.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-04T23:45:21+00:00",
-  "clvPct": 5.56,
+  "closeSeenAt": "2026-12-05T02:38:02+00:00",
+  "clvPct": 6.64,
   "closed": false
  },
  {
@@ -61981,8 +61981,33 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 43.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T00:35:10+00:00",
+  "closeSeenAt": "2026-12-05T02:38:02+00:00",
   "clvPct": 4.48,
+  "closed": false
+ },
+ {
+  "key": "a26224db1c914e8a3e5712989841ee62|h2h|Northwestern Wildcats|None",
+  "eventId": "a26224db1c914e8a3e5712989841ee62",
+  "sport": "NCAAB",
+  "game": "Northwestern Wildcats at BYU Cougars",
+  "time": "2026-12-05T21:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Northwestern Wildcats",
+  "line": null,
+  "team": "Northwestern Wildcats",
+  "point": null,
+  "book": "fanduel",
+  "bookName": "FanDuel",
+  "flaggedAt": "2026-12-05T02:38:02+00:00",
+  "price": 920,
+  "fairPctAtFlag": 10.2,
+  "evPctAtFlag": 4.16,
+  "closeFairPct": 10.2,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-05T02:38:02+00:00",
+  "clvPct": 4.04,
   "closed": false
  }
 ]
