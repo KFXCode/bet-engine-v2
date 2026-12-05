@@ -60031,7 +60031,7 @@
   "evPctAtFlag": 6.9,
   "closeFairPct": 10.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T22:50:10+00:00",
+  "closeSeenAt": "2026-12-05T23:45:09+00:00",
   "clvPct": -3.0,
   "closed": false
  },
@@ -60231,7 +60231,7 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 27.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T22:50:10+00:00",
+  "closeSeenAt": "2026-12-05T23:45:09+00:00",
   "clvPct": 1.63,
   "closed": false
  },
@@ -62056,7 +62056,7 @@
   "evPctAtFlag": 4.47,
   "closeFairPct": 26.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T22:50:10+00:00",
+  "closeSeenAt": "2026-12-05T23:45:09+00:00",
   "clvPct": 2.41,
   "closed": false
  },
@@ -62254,10 +62254,10 @@
   "price": 260,
   "fairPctAtFlag": 29.3,
   "evPctAtFlag": 5.56,
-  "closeFairPct": 30.1,
+  "closeFairPct": 29.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T22:50:10+00:00",
-  "clvPct": 8.36,
+  "closeSeenAt": "2026-12-05T23:45:09+00:00",
+  "clvPct": 7.28,
   "closed": false
  },
  {
@@ -62279,10 +62279,10 @@
   "price": 800,
   "fairPctAtFlag": 11.6,
   "evPctAtFlag": 4.41,
-  "closeFairPct": 11.7,
+  "closeFairPct": 12.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T22:50:10+00:00",
-  "clvPct": 5.3,
+  "closeSeenAt": "2026-12-05T23:45:09+00:00",
+  "clvPct": 9.8,
   "closed": false
  },
  {
@@ -62304,10 +62304,10 @@
   "price": 160,
   "fairPctAtFlag": 40.1,
   "evPctAtFlag": 4.38,
-  "closeFairPct": 39.8,
+  "closeFairPct": 38.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T22:50:10+00:00",
-  "clvPct": 3.48,
+  "closeSeenAt": "2026-12-05T23:45:09+00:00",
+  "clvPct": 0.88,
   "closed": false
  },
  {
@@ -62381,7 +62381,7 @@
   "evPctAtFlag": 4.57,
   "closeFairPct": 48.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T22:50:10+00:00",
+  "closeSeenAt": "2026-12-05T23:45:09+00:00",
   "clvPct": -0.99,
   "closed": false
  },
@@ -62404,10 +62404,10 @@
   "price": 135,
   "fairPctAtFlag": 45.4,
   "evPctAtFlag": 6.74,
-  "closeFairPct": 42.1,
+  "closeFairPct": 42.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T22:50:10+00:00",
-  "clvPct": -1.06,
+  "closeSeenAt": "2026-12-05T23:45:09+00:00",
+  "clvPct": -0.6,
   "closed": false
  },
  {
@@ -62456,8 +62456,33 @@
   "evPctAtFlag": 5.31,
   "closeFairPct": 54.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T22:50:10+00:00",
+  "closeSeenAt": "2026-12-05T23:45:09+00:00",
   "clvPct": 5.33,
+  "closed": false
+ },
+ {
+  "key": "660e53501179ad96e6e960f9b259529e|player_points|Ausar Thompson|10.5|Ausar Thompson Under 10.5|None",
+  "eventId": "660e53501179ad96e6e960f9b259529e",
+  "sport": "NBA",
+  "game": "Boston Celtics at Detroit Pistons",
+  "time": "2026-12-06T00:40:00Z",
+  "market": "Points",
+  "marketKey": "player_points",
+  "player": "Ausar Thompson",
+  "name": "Under",
+  "line": 10.5,
+  "team": "Ausar Thompson Under 10.5",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-05T23:45:09+00:00",
+  "price": -106,
+  "fairPctAtFlag": 54.8,
+  "evPctAtFlag": 6.59,
+  "closeFairPct": 54.8,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-05T23:45:09+00:00",
+  "clvPct": 6.5,
   "closed": false
  }
 ]
