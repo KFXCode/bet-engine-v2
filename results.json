@@ -14,17 +14,17 @@
    "win_rate": 0.5241935483870968
   },
   "value": {
-   "avg_clv": 0.07729023383768913,
-   "clv_beat_rate": 0.23062815222375058,
-   "clv_n": 2181,
-   "graded": 2553,
+   "avg_clv": 0.07668040293040293,
+   "clv_beat_rate": 0.2303113553113553,
+   "clv_n": 2184,
+   "graded": 2557,
    "record": {
-    "l": 1274,
+    "l": 1275,
     "p": 1,
     "void": 82,
-    "w": 1278
+    "w": 1281
    },
-   "win_rate": 0.5007836990595611
+   "win_rate": 0.5011737089201878
   }
  },
  "by_sport": {
@@ -42,30 +42,30 @@
    "win_rate": 0.5222222222222223
   },
   "NBA Props": {
-   "avg_clv": 0.11575929203539823,
-   "clv_beat_rate": 0.1486725663716814,
-   "clv_n": 565,
-   "graded": 694,
+   "avg_clv": 0.11321126760563381,
+   "clv_beat_rate": 0.14788732394366197,
+   "clv_n": 568,
+   "graded": 697,
    "record": {
-    "l": 342,
+    "l": 343,
     "p": 0,
     "void": 27,
-    "w": 352
+    "w": 354
    },
-   "win_rate": 0.5072046109510087
+   "win_rate": 0.5078909612625538
   },
   "NBA Sides": {
    "avg_clv": 0.0790919540229885,
    "clv_beat_rate": 0.10344827586206896,
    "clv_n": 174,
-   "graded": 212,
+   "graded": 213,
    "record": {
     "l": 109,
     "p": 0,
     "void": 0,
-    "w": 103
+    "w": 104
    },
-   "win_rate": 0.4858490566037736
+   "win_rate": 0.48826291079812206
   },
   "NCAAB Cosmic": {
    "avg_clv": 0.05464285714285714,
@@ -160,10 +160,10 @@
   }
  },
  "diagnostics": [
-  "NBA player logs: cache already current (14757 player-games, looked back 21 days)",
+  "NBA player logs: added 1 box scores, 14776 player-games cached",
   "NFL player logs: cache already current (6760 player-games, looked back 21 days)"
  ],
- "generated_at": "2026-12-05T03:48:49+00:00",
+ "generated_at": "2026-12-05T16:38:56+00:00",
  "graded_through": "Week of Nov 30",
  "groups": {
   "Cosmic": {
@@ -5944,10 +5944,10 @@
    "win_rate": 0.46394984326018807
   },
   "Props": {
-   "avg_clv": 0.08706575342465754,
-   "clv_beat_rate": 0.12511415525114156,
-   "clv_n": 1095,
-   "graded": 1353,
+   "avg_clv": 0.08582604735883424,
+   "clv_beat_rate": 0.12477231329690346,
+   "clv_n": 1098,
+   "graded": 1356,
    "label": "Player props",
    "picks": [
     {
@@ -31709,6 +31709,60 @@
      "week": "Week of Nov 30"
     },
     {
+     "closing_price": -112,
+     "clv": -0.607,
+     "edge": 19.405,
+     "ev": 0.36427,
+     "final": "16",
+     "game": "San Antonio Spurs @ Dallas Mavericks",
+     "group": "Props",
+     "lane": "value",
+     "market": "Points",
+     "pick": "Kyrie Irving Under 22.5 points",
+     "player": "Kyrie Irving",
+     "price": -114,
+     "proj": 18.386,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -114,
+     "clv": 0.0,
+     "edge": 18.579,
+     "ev": 0.34877,
+     "final": "28",
+     "game": "San Antonio Spurs @ Dallas Mavericks",
+     "group": "Props",
+     "lane": "value",
+     "market": "Pts+Reb+Ast",
+     "pick": "Kyrie Irving Under 31.5 pts+reb+ast",
+     "player": "Kyrie Irving",
+     "price": -114,
+     "proj": 26.89,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -125,
+     "clv": -0.493,
+     "edge": 16.953,
+     "ev": 0.30197,
+     "final": "4",
+     "game": "San Antonio Spurs @ Dallas Mavericks",
+     "group": "Props",
+     "lane": "value",
+     "market": "Assists",
+     "pick": "Stephon Castle Over 5.5 assists",
+     "player": "Stephon Castle",
+     "price": -128,
+     "proj": 7.257,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
      "closing_price": -118,
      "clv": -2.209,
      "edge": 16.301,
@@ -31872,19 +31926,19 @@
     }
    ],
    "record": {
-    "l": 683,
+    "l": 684,
     "p": 0,
     "void": 87,
-    "w": 670
+    "w": 672
    },
    "threshold": 7.0,
-   "win_rate": 0.49519586104951957
+   "win_rate": 0.49557522123893805
   },
   "Sides": {
    "avg_clv": 0.059390100671140936,
    "clv_beat_rate": 0.3296979865771812,
    "clv_n": 1192,
-   "graded": 1324,
+   "graded": 1325,
    "label": "Moneyline & spread",
    "picks": [
     {
@@ -55718,22 +55772,40 @@
      "result": "W",
      "sport": "NCAAB",
      "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": null,
+     "clv": null,
+     "edge": 9.052,
+     "ev": 0.19371,
+     "final": "129-122",
+     "game": "San Antonio Spurs @ Dallas Mavericks",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Spread",
+     "pick": "Dallas Mavericks +13.5",
+     "player": null,
+     "price": 114,
+     "proj": null,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
     }
    ],
    "record": {
     "l": 650,
     "p": 1,
     "void": 0,
-    "w": 673
+    "w": 674
    },
    "threshold": 5.0,
-   "win_rate": 0.5086923658352229
+   "win_rate": 0.5090634441087614
   }
  },
  "note": "Sides and props are tracked separately: different models, different data, different thresholds, so a blended number would hide one behind the other. Picks are recorded when published, at the price published. Closing-line value compares that price with the last price seen before kickoff, with the book's margin divided out. Win rate counts wins and losses only. A prop on a player who never took the field is voided by the book and is excluded from the record rather than counted.",
  "pending": {
   "Cosmic": 75,
-  "Props": 195,
-  "Sides": 293
+  "Props": 192,
+  "Sides": 292
  }
 }
