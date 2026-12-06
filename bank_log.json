@@ -60033,7 +60033,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-06T17:30:10+00:00",
   "clvPct": -6.88,
-  "closed": false
+  "closed": true
  },
  {
   "key": "9aba0e174f8844bf2de031a45bf452cf|h2h|Western Illinois Leathernecks|None",
@@ -60231,7 +60231,7 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 27.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-06T17:30:10+00:00",
+  "closeSeenAt": "2026-12-06T18:35:11+00:00",
   "clvPct": 2.0,
   "closed": false
  },
@@ -62054,10 +62054,10 @@
   "price": 285,
   "fairPctAtFlag": 27.1,
   "evPctAtFlag": 4.47,
-  "closeFairPct": 27.5,
+  "closeFairPct": 27.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-06T17:30:10+00:00",
-  "clvPct": 5.88,
+  "closeSeenAt": "2026-12-06T18:35:11+00:00",
+  "clvPct": 5.49,
   "closed": false
  },
  {
@@ -62556,7 +62556,7 @@
   "evPctAtFlag": 7.95,
   "closeFairPct": 16.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-06T17:30:10+00:00",
+  "closeSeenAt": "2026-12-06T18:35:11+00:00",
   "clvPct": 6.47,
   "closed": false
  },
@@ -62581,7 +62581,7 @@
   "evPctAtFlag": 6.49,
   "closeFairPct": 30.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-06T17:30:10+00:00",
+  "closeSeenAt": "2026-12-06T18:35:11+00:00",
   "clvPct": 5.06,
   "closed": false
  },
@@ -62604,10 +62604,10 @@
   "price": 202,
   "fairPctAtFlag": 34.9,
   "evPctAtFlag": 5.53,
-  "closeFairPct": 34.6,
+  "closeFairPct": 34.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-06T17:30:10+00:00",
-  "clvPct": 4.49,
+  "closeSeenAt": "2026-12-06T18:35:11+00:00",
+  "clvPct": 5.1,
   "closed": false
  },
  {
@@ -62633,7 +62633,7 @@
   "closeSource": "5-book average",
   "closeSeenAt": "2026-12-06T16:45:09+00:00",
   "clvPct": 6.45,
-  "closed": false
+  "closed": true
  },
  {
   "key": "0024754b5ee1f3f045f3cd266b6d39e3|h2h|Fairfield Stags|None",
@@ -62658,7 +62658,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-06T17:30:10+00:00",
   "clvPct": 12.0,
-  "closed": false
+  "closed": true
  },
  {
   "key": "0236f9aa68d65ea03bd1ca025b749c20|player_receptions|Stephen Carlson|1.5|Stephen Carlson Over 1.5|None",
@@ -62683,7 +62683,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-06T17:30:10+00:00",
   "clvPct": 5.81,
-  "closed": false
+  "closed": true
  },
  {
   "key": "ae3429e95ee704c7fd001cade20072d0|player_receptions|Van Jefferson|0.5|Van Jefferson Under 0.5|None",
@@ -62708,6 +62708,6 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-06T17:30:10+00:00",
   "clvPct": 8.62,
-  "closed": false
+  "closed": true
  }
 ]
