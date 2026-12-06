@@ -60231,7 +60231,7 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 27.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-06T22:44:37+00:00",
+  "closeSeenAt": "2026-12-06T22:50:19+00:00",
   "clvPct": 2.0,
   "closed": false
  },
@@ -62606,7 +62606,7 @@
   "evPctAtFlag": 5.53,
   "closeFairPct": 35.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-06T22:44:37+00:00",
+  "closeSeenAt": "2026-12-06T22:50:19+00:00",
   "clvPct": 7.21,
   "closed": false
  },
@@ -62709,5 +62709,30 @@
   "closeSeenAt": "2026-12-06T17:30:10+00:00",
   "clvPct": 8.62,
   "closed": true
+ },
+ {
+  "key": "2f5dbee524f4b57f556d1f8f755f9fb5|player_threes|Bones Hyland|2.5|Bones Hyland Under 2.5|None",
+  "eventId": "2f5dbee524f4b57f556d1f8f755f9fb5",
+  "sport": "NBA",
+  "game": "Los Angeles Clippers at Minnesota Timberwolves",
+  "time": "2026-12-07T00:10:00Z",
+  "market": "Threes made",
+  "marketKey": "player_threes",
+  "player": "Bones Hyland",
+  "name": "Under",
+  "line": 2.5,
+  "team": "Bones Hyland Under 2.5",
+  "point": null,
+  "book": "fanduel",
+  "bookName": "FanDuel",
+  "flaggedAt": "2026-12-06T22:50:19+00:00",
+  "price": 128,
+  "fairPctAtFlag": 47.2,
+  "evPctAtFlag": 7.58,
+  "closeFairPct": 47.2,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-06T22:50:19+00:00",
+  "clvPct": 7.62,
+  "closed": false
  }
 ]
