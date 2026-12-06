@@ -60031,7 +60031,7 @@
   "evPctAtFlag": 6.9,
   "closeFairPct": 10.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T23:45:09+00:00",
+  "closeSeenAt": "2026-12-06T00:38:09+00:00",
   "clvPct": -3.0,
   "closed": false
  },
@@ -60231,7 +60231,7 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 27.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T23:45:09+00:00",
+  "closeSeenAt": "2026-12-06T00:38:09+00:00",
   "clvPct": 1.63,
   "closed": false
  },
@@ -62056,7 +62056,7 @@
   "evPctAtFlag": 4.47,
   "closeFairPct": 26.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T23:45:09+00:00",
+  "closeSeenAt": "2026-12-06T00:38:09+00:00",
   "clvPct": 2.41,
   "closed": false
  },
@@ -62233,7 +62233,7 @@
   "closeSource": "LowVig",
   "closeSeenAt": "2026-12-05T22:09:14+00:00",
   "clvPct": 4.0,
-  "closed": false
+  "closed": true
  },
  {
   "key": "61e8f0aa571c9388ce40cbe7af43b54b|h2h|Toronto Maple Leafs|None",
@@ -62258,7 +62258,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-05T23:45:09+00:00",
   "clvPct": 7.28,
-  "closed": false
+  "closed": true
  },
  {
   "key": "5afccd4f8edce7c495ceb57ee0c9bba5|h2h|Northwestern St Demons|None",
@@ -62283,7 +62283,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-05T23:45:09+00:00",
   "clvPct": 9.8,
-  "closed": false
+  "closed": true
  },
  {
   "key": "165fec3bc9327aa6905d70f720c1249e|h2h|Xavier Musketeers|None",
@@ -62306,7 +62306,7 @@
   "evPctAtFlag": 4.38,
   "closeFairPct": 38.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T23:45:09+00:00",
+  "closeSeenAt": "2026-12-06T00:38:09+00:00",
   "clvPct": 0.88,
   "closed": false
  },
@@ -62381,7 +62381,7 @@
   "evPctAtFlag": 4.57,
   "closeFairPct": 48.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T23:45:09+00:00",
+  "closeSeenAt": "2026-12-06T00:38:09+00:00",
   "clvPct": -0.99,
   "closed": false
  },
@@ -62404,10 +62404,10 @@
   "price": 135,
   "fairPctAtFlag": 45.4,
   "evPctAtFlag": 6.74,
-  "closeFairPct": 42.3,
+  "closeFairPct": 42.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T23:45:09+00:00",
-  "clvPct": -0.6,
+  "closeSeenAt": "2026-12-06T00:38:09+00:00",
+  "clvPct": -0.12,
   "closed": false
  },
  {
@@ -62429,10 +62429,10 @@
   "price": 102,
   "fairPctAtFlag": 53.5,
   "evPctAtFlag": 8.09,
-  "closeFairPct": 53.5,
+  "closeFairPct": 51.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T22:09:14+00:00",
-  "clvPct": 8.07,
+  "closeSeenAt": "2026-12-06T00:38:09+00:00",
+  "clvPct": 3.02,
   "closed": false
  },
  {
@@ -62456,7 +62456,7 @@
   "evPctAtFlag": 5.31,
   "closeFairPct": 54.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T23:45:09+00:00",
+  "closeSeenAt": "2026-12-06T00:38:09+00:00",
   "clvPct": 5.33,
   "closed": false
  },
@@ -62481,8 +62481,58 @@
   "evPctAtFlag": 6.59,
   "closeFairPct": 54.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-05T23:45:09+00:00",
+  "closeSeenAt": "2026-12-06T00:38:09+00:00",
   "clvPct": 6.5,
+  "closed": false
+ },
+ {
+  "key": "c831f17ecf92e2899770e70dd077daad|player_assists|Deni Avdija|6.5|Deni Avdija Over 6.5|None",
+  "eventId": "c831f17ecf92e2899770e70dd077daad",
+  "sport": "NBA",
+  "game": "Memphis Grizzlies at Portland Trail Blazers",
+  "time": "2026-12-06T03:10:00Z",
+  "market": "Assists",
+  "marketKey": "player_assists",
+  "player": "Deni Avdija",
+  "name": "Over",
+  "line": 6.5,
+  "team": "Deni Avdija Over 6.5",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-06T00:38:09+00:00",
+  "price": 110,
+  "fairPctAtFlag": 50.0,
+  "evPctAtFlag": 5.0,
+  "closeFairPct": 50.0,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-06T00:38:09+00:00",
+  "clvPct": 5.0,
+  "closed": false
+ },
+ {
+  "key": "c831f17ecf92e2899770e70dd077daad|player_points|Jaylen Wells|9.5|Jaylen Wells Under 9.5|None",
+  "eventId": "c831f17ecf92e2899770e70dd077daad",
+  "sport": "NBA",
+  "game": "Memphis Grizzlies at Portland Trail Blazers",
+  "time": "2026-12-06T03:10:00Z",
+  "market": "Points",
+  "marketKey": "player_points",
+  "player": "Jaylen Wells",
+  "name": "Under",
+  "line": 9.5,
+  "team": "Jaylen Wells Under 9.5",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-06T00:38:09+00:00",
+  "price": 100,
+  "fairPctAtFlag": 54.6,
+  "evPctAtFlag": 9.16,
+  "closeFairPct": 54.6,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-06T00:38:09+00:00",
+  "clvPct": 9.2,
   "closed": false
  }
 ]
