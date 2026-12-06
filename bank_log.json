@@ -60031,7 +60031,7 @@
   "evPctAtFlag": 6.9,
   "closeFairPct": 10.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-06T01:52:42+00:00",
+  "closeSeenAt": "2026-12-06T03:31:20+00:00",
   "clvPct": -3.0,
   "closed": false
  },
@@ -60231,7 +60231,7 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 27.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-06T01:52:42+00:00",
+  "closeSeenAt": "2026-12-06T03:31:20+00:00",
   "clvPct": 1.63,
   "closed": false
  },
@@ -62056,7 +62056,7 @@
   "evPctAtFlag": 4.47,
   "closeFairPct": 26.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-06T01:52:42+00:00",
+  "closeSeenAt": "2026-12-06T03:31:20+00:00",
   "clvPct": 2.41,
   "closed": false
  },
@@ -62433,7 +62433,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-06T01:52:42+00:00",
   "clvPct": 3.02,
-  "closed": false
+  "closed": true
  },
  {
   "key": "660e53501179ad96e6e960f9b259529e|player_points|Kevin Huerter|8.5|Kevin Huerter Under 8.5|None",
@@ -62508,7 +62508,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-06T01:52:42+00:00",
   "clvPct": 5.0,
-  "closed": false
+  "closed": true
  },
  {
   "key": "c831f17ecf92e2899770e70dd077daad|player_points|Jaylen Wells|9.5|Jaylen Wells Under 9.5|None",
@@ -62533,7 +62533,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-06T01:52:42+00:00",
   "clvPct": 9.2,
-  "closed": false
+  "closed": true
  },
  {
   "key": "1a7f640b9d8ec47fb7f8b6645ee4eaf2|h2h|Arkansas-Little Rock Trojans|None",
@@ -62556,7 +62556,7 @@
   "evPctAtFlag": 7.95,
   "closeFairPct": 17.1,
   "closeSource": "LowVig",
-  "closeSeenAt": "2026-12-06T01:52:42+00:00",
+  "closeSeenAt": "2026-12-06T03:31:20+00:00",
   "clvPct": 7.73,
   "closed": false
  },
@@ -62579,10 +62579,10 @@
   "price": 240,
   "fairPctAtFlag": 31.3,
   "evPctAtFlag": 6.49,
-  "closeFairPct": 31.3,
+  "closeFairPct": 30.5,
   "closeSource": "LowVig",
-  "closeSeenAt": "2026-12-06T01:52:42+00:00",
-  "clvPct": 6.42,
+  "closeSeenAt": "2026-12-06T03:31:20+00:00",
+  "clvPct": 3.7,
   "closed": false
  }
 ]
