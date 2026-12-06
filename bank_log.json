@@ -60031,7 +60031,7 @@
   "evPctAtFlag": 6.9,
   "closeFairPct": 10.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-06T00:38:09+00:00",
+  "closeSeenAt": "2026-12-06T01:52:42+00:00",
   "clvPct": -3.0,
   "closed": false
  },
@@ -60231,7 +60231,7 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 27.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-06T00:38:09+00:00",
+  "closeSeenAt": "2026-12-06T01:52:42+00:00",
   "clvPct": 1.63,
   "closed": false
  },
@@ -62056,7 +62056,7 @@
   "evPctAtFlag": 4.47,
   "closeFairPct": 26.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-06T00:38:09+00:00",
+  "closeSeenAt": "2026-12-06T01:52:42+00:00",
   "clvPct": 2.41,
   "closed": false
  },
@@ -62308,7 +62308,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-06T00:38:09+00:00",
   "clvPct": 0.88,
-  "closed": false
+  "closed": true
  },
  {
   "key": "bb9ea7822daa3a7d3a9da6ac17ba83bd|h2h|Sacramento St Hornets|None",
@@ -62383,7 +62383,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-06T00:38:09+00:00",
   "clvPct": -0.99,
-  "closed": false
+  "closed": true
  },
  {
   "key": "660e53501179ad96e6e960f9b259529e|player_threes|Isaiah Joe|3.5|Isaiah Joe Over 3.5|None",
@@ -62408,7 +62408,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-06T00:38:09+00:00",
   "clvPct": -0.12,
-  "closed": false
+  "closed": true
  },
  {
   "key": "c831f17ecf92e2899770e70dd077daad|player_threes|Jaylen Wells|1.5|Jaylen Wells Under 1.5|None",
@@ -62431,7 +62431,7 @@
   "evPctAtFlag": 8.09,
   "closeFairPct": 51.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-06T00:38:09+00:00",
+  "closeSeenAt": "2026-12-06T01:52:42+00:00",
   "clvPct": 3.02,
   "closed": false
  },
@@ -62458,7 +62458,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-06T00:38:09+00:00",
   "clvPct": 5.33,
-  "closed": false
+  "closed": true
  },
  {
   "key": "660e53501179ad96e6e960f9b259529e|player_points|Ausar Thompson|10.5|Ausar Thompson Under 10.5|None",
@@ -62483,7 +62483,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-06T00:38:09+00:00",
   "clvPct": 6.5,
-  "closed": false
+  "closed": true
  },
  {
   "key": "c831f17ecf92e2899770e70dd077daad|player_assists|Deni Avdija|6.5|Deni Avdija Over 6.5|None",
@@ -62506,7 +62506,7 @@
   "evPctAtFlag": 5.0,
   "closeFairPct": 50.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-06T00:38:09+00:00",
+  "closeSeenAt": "2026-12-06T01:52:42+00:00",
   "clvPct": 5.0,
   "closed": false
  },
@@ -62531,8 +62531,58 @@
   "evPctAtFlag": 9.16,
   "closeFairPct": 54.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-06T00:38:09+00:00",
+  "closeSeenAt": "2026-12-06T01:52:42+00:00",
   "clvPct": 9.2,
+  "closed": false
+ },
+ {
+  "key": "1a7f640b9d8ec47fb7f8b6645ee4eaf2|h2h|Arkansas-Little Rock Trojans|None",
+  "eventId": "1a7f640b9d8ec47fb7f8b6645ee4eaf2",
+  "sport": "NCAAB",
+  "game": "Arkansas-Little Rock Trojans at Arkansas St Red Wolves",
+  "time": "2026-12-06T20:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Arkansas-Little Rock Trojans",
+  "line": null,
+  "team": "Arkansas-Little Rock Trojans",
+  "point": null,
+  "book": "fanduel",
+  "bookName": "FanDuel",
+  "flaggedAt": "2026-12-06T01:52:42+00:00",
+  "price": 530,
+  "fairPctAtFlag": 17.1,
+  "evPctAtFlag": 7.95,
+  "closeFairPct": 17.1,
+  "closeSource": "LowVig",
+  "closeSeenAt": "2026-12-06T01:52:42+00:00",
+  "clvPct": 7.73,
+  "closed": false
+ },
+ {
+  "key": "dfc6e3be06b93704ddcf56bec61818f2|h2h|Missouri Tigers|None",
+  "eventId": "dfc6e3be06b93704ddcf56bec61818f2",
+  "sport": "NCAAB",
+  "game": "Kansas Jayhawks at Missouri Tigers",
+  "time": "2026-12-06T22:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Missouri Tigers",
+  "line": null,
+  "team": "Missouri Tigers",
+  "point": null,
+  "book": "draftkings",
+  "bookName": "DraftKings",
+  "flaggedAt": "2026-12-06T01:52:42+00:00",
+  "price": 240,
+  "fairPctAtFlag": 31.3,
+  "evPctAtFlag": 6.49,
+  "closeFairPct": 31.3,
+  "closeSource": "LowVig",
+  "closeSeenAt": "2026-12-06T01:52:42+00:00",
+  "clvPct": 6.42,
   "closed": false
  }
 ]
