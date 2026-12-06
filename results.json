@@ -14,17 +14,17 @@
    "win_rate": 0.5241935483870968
   },
   "value": {
-   "avg_clv": 0.07683493369913123,
-   "clv_beat_rate": 0.23045267489711935,
-   "clv_n": 2187,
-   "graded": 2560,
+   "avg_clv": 0.08311212397447584,
+   "clv_beat_rate": 0.2315405651777575,
+   "clv_n": 2194,
+   "graded": 2567,
    "record": {
-    "l": 1276,
+    "l": 1280,
     "p": 1,
     "void": 82,
-    "w": 1283
+    "w": 1286
    },
-   "win_rate": 0.5013677217663149
+   "win_rate": 0.5011691348402182
   }
  },
  "by_sport": {
@@ -42,17 +42,17 @@
    "win_rate": 0.5222222222222223
   },
   "NBA Props": {
-   "avg_clv": 0.11321126760563381,
-   "clv_beat_rate": 0.14788732394366197,
-   "clv_n": 568,
-   "graded": 697,
+   "avg_clv": 0.13573029772329245,
+   "clv_beat_rate": 0.15061295971978983,
+   "clv_n": 571,
+   "graded": 700,
    "record": {
-    "l": 343,
+    "l": 344,
     "p": 0,
     "void": 27,
-    "w": 354
+    "w": 356
    },
-   "win_rate": 0.5078909612625538
+   "win_rate": 0.5085714285714286
   },
   "NBA Sides": {
    "avg_clv": 0.0790919540229885,
@@ -68,30 +68,30 @@
    "win_rate": 0.48826291079812206
   },
   "NCAAB Cosmic": {
-   "avg_clv": 0.05464285714285714,
-   "clv_beat_rate": 0.14285714285714285,
-   "clv_n": 14,
-   "graded": 16,
+   "avg_clv": 0.047812499999999994,
+   "clv_beat_rate": 0.125,
+   "clv_n": 16,
+   "graded": 18,
    "record": {
-    "l": 10,
+    "l": 12,
     "p": 0,
     "void": 0,
     "w": 6
    },
-   "win_rate": 0.375
+   "win_rate": 0.3333333333333333
   },
   "NCAAB Sides": {
-   "avg_clv": 0.07448076923076924,
-   "clv_beat_rate": 0.07692307692307693,
-   "clv_n": 52,
-   "graded": 59,
+   "avg_clv": 0.08901785714285715,
+   "clv_beat_rate": 0.10714285714285714,
+   "clv_n": 56,
+   "graded": 63,
    "record": {
-    "l": 30,
+    "l": 33,
     "p": 0,
     "void": 0,
-    "w": 29
+    "w": 30
    },
-   "win_rate": 0.4915254237288136
+   "win_rate": 0.47619047619047616
   },
   "NCAAF Cosmic": {
    "avg_clv": 0.01793103448275863,
@@ -160,17 +160,17 @@
   }
  },
  "diagnostics": [
-  "NBA player logs: cache already current (14776 player-games, looked back 21 days)",
+  "NBA player logs: cache already current (14825 player-games, looked back 21 days)",
   "NFL player logs: cache already current (6760 player-games, looked back 21 days)"
  ],
- "generated_at": "2026-12-05T22:09:00+00:00",
+ "generated_at": "2026-12-06T10:51:29+00:00",
  "graded_through": "Week of Nov 30",
  "groups": {
   "Cosmic": {
-   "avg_clv": -0.036299625468164794,
-   "clv_beat_rate": 0.2808988764044944,
-   "clv_n": 267,
-   "graded": 320,
+   "avg_clv": -0.036029739776951675,
+   "clv_beat_rate": 0.2788104089219331,
+   "clv_n": 269,
+   "graded": 322,
    "label": "Cosmic picks",
    "picks": [
     {
@@ -5932,22 +5932,58 @@
      "result": "L",
      "sport": "NCAAB",
      "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": 158,
+     "clv": 0.0,
+     "edge": 0.421,
+     "ev": 0.01085,
+     "final": "81-75",
+     "game": "USC Trojans @ Oregon Ducks",
+     "group": "Cosmic",
+     "lane": "cosmic",
+     "market": "Moneyline",
+     "pick": "Oregon Ducks ML",
+     "player": null,
+     "price": 158,
+     "proj": null,
+     "result": "L",
+     "sport": "NCAAB",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -110,
+     "clv": 0.0,
+     "edge": 4.633,
+     "ev": 0.08845,
+     "final": "81-75",
+     "game": "USC Trojans @ Oregon Ducks",
+     "group": "Cosmic",
+     "lane": "cosmic",
+     "market": "Spread",
+     "pick": "Oregon Ducks +4.5",
+     "player": null,
+     "price": -110,
+     "proj": null,
+     "result": "L",
+     "sport": "NCAAB",
+     "week": "Week of Nov 30"
     }
    ],
    "record": {
-    "l": 171,
+    "l": 173,
     "p": 1,
     "void": 0,
     "w": 148
    },
    "threshold": null,
-   "win_rate": 0.46394984326018807
+   "win_rate": 0.46105919003115264
   },
   "Props": {
-   "avg_clv": 0.08582604735883424,
-   "clv_beat_rate": 0.12477231329690346,
-   "clv_n": 1098,
-   "graded": 1356,
+   "avg_clv": 0.0975794732061762,
+   "clv_beat_rate": 0.1262488646684832,
+   "clv_n": 1101,
+   "graded": 1359,
    "label": "Player props",
    "picks": [
     {
@@ -31745,6 +31781,24 @@
      "week": "Week of Nov 30"
     },
     {
+     "closing_price": -154,
+     "clv": 7.715,
+     "edge": 16.978,
+     "ev": 0.32412,
+     "final": "2",
+     "game": "Memphis Grizzlies @ Portland Trail Blazers",
+     "group": "Props",
+     "lane": "value",
+     "market": "Assists",
+     "pick": "Cedric Coward Under 3.5 assists",
+     "player": "Cedric Coward",
+     "price": -110,
+     "proj": 2.793,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
      "closing_price": -125,
      "clv": -0.493,
      "edge": 16.953,
@@ -31794,6 +31848,24 @@
      "player": "Jaylon Tyson",
      "price": -115,
      "proj": 3.59,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -146,
+     "clv": 5.483,
+     "edge": 15.798,
+     "ev": 0.29656,
+     "final": "7",
+     "game": "Memphis Grizzlies @ Portland Trail Blazers",
+     "group": "Props",
+     "lane": "value",
+     "market": "Rebounds",
+     "pick": "Isaiah Stewart Under 4.5 rebounds",
+     "player": "Isaiah Stewart",
+     "price": -114,
+     "proj": 3.669,
      "result": "L",
      "sport": "NBA",
      "week": "Week of Nov 30"
@@ -31923,22 +31995,40 @@
      "result": "L",
      "sport": "NBA",
      "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -125,
+     "clv": 0.0,
+     "edge": 17.956,
+     "ev": 0.32321,
+     "final": "30",
+     "game": "Memphis Grizzlies @ Portland Trail Blazers",
+     "group": "Props",
+     "lane": "value",
+     "market": "Pts+Reb+Ast",
+     "pick": "Ja Morant Under 30.5 pts+reb+ast",
+     "player": "Ja Morant",
+     "price": -125,
+     "proj": 26.377,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Nov 30"
     }
    ],
    "record": {
-    "l": 684,
+    "l": 685,
     "p": 0,
     "void": 87,
-    "w": 672
+    "w": 674
    },
    "threshold": 7.0,
-   "win_rate": 0.49557522123893805
+   "win_rate": 0.49595290654893304
   },
   "Sides": {
-   "avg_clv": 0.0597163179916318,
-   "clv_beat_rate": 0.3297071129707113,
-   "clv_n": 1195,
-   "graded": 1328,
+   "avg_clv": 0.060444537114261884,
+   "clv_beat_rate": 0.3302752293577982,
+   "clv_n": 1199,
+   "graded": 1332,
    "label": "Moneyline & spread",
    "picks": [
     {
@@ -55844,22 +55934,94 @@
      "result": "W",
      "sport": "NCAAB",
      "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -102,
+     "clv": 0.0,
+     "edge": 6.653,
+     "ev": 0.13175,
+     "final": "57-91",
+     "game": "Northwestern Wildcats @ BYU Cougars",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Spread",
+     "pick": "Northwestern Wildcats +14.5",
+     "player": null,
+     "price": -102,
+     "proj": null,
+     "result": "L",
+     "sport": "NCAAB",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -120,
+     "clv": 0.0,
+     "edge": 16.106,
+     "ev": 0.29528,
+     "final": "51-73",
+     "game": "Texas State Bobcats @ Houston Cougars",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Spread",
+     "pick": "Houston Cougars -21.5",
+     "player": null,
+     "price": -120,
+     "proj": null,
+     "result": "W",
+     "sport": "NCAAB",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": 102,
+     "clv": 0.246,
+     "edge": 16.011,
+     "ev": 0.32663,
+     "final": "81-89",
+     "game": "Gonzaga Bulldogs @ UCLA Bruins",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Moneyline",
+     "pick": "Gonzaga Bulldogs ML",
+     "player": null,
+     "price": 104,
+     "proj": null,
+     "result": "L",
+     "sport": "NCAAB",
+     "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -110,
+     "clv": 0.866,
+     "edge": 18.967,
+     "ev": 0.3686,
+     "final": "81-89",
+     "game": "Gonzaga Bulldogs @ UCLA Bruins",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Spread",
+     "pick": "Gonzaga Bulldogs +1.5",
+     "player": null,
+     "price": -106,
+     "proj": null,
+     "result": "L",
+     "sport": "NCAAB",
+     "week": "Week of Nov 30"
     }
    ],
    "record": {
-    "l": 651,
+    "l": 654,
     "p": 1,
     "void": 0,
-    "w": 676
+    "w": 677
    },
    "threshold": 5.0,
-   "win_rate": 0.5094197437829691
+   "win_rate": 0.5086401202103682
   }
  },
  "note": "Sides and props are tracked separately: different models, different data, different thresholds, so a blended number would hide one behind the other. Picks are recorded when published, at the price published. Closing-line value compares that price with the last price seen before kickoff, with the book's margin divided out. Win rate counts wins and losses only. A prop on a player who never took the field is voided by the book and is excluded from the record rather than counted.",
  "pending": {
   "Cosmic": 77,
-  "Props": 205,
-  "Sides": 306
+  "Props": 208,
+  "Sides": 308
  }
 }
