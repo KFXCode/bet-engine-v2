@@ -14,17 +14,17 @@
    "win_rate": 0.528
   },
   "value": {
-   "avg_clv": 0.07779866666666667,
-   "clv_beat_rate": 0.2311111111111111,
-   "clv_n": 2250,
-   "graded": 2626,
+   "avg_clv": 0.07709991119005329,
+   "clv_beat_rate": 0.23090586145648312,
+   "clv_n": 2252,
+   "graded": 2628,
    "record": {
     "l": 1313,
     "p": 1,
     "void": 88,
-    "w": 1312
+    "w": 1314
    },
-   "win_rate": 0.4998095238095238
+   "win_rate": 0.5001903311762467
   }
  },
  "by_sport": {
@@ -42,17 +42,17 @@
    "win_rate": 0.5222222222222223
   },
   "NBA Props": {
-   "avg_clv": 0.12465410958904109,
-   "clv_beat_rate": 0.1523972602739726,
-   "clv_n": 584,
-   "graded": 713,
+   "avg_clv": 0.12180887372013652,
+   "clv_beat_rate": 0.15187713310580206,
+   "clv_n": 586,
+   "graded": 715,
    "record": {
     "l": 353,
     "p": 0,
     "void": 27,
-    "w": 360
+    "w": 362
    },
-   "win_rate": 0.5049088359046283
+   "win_rate": 0.5062937062937063
   },
   "NBA Sides": {
    "avg_clv": 0.06697727272727273,
@@ -160,10 +160,10 @@
   }
  },
  "diagnostics": [
-  "NFL player logs: added 1 box scores, 6998 player-games cached",
-  "NBA player logs: cache already current (14958 player-games, looked back 21 days)"
+  "NBA player logs: added 1 box scores, 14979 player-games cached",
+  "NFL player logs: cache already current (6998 player-games, looked back 21 days)"
  ],
- "generated_at": "2026-12-07T04:11:56+00:00",
+ "generated_at": "2026-12-07T21:05:04+00:00",
  "graded_through": "Week of Dec 7",
  "groups": {
   "Cosmic": {
@@ -6070,10 +6070,10 @@
    "win_rate": 0.4601226993865031
   },
   "Props": {
-   "avg_clv": 0.08130122591943958,
-   "clv_beat_rate": 0.12697022767075306,
-   "clv_n": 1142,
-   "graded": 1404,
+   "avg_clv": 0.07991958041958042,
+   "clv_beat_rate": 0.12674825174825174,
+   "clv_n": 1144,
+   "graded": 1406,
    "label": "Player props",
    "picks": [
     {
@@ -32933,6 +32933,42 @@
      "week": "Week of Nov 30"
     },
     {
+     "closing_price": -114,
+     "clv": -1.418,
+     "edge": 11.24,
+     "ev": 0.20453,
+     "final": "30",
+     "game": "Sacramento Kings @ Denver Nuggets",
+     "group": "Props",
+     "lane": "value",
+     "market": "Pts+Reb+Ast",
+     "pick": "Darius Acuff Jr. Under 37.5 pts+reb+ast",
+     "player": "Darius Acuff Jr.",
+     "price": -122,
+     "proj": 34.421,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Dec 7"
+    },
+    {
+     "closing_price": -106,
+     "clv": 0.0,
+     "edge": 10.885,
+     "ev": 0.21153,
+     "final": "22",
+     "game": "Sacramento Kings @ Denver Nuggets",
+     "group": "Props",
+     "lane": "value",
+     "market": "Points",
+     "pick": "Darius Acuff Jr. Under 25.5 points",
+     "player": "Darius Acuff Jr.",
+     "price": -106,
+     "proj": 23.892,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Dec 7"
+    },
+    {
      "closing_price": -108,
      "clv": 0.0,
      "edge": 7.261,
@@ -33027,10 +33063,10 @@
     "l": 710,
     "p": 0,
     "void": 93,
-    "w": 694
+    "w": 696
    },
    "threshold": 7.0,
-   "win_rate": 0.4943019943019943
+   "win_rate": 0.4950213371266003
   },
   "Sides": {
    "avg_clv": 0.0657009884678748,
@@ -57299,7 +57335,7 @@
  "note": "Sides and props are tracked separately: different models, different data, different thresholds, so a blended number would hide one behind the other. Picks are recorded when published, at the price published. Closing-line value compares that price with the last price seen before kickoff, with the book's margin divided out. Win rate counts wins and losses only. A prop on a player who never took the field is voided by the book and is excluded from the record rather than counted.",
  "pending": {
   "Cosmic": 83,
-  "Props": 170,
+  "Props": 168,
   "Sides": 312
  }
 }
