@@ -60233,7 +60233,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-08T00:35:10+00:00",
   "clvPct": 10.25,
-  "closed": false
+  "closed": true
  },
  {
   "key": "de9f19b83a0f6edafafcecfa5b541362|player_assists|Ausar Thompson|5.5|Ausar Thompson Under 5.5|None",
@@ -62806,7 +62806,7 @@
   "evPctAtFlag": 5.53,
   "closeFairPct": 22.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-08T00:35:10+00:00",
+  "closeSeenAt": "2026-12-08T02:42:30+00:00",
   "clvPct": 21.77,
   "closed": false
  },
@@ -62908,7 +62908,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-08T00:35:10+00:00",
   "clvPct": -4.67,
-  "closed": false
+  "closed": true
  },
  {
   "key": "59ebce97464775b69a51777d9647b2e8|player_points|Moussa Diabate|8.5|Moussa Diabate Over 8.5|None",
@@ -62933,7 +62933,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-08T00:35:10+00:00",
   "clvPct": -1.35,
-  "closed": false
+  "closed": true
  },
  {
   "key": "59ebce97464775b69a51777d9647b2e8|player_threes|Grayson Allen|2.5|Grayson Allen Over 2.5|None",
@@ -62958,7 +62958,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-08T00:35:10+00:00",
   "clvPct": -5.25,
-  "closed": false
+  "closed": true
  },
  {
   "key": "59ebce97464775b69a51777d9647b2e8|player_threes|Scottie Barnes|0.5|Scottie Barnes Under 0.5|None",
@@ -62983,7 +62983,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-08T00:35:10+00:00",
   "clvPct": 6.15,
-  "closed": false
+  "closed": true
  },
  {
   "key": "a7a7abf6dcc5b365e26e34e4205f08db|player_points|Draymond Green|4.5|Draymond Green Under 4.5|None",
@@ -63008,7 +63008,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-08T00:35:10+00:00",
   "clvPct": 4.0,
-  "closed": false
+  "closed": true
  },
  {
   "key": "a7a7abf6dcc5b365e26e34e4205f08db|player_threes|Brandin Podziemski|2.5|Brandin Podziemski Over 2.5|None",
@@ -63033,7 +63033,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-08T00:35:10+00:00",
   "clvPct": 9.09,
-  "closed": false
+  "closed": true
  },
  {
   "key": "a7a7abf6dcc5b365e26e34e4205f08db|player_threes|Stephen Curry|3.5|Stephen Curry Under 3.5|None",
@@ -63058,7 +63058,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-08T00:35:10+00:00",
   "clvPct": 4.49,
-  "closed": false
+  "closed": true
  },
  {
   "key": "a7a7abf6dcc5b365e26e34e4205f08db|player_threes|Yaxel Lendeborg|1.5|Yaxel Lendeborg Over 1.5|None",
@@ -63083,6 +63083,56 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-08T00:35:10+00:00",
   "clvPct": 5.72,
+  "closed": true
+ },
+ {
+  "key": "ccff338277b780f655e21df475c466bc|h2h|Hofstra Pride|None",
+  "eventId": "ccff338277b780f655e21df475c466bc",
+  "sport": "NCAAB",
+  "game": "Hofstra Pride at Columbia Lions",
+  "time": "2026-12-09T00:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Hofstra Pride",
+  "line": null,
+  "team": "Hofstra Pride",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-08T02:42:30+00:00",
+  "price": 245,
+  "fairPctAtFlag": 31.5,
+  "evPctAtFlag": 8.64,
+  "closeFairPct": 31.5,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-08T02:42:30+00:00",
+  "clvPct": 8.68,
+  "closed": false
+ },
+ {
+  "key": "3194427132e289fee47770503fb20f06|h2h|Oregon State Beavers|None",
+  "eventId": "3194427132e289fee47770503fb20f06",
+  "sport": "NCAAF",
+  "game": "Stanford Cardinal at Oregon State Beavers",
+  "time": "2026-12-24T00:30:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Oregon State Beavers",
+  "line": null,
+  "team": "Oregon State Beavers",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-08T02:42:30+00:00",
+  "price": -115,
+  "fairPctAtFlag": 55.9,
+  "evPctAtFlag": 4.44,
+  "closeFairPct": 55.9,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-08T02:42:30+00:00",
+  "clvPct": 4.51,
   "closed": false
  }
 ]
