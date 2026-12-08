@@ -1,348 +1,212 @@
 {
- "generated_at": "2026-12-08T02:42:34+00:00",
+ "generated_at": "2026-12-08T08:02:32+00:00",
  "rule": "engine probability blended with sharp multi-book consensus; edge vs best legal price",
- "bets": [
-  {
-   "sport": "NBA",
-   "game": "Charlotte Hornets @ Toronto Raptors",
-   "model": "props",
-   "market": "Rebounds",
-   "pick": "Jakob Poeltl Under 8.5 rebounds",
-   "lane": "value",
-   "model_prob": 0.7693,
-   "engine_price": -136,
-   "engine_edge": 19.3,
-   "commence": "2026-12-08T00:42:00Z",
-   "home_team": "Toronto Raptors",
-   "player": "Jakob Poeltl",
-   "point": 8.5,
-   "model_run_at": "2026-12-08T02:42:11+00:00",
-   "event_id": "59ebce97464775b69a51777d9647b2e8",
-   "sport_key": "basketball_nba",
-   "sel": "Under",
-   "odds_market": "player_rebounds",
-   "consensus_prob": 0.5057,
-   "final_prob": 0.5848,
-   "n_books": 4.0,
-   "best_book": "draftkings",
-   "best_odds": 105.0,
-   "edge_pts": 9.7,
-   "ev_per_unit": 0.1988,
-   "floor_odds": -106.0,
-   "decision": "BET",
-   "reason": "",
-   "line_move": "no line history yet",
-   "stake_u": 1.0,
-   "weather": null,
-   "research": {
-    "summary": "research failed (AuthenticationError); bet stands on model + market only",
-    "evidence": [],
-    "verdict": "neutral",
-    "confidence": "low",
-    "material_news_after_model_run": false
-   }
-  },
-  {
-   "sport": "NBA",
-   "game": "Charlotte Hornets @ Toronto Raptors",
-   "model": "props",
-   "market": "Rebounds",
-   "pick": "Immanuel Quickley Under 4.5 rebounds",
-   "lane": "value",
-   "model_prob": 0.7181,
-   "engine_price": -110,
-   "engine_edge": 19.43,
-   "commence": "2026-12-08T00:42:00Z",
-   "home_team": "Toronto Raptors",
-   "player": "Immanuel Quickley",
-   "point": 4.5,
-   "model_run_at": "2026-12-08T02:42:11+00:00",
-   "event_id": "59ebce97464775b69a51777d9647b2e8",
-   "sport_key": "basketball_nba",
-   "sel": "Under",
-   "odds_market": "player_rebounds",
-   "consensus_prob": 0.4655,
-   "final_prob": 0.5413,
-   "n_books": 2.0,
-   "best_book": "draftkings",
-   "best_odds": 114.0,
-   "edge_pts": 7.4,
-   "ev_per_unit": 0.1584,
-   "floor_odds": 112.0,
-   "decision": "BET",
-   "reason": "",
-   "line_move": "no line history yet",
-   "stake_u": 1.0,
-   "weather": null,
-   "research": {
-    "summary": "research failed (AuthenticationError); bet stands on model + market only",
-    "evidence": [],
-    "verdict": "neutral",
-    "confidence": "low",
-    "material_news_after_model_run": false
-   }
-  },
-  {
-   "sport": "NBA",
-   "game": "Charlotte Hornets @ Toronto Raptors",
-   "model": "sides",
-   "market": "Spread",
-   "pick": "Charlotte Hornets +6.5",
-   "lane": "value",
-   "model_prob": 0.6146,
-   "engine_price": 110,
-   "engine_edge": 13.84,
-   "commence": "2026-12-08T00:42:00Z",
-   "home_team": "Toronto Raptors",
-   "player": "",
-   "point": 6.5,
-   "model_run_at": "2026-12-08T02:42:11+00:00",
-   "event_id": "59ebce97464775b69a51777d9647b2e8",
-   "sport_key": "basketball_nba",
-   "sel": "Charlotte Hornets",
-   "odds_market": "spreads",
-   "consensus_prob": 0.497,
-   "final_prob": 0.5323,
-   "n_books": 7.0,
-   "best_book": "fanduel",
-   "best_odds": 110.0,
-   "edge_pts": 5.61,
-   "ev_per_unit": 0.1178,
-   "floor_odds": 107.0,
-   "decision": "BET",
-   "reason": "",
-   "line_move": "no line history yet",
-   "stake_u": 1.0,
-   "weather": null,
-   "research": {
-    "summary": "research failed (AuthenticationError); bet stands on model + market only",
-    "evidence": [],
-    "verdict": "neutral",
-    "confidence": "low",
-    "material_news_after_model_run": false
-   }
-  }
- ],
+ "bets": [],
  "held": [],
  "passed": [
   {
    "game": "Los Angeles Rams @ San Francisco 49ers",
    "pick": "Los Angeles Rams ML",
-   "reason": "edge 4.2 < 5 once checked against 10 books (engine said 15.4 vs FanDuel)"
-  },
-  {
-   "game": "Charlotte Hornets @ Toronto Raptors",
-   "pick": "Immanuel Quickley Under 9.5 assists",
-   "reason": "correlated with a better bet in this game"
-  },
-  {
-   "game": "Golden State Warriors @ New Orleans Pelicans",
-   "pick": "Jeremiah Fears Under 4.5 rebounds",
-   "reason": "edge 4.7 < 7 once checked against 4 books (engine said 7.5 vs FanDuel)"
-  },
-  {
-   "game": "Dallas Cowboys @ Seattle Seahawks",
-   "pick": "AJ Barner Over 2.5 receptions",
-   "reason": "edge 4.3 < 7 once checked against 2 books (engine said 19.4 vs FanDuel)"
+   "reason": "edge 4.2 < 5 once checked against 10 books (engine said 15.3 vs FanDuel)"
   },
   {
    "game": "Belmont Bruins @ UAB Blazers",
    "pick": "Belmont Bruins ML",
-   "reason": "edge 3.4 < 5 once checked against 8 books (engine said 11.3 vs FanDuel)"
+   "reason": "edge 3.2 < 5 once checked against 8 books (engine said 11.3 vs FanDuel)"
   },
   {
-   "game": "Boston Celtics @ Atlanta Hawks",
-   "pick": "Dyson Daniels Under 5.5 assists",
-   "reason": "edge 4.2 < 7 once checked against 6 books (engine said 16.0 vs FanDuel)"
-  },
-  {
-   "game": "Boston Celtics @ Atlanta Hawks",
-   "pick": "Jayson Tatum Under 41.5 pts+reb+ast",
-   "reason": "edge 4.6 < 7 once checked against 5 books (engine said 18.2 vs FanDuel)"
+   "game": "Alabama Crimson Tide @ Houston Cougars",
+   "pick": "Alabama Crimson Tide ML",
+   "reason": "edge 1.5 < 5 once checked against 9 books (engine said 5.1 vs FanDuel)"
   },
   {
    "game": "Minnesota Vikings @ New England Patriots",
    "pick": "Eli Raridon Under 2.5 receptions",
-   "reason": "edge 4.6 < 7 once checked against 5 books (engine said 16.3 vs FanDuel)"
-  },
-  {
-   "game": "Belmont Bruins @ UAB Blazers",
-   "pick": "Belmont Bruins +5.5",
-   "reason": "edge 4.2 < 5 once checked against 10 books (engine said 15.0 vs FanDuel)"
+   "reason": "edge 4.6 < 7 once checked against 5 books (engine said 16.9 vs FanDuel)"
   },
   {
    "game": "Omaha Mavericks @ Texas Tech Red Raiders",
    "pick": "Texas Tech Red Raiders -32.5",
-   "reason": "edge 4.0 < 5 once checked against 10 books (engine said 14.9 vs FanDuel)"
-  },
-  {
-   "game": "Navy Midshipmen @ Army Black Knights",
-   "pick": "Army Black Knights +2.5",
-   "reason": "edge 4.1 < 5 once checked against 10 books (engine said 11.4 vs FanDuel)"
-  },
-  {
-   "game": "Minnesota Vikings @ New England Patriots",
-   "pick": "Justin Jefferson Under 6.5 receptions",
-   "reason": "edge 3.4 < 7 once checked against 5 books (engine said 15.8 vs FanDuel)"
-  },
-  {
-   "game": "New Orleans Saints @ Carolina Panthers",
-   "pick": "New Orleans Saints ML",
-   "reason": "edge 2.3 < 5 once checked against 10 books (engine said 7.3 vs FanDuel)"
-  },
-  {
-   "game": "Kansas City Chiefs @ Cincinnati Bengals",
-   "pick": "Cincinnati Bengals +2.5",
-   "reason": "edge 3.5 < 5 once checked against 10 books (engine said 13.4 vs FanDuel)"
-  },
-  {
-   "game": "Los Angeles Rams @ San Francisco 49ers",
-   "pick": "Blake Corum Under 2.5 receptions",
-   "reason": "edge 3.6 < 7 once checked against 2 books (engine said 19.6 vs FanDuel)"
-  },
-  {
-   "game": "Atlanta Falcons @ Cleveland Browns",
-   "pick": "Atlanta Falcons ML",
-   "reason": "edge 2.3 < 5 once checked against 10 books (engine said 9.8 vs FanDuel)"
+   "reason": "edge 4.1 < 5 once checked against 10 books (engine said 14.9 vs FanDuel)"
   },
   {
    "game": "Navy Midshipmen @ Army Black Knights",
    "pick": "Army Black Knights ML",
-   "reason": "edge 3.1 < 5 once checked against 8 books (engine said 7.8 vs FanDuel)"
-  },
-  {
-   "game": "Los Angeles Rams @ San Francisco 49ers",
-   "pick": "Blake Corum Under 15.5 receiving yards",
-   "reason": "edge 3.4 < 7 once checked against 2 books (engine said 19.0 vs FanDuel)"
-  },
-  {
-   "game": "Los Angeles Rams @ San Francisco 49ers",
-   "pick": "Los Angeles Rams +6.5",
-   "reason": "edge 3.2 < 5 once checked against 10 books (engine said 14.5 vs FanDuel)"
+   "reason": "edge 3.6 < 5 once checked against 8 books (engine said 8.8 vs FanDuel)"
   },
   {
    "game": "Maine Black Bears @ DePaul Blue Demons",
    "pick": "DePaul Blue Demons -29.5",
-   "reason": "edge 3.0 < 5 once checked against 5 books (engine said 15.6 vs FanDuel)"
+   "reason": "edge 3.9 < 5 once checked against 8 books (engine said 15.6 vs FanDuel)"
   },
   {
-   "game": "Atlanta Falcons @ Cleveland Browns",
-   "pick": "Atlanta Falcons +4.5",
-   "reason": "edge 2.8 < 5 once checked against 10 books (engine said 10.5 vs FanDuel)"
-  },
-  {
-   "game": "Los Angeles Chargers @ Las Vegas Raiders",
-   "pick": "Los Angeles Chargers +3.5",
-   "reason": "edge 2.6 < 5 once checked against 10 books (engine said 11.2 vs FanDuel)"
-  },
-  {
-   "game": "Los Angeles Rams @ San Francisco 49ers",
-   "pick": "Blake Corum Under 76.5 rushing yards",
-   "reason": "edge 2.5 < 7 once checked against 2 books (engine said 16.2 vs FanDuel)"
-  },
-  {
-   "game": "Golden State Warriors @ New Orleans Pelicans",
-   "pick": "New Orleans Pelicans +6.5",
-   "reason": "edge 2.4 < 5 once checked against 7 books (engine said 10.5 vs FanDuel)"
-  },
-  {
-   "game": "Alabama Crimson Tide @ Houston Cougars",
-   "pick": "Alabama Crimson Tide +10.5",
-   "reason": "edge 2.3 < 5 once checked against 10 books (engine said 10.5 vs FanDuel)"
-  },
-  {
-   "game": "Purdue Boilermakers @ Wisconsin Badgers",
-   "pick": "Purdue Boilermakers +2.5",
-   "reason": "edge 2.2 < 5 once checked against 10 books (engine said 10.6 vs FanDuel)"
-  },
-  {
-   "game": "New Orleans Saints @ Carolina Panthers",
-   "pick": "New Orleans Saints +5.5",
-   "reason": "edge 2.1 < 5 once checked against 10 books (engine said 7.1 vs FanDuel)"
-  },
-  {
-   "game": "Golden State Warriors @ New Orleans Pelicans",
-   "pick": "Zion Williamson Over 2.5 assists",
-   "reason": "edge 1.9 < 7 once checked against 3 books (engine said 10.5 vs FanDuel)"
-  },
-  {
-   "game": "Purdue Boilermakers @ Wisconsin Badgers",
-   "pick": "Purdue Boilermakers ML",
-   "reason": "edge 1.5 < 5 once checked against 9 books (engine said 7.4 vs FanDuel)"
-  },
-  {
-   "game": "William & Mary Tribe @ Ole Miss Rebels",
-   "pick": "Ole Miss Rebels -17.5",
-   "reason": "edge 1.7 < 5 once checked against 7 books (engine said 5.2 vs FanDuel)"
-  },
-  {
-   "game": "San Antonio Spurs @ Memphis Grizzlies",
-   "pick": "Cam Spencer Under 23.5 pts+reb+ast",
-   "reason": "edge 1.4 < 7 once checked against 4 books (engine said 7.4 vs FanDuel)"
-  },
-  {
-   "game": "Chicago Bears @ Miami Dolphins",
-   "pick": "Miami Dolphins +17.5",
-   "reason": "edge 1.4 < 5 once checked against 10 books (engine said 9.7 vs FanDuel)"
-  },
-  {
-   "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
-   "pick": "Jacksonville Jaguars ML",
-   "reason": "edge 1.5 < 5 once checked against 10 books (engine said 7.7 vs FanDuel)"
-  },
-  {
-   "game": "San Antonio Spurs @ Memphis Grizzlies",
-   "pick": "Zach Edey Under 7.5 rebounds",
-   "reason": "edge 1.0 < 7 once checked against 5 books (engine said 8.3 vs FanDuel)"
-  },
-  {
-   "game": "San Antonio Spurs @ Memphis Grizzlies",
-   "pick": "Cedric Coward Under 26.5 pts+reb+ast",
-   "reason": "edge 0.9 < 7 once checked against 5 books (engine said 9.1 vs FanDuel)"
-  },
-  {
-   "game": "Nebraska Cornhuskers @ Penn State Nittany Lions",
-   "pick": "Nebraska Cornhuskers ML",
-   "reason": "edge 1.2 < 5 once checked against 9 books (engine said 9.3 vs FanDuel)"
-  },
-  {
-   "game": "Nebraska Cornhuskers @ Penn State Nittany Lions",
-   "pick": "Nebraska Cornhuskers -8.5",
-   "reason": "edge 0.5 < 5 once checked against 10 books (engine said 9.3 vs FanDuel)"
+   "game": "Boston Celtics @ Atlanta Hawks",
+   "pick": "Kingston Flemings Under 15.5 pts+reb+ast",
+   "reason": "edge 3.8 < 7 once checked against 5 books (engine said 17.8 vs FanDuel)"
   },
   {
    "game": "Boston Celtics @ Atlanta Hawks",
    "pick": "Jalen Johnson Under 36.5 pts+reb+ast",
-   "reason": "under 2 books at this line, or none of your books offer it"
+   "reason": "edge 3.8 < 7 once checked against 5 books (engine said 18.2 vs FanDuel)"
   },
   {
-   "game": "Dallas Cowboys @ Seattle Seahawks",
-   "pick": "Javonte Williams anytime TD",
-   "reason": "under 2 books at this line, or none of your books offer it"
+   "game": "Los Angeles Rams @ San Francisco 49ers",
+   "pick": "Blake Corum Under 2.5 receptions",
+   "reason": "edge 3.8 < 7 once checked against 3 books (engine said 19.5 vs FanDuel)"
   },
   {
-   "game": "Dallas Cowboys @ Seattle Seahawks",
-   "pick": "CeeDee Lamb Under 7.5 receptions",
+   "game": "Atlanta Falcons @ Cleveland Browns",
+   "pick": "Atlanta Falcons ML",
+   "reason": "edge 2.5 < 5 once checked against 10 books (engine said 10.1 vs FanDuel)"
+  },
+  {
+   "game": "Kansas City Chiefs @ Cincinnati Bengals",
+   "pick": "Cincinnati Bengals +2.5",
+   "reason": "edge 3.6 < 5 once checked against 10 books (engine said 13.4 vs FanDuel)"
+  },
+  {
+   "game": "Navy Midshipmen @ Army Black Knights",
+   "pick": "Army Black Knights +2.5",
+   "reason": "edge 3.6 < 5 once checked against 10 books (engine said 11.4 vs FanDuel)"
+  },
+  {
+   "game": "Minnesota Vikings @ New England Patriots",
+   "pick": "Justin Jefferson Under 6.5 receptions",
+   "reason": "edge 3.2 < 7 once checked against 6 books (engine said 16.1 vs FanDuel)"
+  },
+  {
+   "game": "Los Angeles Rams @ San Francisco 49ers",
+   "pick": "Blake Corum Under 15.5 receiving yards",
+   "reason": "edge 3.5 < 7 once checked against 3 books (engine said 18.7 vs FanDuel)"
+  },
+  {
+   "game": "Kansas City Chiefs @ Cincinnati Bengals",
+   "pick": "Emmett Johnson Over 2.5 receptions",
+   "reason": "edge 3.3 < 7 once checked against 3 books (engine said 12.7 vs FanDuel)"
+  },
+  {
+   "game": "Buffalo Bills @ Green Bay Packers",
+   "pick": "Josh Jacobs Under 57.5 rushing yards",
+   "reason": "edge 3.3 < 7 once checked against 2 books (engine said 18.2 vs FanDuel)"
+  },
+  {
+   "game": "Boston Celtics @ Atlanta Hawks",
+   "pick": "Kingston Flemings Under 7.5 points",
+   "reason": "edge 3.2 < 7 once checked against 6 books (engine said 16.3 vs FanDuel)"
+  },
+  {
+   "game": "Belmont Bruins @ UAB Blazers",
+   "pick": "Belmont Bruins +5.5",
+   "reason": "edge 3.0 < 5 once checked against 10 books (engine said 15.0 vs FanDuel)"
+  },
+  {
+   "game": "Los Angeles Rams @ San Francisco 49ers",
+   "pick": "Los Angeles Rams +6.5",
+   "reason": "edge 2.9 < 5 once checked against 10 books (engine said 14.4 vs FanDuel)"
+  },
+  {
+   "game": "Los Angeles Chargers @ Las Vegas Raiders",
+   "pick": "Los Angeles Chargers +3.5",
+   "reason": "edge 2.5 < 5 once checked against 10 books (engine said 11.0 vs FanDuel)"
+  },
+  {
+   "game": "New Orleans Saints @ Carolina Panthers",
+   "pick": "New Orleans Saints ML",
+   "reason": "edge 1.5 < 5 once checked against 10 books (engine said 7.1 vs FanDuel)"
+  },
+  {
+   "game": "New Orleans Saints @ Carolina Panthers",
+   "pick": "New Orleans Saints +5.5",
+   "reason": "edge 2.0 < 5 once checked against 10 books (engine said 6.9 vs FanDuel)"
+  },
+  {
+   "game": "Purdue Boilermakers @ Wisconsin Badgers",
+   "pick": "Purdue Boilermakers +2.5",
+   "reason": "edge 2.0 < 5 once checked against 10 books (engine said 10.6 vs FanDuel)"
+  },
+  {
+   "game": "Purdue Boilermakers @ Wisconsin Badgers",
+   "pick": "Purdue Boilermakers ML",
+   "reason": "edge 1.6 < 5 once checked against 9 books (engine said 7.4 vs FanDuel)"
+  },
+  {
+   "game": "Atlanta Falcons @ Cleveland Browns",
+   "pick": "Atlanta Falcons +4.5",
+   "reason": "edge 1.7 < 5 once checked against 10 books (engine said 9.2 vs FanDuel)"
+  },
+  {
+   "game": "Chicago Bears @ Miami Dolphins",
+   "pick": "Miami Dolphins +17.5",
+   "reason": "edge 1.4 < 5 once checked against 10 books (engine said 9.9 vs FanDuel)"
+  },
+  {
+   "game": "Nebraska Cornhuskers @ Penn State Nittany Lions",
+   "pick": "Nebraska Cornhuskers -8.5",
+   "reason": "edge 1.2 < 5 once checked against 10 books (engine said 9.3 vs FanDuel)"
+  },
+  {
+   "game": "San Antonio Spurs @ Memphis Grizzlies",
+   "pick": "Cam Spencer Under 23.5 pts+reb+ast",
+   "reason": "edge 1.2 < 7 once checked against 4 books (engine said 9.1 vs FanDuel)"
+  },
+  {
+   "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
+   "pick": "Jacksonville Jaguars ML",
+   "reason": "edge 1.5 < 5 once checked against 10 books (engine said 7.8 vs FanDuel)"
+  },
+  {
+   "game": "Nebraska Cornhuskers @ Penn State Nittany Lions",
+   "pick": "Nebraska Cornhuskers ML",
+   "reason": "edge 1.6 < 5 once checked against 9 books (engine said 9.4 vs FanDuel)"
+  },
+  {
+   "game": "San Antonio Spurs @ Memphis Grizzlies",
+   "pick": "Zach Edey Under 6.5 rebounds",
+   "reason": "edge 0.9 < 7 once checked against 5 books (engine said 8.1 vs FanDuel)"
+  },
+  {
+   "game": "San Antonio Spurs @ Memphis Grizzlies",
+   "pick": "Cedric Coward Under 26.5 pts+reb+ast",
+   "reason": "edge 0.8 < 7 once checked against 5 books (engine said 9.0 vs FanDuel)"
+  },
+  {
+   "game": "Alabama Crimson Tide @ Houston Cougars",
+   "pick": "Alabama Crimson Tide +10.5",
+   "reason": "edge 0.7 < 5 once checked against 10 books (engine said 10.6 vs FanDuel)"
+  },
+  {
+   "game": "New York Giants @ Seattle Seahawks",
+   "pick": "Seattle Seahawks ML",
+   "reason": "edge 0.8 < 5 once checked against 6 books (engine said 7.6 vs FanDuel)"
+  },
+  {
+   "game": "Los Angeles Rams @ San Francisco 49ers",
+   "pick": "Blake Corum Under 76.5 rushing yards",
    "reason": "under 2 books at this line, or none of your books offer it"
   },
   {
    "game": "Minnesota Vikings @ New England Patriots",
-   "pick": "Justin Jefferson Under 81.5 receiving yards",
+   "pick": "Romeo Doubs anytime TD",
    "reason": "under 2 books at this line, or none of your books offer it"
   },
   {
-   "game": "Brooklyn Nets @ Chicago Bulls",
-   "pick": "Mikel Brown Jr. Over 3.5 assists",
+   "game": "Kansas City Chiefs @ Cincinnati Bengals",
+   "pick": "Samaje Perine Under 30.5 rushing yards",
    "reason": "under 2 books at this line, or none of your books offer it"
   },
   {
-   "game": "Brooklyn Nets @ Chicago Bulls",
-   "pick": "Mikel Brown Jr. Under 13.5 points",
+   "game": "Kansas City Chiefs @ Cincinnati Bengals",
+   "pick": "Emmett Johnson anytime TD",
    "reason": "under 2 books at this line, or none of your books offer it"
   },
   {
-   "game": "Brooklyn Nets @ Chicago Bulls",
-   "pick": "Tre Jones Under 22.5 pts+reb+ast",
+   "game": "Buffalo Bills @ Green Bay Packers",
+   "pick": "Keon Coleman anytime TD",
+   "reason": "under 2 books at this line, or none of your books offer it"
+  },
+  {
+   "game": "Buffalo Bills @ Green Bay Packers",
+   "pick": "MarShawn Lloyd anytime TD",
    "reason": "under 2 books at this line, or none of your books offer it"
   }
  ]

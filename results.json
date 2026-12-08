@@ -14,84 +14,84 @@
    "win_rate": 0.528
   },
   "value": {
-   "avg_clv": 0.07612898936170213,
-   "clv_beat_rate": 0.23049645390070922,
-   "clv_n": 2256,
-   "graded": 2632,
+   "avg_clv": 0.07769033965593294,
+   "clv_beat_rate": 0.22981914424349362,
+   "clv_n": 2267,
+   "graded": 2648,
    "record": {
-    "l": 1316,
+    "l": 1322,
     "p": 1,
-    "void": 88,
-    "w": 1315
+    "void": 89,
+    "w": 1325
    },
-   "win_rate": 0.499809958190802
+   "win_rate": 0.5005666792595391
   }
  },
  "by_sport": {
   "NBA Cosmic": {
-   "avg_clv": 0.10241176470588235,
-   "clv_beat_rate": 0.1323529411764706,
-   "clv_n": 68,
-   "graded": 92,
+   "avg_clv": 0.09672222222222222,
+   "clv_beat_rate": 0.125,
+   "clv_n": 72,
+   "graded": 96,
    "record": {
-    "l": 45,
+    "l": 48,
     "p": 0,
     "void": 0,
-    "w": 47
+    "w": 48
    },
-   "win_rate": 0.5108695652173914
+   "win_rate": 0.5
   },
   "NBA Props": {
-   "avg_clv": 0.11819387755102041,
-   "clv_beat_rate": 0.15136054421768708,
-   "clv_n": 588,
-   "graded": 717,
+   "avg_clv": 0.11739527027027027,
+   "clv_beat_rate": 0.15033783783783783,
+   "clv_n": 592,
+   "graded": 724,
    "record": {
-    "l": 354,
+    "l": 356,
     "p": 0,
     "void": 27,
-    "w": 363
+    "w": 368
    },
-   "win_rate": 0.5062761506276151
+   "win_rate": 0.5082872928176796
   },
   "NBA Sides": {
-   "avg_clv": 0.06659887005649717,
-   "clv_beat_rate": 0.1016949152542373,
-   "clv_n": 177,
-   "graded": 216,
+   "avg_clv": 0.0662247191011236,
+   "clv_beat_rate": 0.10112359550561797,
+   "clv_n": 178,
+   "graded": 218,
    "record": {
-    "l": 112,
+    "l": 113,
     "p": 0,
     "void": 0,
-    "w": 104
+    "w": 105
    },
-   "win_rate": 0.48148148148148145
+   "win_rate": 0.481651376146789
   },
   "NCAAB Cosmic": {
-   "avg_clv": 0.047812499999999994,
-   "clv_beat_rate": 0.125,
-   "clv_n": 16,
-   "graded": 18,
+   "avg_clv": 0.04499999999999999,
+   "clv_beat_rate": 0.11764705882352941,
+   "clv_n": 17,
+   "graded": 19,
    "record": {
     "l": 12,
     "p": 0,
     "void": 0,
-    "w": 6
+    "w": 7
    },
-   "win_rate": 0.3333333333333333
+   "win_rate": 0.3684210526315789
   },
   "NCAAB Sides": {
-   "avg_clv": 0.08378688524590164,
-   "clv_beat_rate": 0.11475409836065574,
-   "clv_n": 61,
-   "graded": 68,
+   "avg_clv": 0.08243548387096773,
+   "clv_beat_rate": 0.11290322580645161,
+   "clv_n": 62,
+   "graded": 70,
    "record": {
     "l": 34,
     "p": 0,
     "void": 0,
-    "w": 34
+    "w": 36
    },
-   "win_rate": 0.5
+   "win_rate": 0.5142857142857142
   },
   "NCAAF Cosmic": {
    "avg_clv": 0.01793103448275863,
@@ -133,44 +133,44 @@
    "win_rate": 0.39325842696629215
   },
   "NFL Props": {
-   "avg_clv": 0.03592831541218638,
-   "clv_beat_rate": 0.1003584229390681,
-   "clv_n": 558,
-   "graded": 691,
+   "avg_clv": 0.044190391459074725,
+   "clv_beat_rate": 0.10142348754448399,
+   "clv_n": 562,
+   "graded": 695,
    "record": {
-    "l": 357,
+    "l": 360,
     "p": 0,
-    "void": 66,
-    "w": 334
+    "void": 67,
+    "w": 335
    },
-   "win_rate": 0.4833574529667149
+   "win_rate": 0.48201438848920863
   },
   "NFL Sides": {
-   "avg_clv": -0.09329223744292238,
-   "clv_beat_rate": 0.3744292237442922,
-   "clv_n": 219,
-   "graded": 256,
+   "avg_clv": -0.09473181818181818,
+   "clv_beat_rate": 0.37272727272727274,
+   "clv_n": 220,
+   "graded": 257,
    "record": {
     "l": 132,
     "p": 1,
     "void": 0,
-    "w": 123
+    "w": 124
    },
-   "win_rate": 0.4823529411764706
+   "win_rate": 0.484375
   }
  },
  "diagnostics": [
-  "NFL player logs: cache already current (6764 player-games, looked back 21 days)",
-  "NBA player logs: cache already current (15004 player-games, looked back 21 days)"
+  "NFL player logs: cache already current (6783 player-games, looked back 21 days)",
+  "NBA player logs: cache already current (15072 player-games, looked back 21 days)"
  ],
- "generated_at": "2026-12-08T02:42:11+00:00",
+ "generated_at": "2026-12-08T08:02:12+00:00",
  "graded_through": "Week of Dec 7",
  "groups": {
   "Cosmic": {
-   "avg_clv": -0.008503623188405796,
-   "clv_beat_rate": 0.2826086956521739,
-   "clv_n": 276,
-   "graded": 329,
+   "avg_clv": -0.008352313167259786,
+   "clv_beat_rate": 0.2775800711743772,
+   "clv_n": 281,
+   "graded": 334,
    "label": "Cosmic picks",
    "picks": [
     {
@@ -6094,22 +6094,112 @@
      "result": "L",
      "sport": "NBA",
      "week": "Week of Dec 7"
+    },
+    {
+     "closing_price": 180,
+     "clv": 0.0,
+     "edge": 7.92,
+     "ev": 0.22176,
+     "final": "111-117",
+     "game": "Charlotte Hornets @ Toronto Raptors",
+     "group": "Cosmic",
+     "lane": "cosmic",
+     "market": "Moneyline",
+     "pick": "Charlotte Hornets ML",
+     "player": null,
+     "price": 180,
+     "proj": null,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Dec 7"
+    },
+    {
+     "closing_price": -108,
+     "clv": 0.0,
+     "edge": 7.009,
+     "ev": 0.13499,
+     "final": "111-117",
+     "game": "Charlotte Hornets @ Toronto Raptors",
+     "group": "Cosmic",
+     "lane": "cosmic",
+     "market": "Spread",
+     "pick": "Charlotte Hornets +5.5",
+     "player": null,
+     "price": -108,
+     "proj": null,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Dec 7"
+    },
+    {
+     "closing_price": 132,
+     "clv": 0.0,
+     "edge": 0.443,
+     "ev": 0.01027,
+     "final": "120-119",
+     "game": "Golden State Warriors @ New Orleans Pelicans",
+     "group": "Cosmic",
+     "lane": "cosmic",
+     "market": "Moneyline",
+     "pick": "New Orleans Pelicans ML",
+     "player": null,
+     "price": 132,
+     "proj": null,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Dec 7"
+    },
+    {
+     "closing_price": -110,
+     "clv": 0.0,
+     "edge": 0.933,
+     "ev": 0.01782,
+     "final": "120-119",
+     "game": "Golden State Warriors @ New Orleans Pelicans",
+     "group": "Cosmic",
+     "lane": "cosmic",
+     "market": "Spread",
+     "pick": "New Orleans Pelicans +3.5",
+     "player": null,
+     "price": -110,
+     "proj": null,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Dec 7"
+    },
+    {
+     "closing_price": -110,
+     "clv": 0.0,
+     "edge": 5.004,
+     "ev": 0.09553,
+     "final": "72-93",
+     "game": "William & Mary Tribe @ Ole Miss Rebels",
+     "group": "Cosmic",
+     "lane": "cosmic",
+     "market": "Spread",
+     "pick": "William & Mary Tribe +21.5",
+     "player": null,
+     "price": -110,
+     "proj": null,
+     "result": "W",
+     "sport": "NCAAB",
+     "week": "Week of Dec 7"
     }
    ],
    "record": {
-    "l": 178,
+    "l": 181,
     "p": 1,
     "void": 0,
-    "w": 150
+    "w": 152
    },
    "threshold": null,
-   "win_rate": 0.4573170731707317
+   "win_rate": 0.45645645645645644
   },
   "Props": {
-   "avg_clv": 0.07813787085514835,
-   "clv_beat_rate": 0.12652705061082026,
-   "clv_n": 1146,
-   "graded": 1408,
+   "avg_clv": 0.08174436741767764,
+   "clv_beat_rate": 0.1265164644714038,
+   "clv_n": 1154,
+   "graded": 1419,
    "label": "Player props",
    "picks": [
     {
@@ -31153,6 +31243,24 @@
     {
      "closing_price": null,
      "clv": null,
+     "edge": 16.859,
+     "ev": 1.01152,
+     "final": "did not play",
+     "game": "Dallas Cowboys @ Seattle Seahawks",
+     "group": "Props",
+     "lane": "value",
+     "market": "Anytime TD",
+     "pick": "Tory Horton anytime TD",
+     "player": "Tory Horton",
+     "price": 500,
+     "proj": 0.408,
+     "result": "V",
+     "sport": "NFL",
+     "week": "Week of Dec 7"
+    },
+    {
+     "closing_price": null,
+     "clv": null,
      "edge": 16.824,
      "ev": 0.31583,
      "final": "26",
@@ -31167,6 +31275,24 @@
      "result": "L",
      "sport": "NBA",
      "week": "Week of Nov 30"
+    },
+    {
+     "closing_price": -106,
+     "clv": 4.787,
+     "edge": 16.434,
+     "ev": 0.35498,
+     "final": "4",
+     "game": "Dallas Cowboys @ Seattle Seahawks",
+     "group": "Props",
+     "lane": "value",
+     "market": "Receptions",
+     "pick": "Ryan Flournoy Over 2.5 receptions",
+     "player": "Ryan Flournoy",
+     "price": 116,
+     "proj": 3.465,
+     "result": "W",
+     "sport": "NFL",
+     "week": "Week of Dec 7"
     },
     {
      "closing_price": null,
@@ -32825,6 +32951,24 @@
      "week": "Week of Dec 7"
     },
     {
+     "closing_price": -114,
+     "clv": 0.0,
+     "edge": 14.451,
+     "ev": 0.27127,
+     "final": "111",
+     "game": "Dallas Cowboys @ Seattle Seahawks",
+     "group": "Props",
+     "lane": "value",
+     "market": "Rushing yards",
+     "pick": "Zach Charbonnet Under 70.5 rushing yards",
+     "player": "Zach Charbonnet",
+     "price": -114,
+     "proj": 61.062,
+     "result": "L",
+     "sport": "NFL",
+     "week": "Week of Dec 7"
+    },
+    {
      "closing_price": -144,
      "clv": 5.714,
      "edge": 19.86,
@@ -32987,6 +33131,24 @@
      "week": "Week of Dec 7"
     },
     {
+     "closing_price": -113,
+     "clv": 0.0,
+     "edge": 11.177,
+     "ev": 0.20982,
+     "final": "22",
+     "game": "Dallas Cowboys @ Seattle Seahawks",
+     "group": "Props",
+     "lane": "value",
+     "market": "Receiving yards",
+     "pick": "Rashid Shaheed Under 21.5 receiving yards",
+     "player": "Rashid Shaheed",
+     "price": -114,
+     "proj": 21.675,
+     "result": "L",
+     "sport": "NFL",
+     "week": "Week of Dec 7"
+    },
+    {
      "closing_price": -106,
      "clv": 0.0,
      "edge": 10.885,
@@ -33095,6 +33257,78 @@
      "week": "Week of Nov 30"
     },
     {
+     "closing_price": 140,
+     "clv": 0.0,
+     "edge": 9.936,
+     "ev": 0.23847,
+     "final": "2",
+     "game": "Dallas Cowboys @ Seattle Seahawks",
+     "group": "Props",
+     "lane": "value",
+     "market": "Receptions",
+     "pick": "Brevyn Spann-Ford Under 1.5 receptions",
+     "player": "Brevyn Spann-Ford",
+     "price": 140,
+     "proj": 1.628,
+     "result": "L",
+     "sport": "NFL",
+     "week": "Week of Dec 7"
+    },
+    {
+     "closing_price": -102,
+     "clv": 0.0,
+     "edge": 17.716,
+     "ev": 0.35085,
+     "final": "11",
+     "game": "Brooklyn Nets @ Chicago Bulls",
+     "group": "Props",
+     "lane": "value",
+     "market": "Points",
+     "pick": "Buddy Hield Under 13.5 points",
+     "player": "Buddy Hield",
+     "price": -102,
+     "proj": 11.463,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Dec 7"
+    },
+    {
+     "closing_price": -108,
+     "clv": 0.0,
+     "edge": 17.054,
+     "ev": 0.32845,
+     "final": "12",
+     "game": "Brooklyn Nets @ Chicago Bulls",
+     "group": "Props",
+     "lane": "value",
+     "market": "Pts+Reb+Ast",
+     "pick": "Buddy Hield Under 20.5 pts+reb+ast",
+     "player": "Buddy Hield",
+     "price": -108,
+     "proj": 17.146,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Dec 7"
+    },
+    {
+     "closing_price": 122,
+     "clv": 0.0,
+     "edge": 15.717,
+     "ev": 0.34891,
+     "final": "1",
+     "game": "Brooklyn Nets @ Chicago Bulls",
+     "group": "Props",
+     "lane": "value",
+     "market": "Rebounds",
+     "pick": "Buddy Hield Under 3.5 rebounds",
+     "player": "Buddy Hield",
+     "price": 122,
+     "proj": 3.273,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Dec 7"
+    },
+    {
      "closing_price": 108,
      "clv": -1.882,
      "edge": 15.077,
@@ -33129,22 +33363,94 @@
      "result": "W",
      "sport": "NBA",
      "week": "Week of Dec 7"
+    },
+    {
+     "closing_price": -210,
+     "clv": 0.0,
+     "edge": 9.463,
+     "ev": 0.13969,
+     "final": "4",
+     "game": "Golden State Warriors @ New Orleans Pelicans",
+     "group": "Props",
+     "lane": "value",
+     "market": "Assists",
+     "pick": "Saddiq Bey Over 1.5 assists",
+     "player": "Saddiq Bey",
+     "price": -210,
+     "proj": 2.818,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Dec 7"
+    },
+    {
+     "closing_price": null,
+     "clv": null,
+     "edge": 19.43,
+     "ev": 0.37094,
+     "final": "4",
+     "game": "Charlotte Hornets @ Toronto Raptors",
+     "group": "Props",
+     "lane": "value",
+     "market": "Rebounds",
+     "pick": "Immanuel Quickley Under 4.5 rebounds",
+     "player": "Immanuel Quickley",
+     "price": -110,
+     "proj": 3.445,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Dec 7"
+    },
+    {
+     "closing_price": null,
+     "clv": null,
+     "edge": 18.987,
+     "ev": 0.299,
+     "final": "10",
+     "game": "Charlotte Hornets @ Toronto Raptors",
+     "group": "Props",
+     "lane": "value",
+     "market": "Assists",
+     "pick": "Immanuel Quickley Under 9.5 assists",
+     "player": "Immanuel Quickley",
+     "price": -174,
+     "proj": 6.312,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Dec 7"
+    },
+    {
+     "closing_price": null,
+     "clv": null,
+     "edge": 11.626,
+     "ev": 0.23251,
+     "final": "3",
+     "game": "Brooklyn Nets @ Chicago Bulls",
+     "group": "Props",
+     "lane": "value",
+     "market": "Assists",
+     "pick": "Mikel Brown Jr. Over 3.5 assists",
+     "player": "Mikel Brown Jr.",
+     "price": 100,
+     "proj": 4.264,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Dec 7"
     }
    ],
    "record": {
-    "l": 711,
+    "l": 716,
     "p": 0,
-    "void": 93,
-    "w": 697
+    "void": 94,
+    "w": 703
    },
    "threshold": 7.0,
-   "win_rate": 0.4950284090909091
+   "win_rate": 0.49541930937279777
   },
   "Sides": {
-   "avg_clv": 0.06559292763157894,
-   "clv_beat_rate": 0.3305921052631579,
-   "clv_n": 1216,
-   "graded": 1349,
+   "avg_clv": 0.06509515996718622,
+   "clv_beat_rate": 0.32977850697292865,
+   "clv_n": 1219,
+   "graded": 1354,
    "label": "Moneyline & spread",
    "picks": [
     {
@@ -56674,6 +56980,24 @@
      "week": "Week of Nov 30"
     },
     {
+     "closing_price": -320,
+     "clv": -0.41,
+     "edge": 11.812,
+     "ev": 0.15392,
+     "final": "10-36",
+     "game": "Dallas Cowboys @ Seattle Seahawks",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Moneyline",
+     "pick": "Seattle Seahawks ML",
+     "player": null,
+     "price": -330,
+     "proj": null,
+     "result": "W",
+     "sport": "NFL",
+     "week": "Week of Dec 7"
+    },
+    {
      "closing_price": -110,
      "clv": 0.0,
      "edge": 10.558,
@@ -57412,6 +57736,24 @@
      "week": "Week of Dec 7"
     },
     {
+     "closing_price": -108,
+     "clv": 0.0,
+     "edge": 7.009,
+     "ev": 0.13499,
+     "final": "111-117",
+     "game": "Charlotte Hornets @ Toronto Raptors",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Spread",
+     "pick": "Charlotte Hornets +5.5",
+     "player": null,
+     "price": -108,
+     "proj": null,
+     "result": "L",
+     "sport": "NBA",
+     "week": "Week of Dec 7"
+    },
+    {
      "closing_price": -105,
      "clv": 0.0,
      "edge": 6.996,
@@ -57428,22 +57770,76 @@
      "result": "L",
      "sport": "NCAAB",
      "week": "Week of Dec 7"
+    },
+    {
+     "closing_price": -110,
+     "clv": 0.0,
+     "edge": 5.004,
+     "ev": 0.09553,
+     "final": "72-93",
+     "game": "William & Mary Tribe @ Ole Miss Rebels",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Spread",
+     "pick": "William & Mary Tribe +21.5",
+     "player": null,
+     "price": -110,
+     "proj": null,
+     "result": "W",
+     "sport": "NCAAB",
+     "week": "Week of Dec 7"
+    },
+    {
+     "closing_price": null,
+     "clv": null,
+     "edge": 10.494,
+     "ev": 0.20393,
+     "final": "120-119",
+     "game": "Golden State Warriors @ New Orleans Pelicans",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Spread",
+     "pick": "New Orleans Pelicans +6.5",
+     "player": null,
+     "price": -106,
+     "proj": null,
+     "result": "W",
+     "sport": "NBA",
+     "week": "Week of Dec 7"
+    },
+    {
+     "closing_price": null,
+     "clv": null,
+     "edge": 5.161,
+     "ev": 0.09688,
+     "final": "72-93",
+     "game": "William & Mary Tribe @ Ole Miss Rebels",
+     "group": "Sides",
+     "lane": "value",
+     "market": "Spread",
+     "pick": "Ole Miss Rebels -17.5",
+     "player": null,
+     "price": -114,
+     "proj": null,
+     "result": "W",
+     "sport": "NCAAB",
+     "week": "Week of Dec 7"
     }
    ],
    "record": {
-    "l": 664,
+    "l": 665,
     "p": 1,
     "void": 0,
-    "w": 684
+    "w": 688
    },
    "threshold": 5.0,
-   "win_rate": 0.5074183976261127
+   "win_rate": 0.50849963045085
   }
  },
  "note": "Sides and props are tracked separately: different models, different data, different thresholds, so a blended number would hide one behind the other. Picks are recorded when published, at the price published. Closing-line value compares that price with the last price seen before kickoff, with the book's margin divided out. Win rate counts wins and losses only. A prop on a player who never took the field is voided by the book and is excluded from the record rather than counted.",
  "pending": {
-  "Cosmic": 81,
-  "Props": 174,
-  "Sides": 323
+  "Cosmic": 76,
+  "Props": 168,
+  "Sides": 319
  }
 }
