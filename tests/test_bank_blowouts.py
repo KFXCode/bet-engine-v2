@@ -84,7 +84,7 @@ def test_college_games_get_blowout_spreads_and_saturday_buys():
     for sport in ("americanfootball_ncaaf", "basketball_ncaab", "basketball_nba", "americanfootball_nfl"):
         assert "alternate_spreads" in br.PROP_MARKETS[sport] and "alternate_totals" in br.PROP_MARKETS[sport]
     sat = [p for p in br.LOCAL_PLAN if p[2] == "6"]
-    assert [p[5] for p in sat] == [True, True, False]       # 9:30 and 2:20 buy; the 2:45 backup doesn't
+    assert [p[5] for p in sat] == [False]                   # lean mode: Sat 2:20 buys game lines only
 
 
 def test_book_that_only_posts_a_harder_number_still_counts():
