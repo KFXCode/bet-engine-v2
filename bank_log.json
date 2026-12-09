@@ -62806,7 +62806,7 @@
   "evPctAtFlag": 5.53,
   "closeFairPct": 21.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-09T01:48:02+00:00",
+  "closeSeenAt": "2026-12-09T03:54:02+00:00",
   "clvPct": 18.46,
   "closed": false
  },
@@ -63131,7 +63131,7 @@
   "evPctAtFlag": 4.44,
   "closeFairPct": 55.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-09T01:48:02+00:00",
+  "closeSeenAt": "2026-12-09T03:54:02+00:00",
   "clvPct": 2.83,
   "closed": false
  },
@@ -63156,7 +63156,7 @@
   "evPctAtFlag": 4.81,
   "closeFairPct": 61.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-09T01:48:02+00:00",
+  "closeSeenAt": "2026-12-09T03:54:02+00:00",
   "clvPct": 4.74,
   "closed": false
  },
@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 35.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-09T01:48:02+00:00",
+  "closeSeenAt": "2026-12-09T03:54:02+00:00",
   "clvPct": 4.43,
   "closed": false
  },
@@ -63258,7 +63258,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-09T01:48:02+00:00",
   "clvPct": -1.0,
-  "closed": false
+  "closed": true
  },
  {
   "key": "57abd0a5798d605b1221c7193a5d7953|h2h|Bucknell Bison|None",
@@ -63308,7 +63308,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-09T01:48:02+00:00",
   "clvPct": 1.1,
-  "closed": false
+  "closed": true
  },
  {
   "key": "a483a7201810ca0e957934ef0225ac12|h2h|Penn State Nittany Lions|None",
@@ -63358,7 +63358,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-09T01:48:02+00:00",
   "clvPct": 3.54,
-  "closed": false
+  "closed": true
  },
  {
   "key": "8cb12c1507bfe9b7c1fbbddba8294517|h2h|Loyola (MD) Greyhounds|None",
