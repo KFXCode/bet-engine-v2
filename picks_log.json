@@ -206849,6 +206849,11 @@
      "2026-12-08T19:50:49+00:00",
      -116,
      -104
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     -110,
+     -110
     ]
    ],
    "home": "Army Black Knights",
@@ -208743,6 +208748,11 @@
      "2026-12-08T19:50:49+00:00",
      190,
      -230
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     172,
+     -205
     ]
    ],
    "home": "Cleveland Browns",
@@ -208797,6 +208807,11 @@
      "2026-12-08T19:50:49+00:00",
      -105,
      -115
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     -120,
+     100
     ]
    ],
    "home": "Cleveland Browns",
@@ -208849,6 +208864,11 @@
     ],
     [
      "2026-12-08T19:50:49+00:00",
+     205,
+     -250
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
      205,
      -250
     ]
@@ -208905,6 +208925,11 @@
      "2026-12-08T19:50:49+00:00",
      -110,
      -110
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     -110,
+     -110
     ]
    ],
    "home": "Carolina Panthers",
@@ -208959,6 +208984,11 @@
      "2026-12-08T19:50:49+00:00",
      -120,
      100
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     -120,
+     100
     ]
    ],
    "home": "Miami Dolphins",
@@ -209011,6 +209041,11 @@
     ],
     [
      "2026-12-08T19:50:49+00:00",
+     -105,
+     -115
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
      -105,
      -115
     ]
@@ -209160,6 +209195,11 @@
      "2026-12-08T19:50:49+00:00",
      220,
      -270
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     220,
+     -270
     ]
    ],
    "home": "San Francisco 49ers",
@@ -209214,6 +209254,11 @@
      "2026-12-08T19:50:49+00:00",
      -120,
      100
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     -120,
+     100
     ]
    ],
    "home": "San Francisco 49ers",
@@ -209263,6 +209308,11 @@
      "2026-12-08T19:50:49+00:00",
      -330,
      265
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     -370,
+     295
     ]
    ],
    "home": "Seattle Seahawks",
@@ -209600,12 +209650,13 @@
   },
   {
    "away": "Boston Celtics",
-   "clv": null,
+   "closing_price": -104,
+   "clv": -0.99,
    "commence": "2026-12-09T00:10:00Z",
    "edge": 19.031,
    "ev": 0.36651,
    "event": "d227a4aed470de9d15141e0e5fd3191e",
-   "final": null,
+   "final": "25",
    "first_seen": "2026-12-07T04:11:56+00:00",
    "group": "Props",
    "history": [
@@ -209671,7 +209722,7 @@
    "player": "Jalen Johnson",
    "price": -108,
    "proj": 32.726,
-   "result": null,
+   "result": "W",
    "selection": "under",
    "sport": "NBA",
    "stat_key": "player_points_rebounds_assists",
@@ -209719,12 +209770,13 @@
   },
   {
    "away": "San Antonio Spurs",
-   "clv": null,
+   "closing_price": 116,
+   "clv": -13.405,
    "commence": "2026-12-09T02:40:00Z",
    "edge": 17.698,
    "ev": 0.2919,
    "event": "c3b57d1696c9a70238a581ec77f73205",
-   "final": null,
+   "final": "1",
    "first_seen": "2026-12-07T04:11:56+00:00",
    "group": "Props",
    "history": [
@@ -209765,7 +209817,7 @@
    "player": "Kris Murray",
    "price": -154,
    "proj": 2.868,
-   "result": null,
+   "result": "W",
    "selection": "under",
    "sport": "NBA",
    "stat_key": "player_rebounds",
@@ -209871,6 +209923,11 @@
      "2026-12-08T19:50:49+00:00",
      112,
      -148
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     -148,
+     112
     ]
    ],
    "home": "New England Patriots",
@@ -209960,6 +210017,11 @@
      "2026-12-08T19:50:49+00:00",
      550,
      null
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     650,
+     null
     ]
    ],
    "home": "New England Patriots",
@@ -209981,12 +210043,13 @@
   },
   {
    "away": "Boston Celtics",
-   "clv": null,
+   "closing_price": -102,
+   "clv": 0.0,
    "commence": "2026-12-09T00:10:00Z",
    "edge": 15.167,
    "ev": 0.30036,
    "event": "d227a4aed470de9d15141e0e5fd3191e",
-   "final": null,
+   "final": "7",
    "first_seen": "2026-12-07T04:11:56+00:00",
    "group": "Props",
    "history": [
@@ -210012,7 +210075,7 @@
    "player": "Jalen Johnson",
    "price": -102,
    "proj": 8.472,
-   "result": null,
+   "result": "W",
    "selection": "under",
    "sport": "NBA",
    "stat_key": "player_rebounds",
@@ -210070,12 +210133,13 @@
   },
   {
    "away": "San Antonio Spurs",
-   "clv": null,
+   "closing_price": 100,
+   "clv": 0.0,
    "commence": "2026-12-09T02:40:00Z",
    "edge": 14.128,
    "ev": 0.28257,
    "event": "c3b57d1696c9a70238a581ec77f73205",
-   "final": null,
+   "final": "1",
    "first_seen": "2026-12-07T04:11:56+00:00",
    "group": "Props",
    "history": [
@@ -210101,7 +210165,7 @@
    "player": "Kris Murray",
    "price": 100,
    "proj": 1.373,
-   "result": null,
+   "result": "W",
    "selection": "under",
    "sport": "NBA",
    "stat_key": "player_assists",
@@ -210189,12 +210253,13 @@
   },
   {
    "away": "San Antonio Spurs",
-   "clv": null,
+   "closing_price": -108,
+   "clv": 0.497,
    "commence": "2026-12-09T02:40:00Z",
    "edge": 9.397,
    "ev": 0.18263,
    "event": "c3b57d1696c9a70238a581ec77f73205",
-   "final": null,
+   "final": "29",
    "first_seen": "2026-12-07T04:11:56+00:00",
    "group": "Props",
    "history": [
@@ -210250,7 +210315,7 @@
    "player": "Cedric Coward",
    "price": -106,
    "proj": 25.216,
-   "result": null,
+   "result": "L",
    "selection": "under",
    "sport": "NBA",
    "stat_key": "player_points_rebounds_assists",
@@ -210739,6 +210804,11 @@
      "2026-12-08T19:50:49+00:00",
      -290,
      235
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     -300,
+     245
     ]
    ],
    "home": "Jacksonville Jaguars",
@@ -210783,6 +210853,11 @@
      "2026-12-08T19:50:49+00:00",
      104,
      -125
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     110,
+     -132
     ]
    ],
    "home": "Army Black Knights",
@@ -210860,12 +210935,13 @@
   },
   {
    "away": "Alabama Crimson Tide",
-   "clv": null,
+   "closing_price": -102,
+   "clv": 0.0,
    "commence": "2026-12-08T23:30:00Z",
    "edge": 10.539,
    "ev": 0.20871,
    "event": null,
-   "final": null,
+   "final": "78-84",
    "first_seen": "2026-12-08T02:42:11+00:00",
    "group": "Sides",
    "history": [
@@ -210896,7 +210972,7 @@
    "player": null,
    "price": -102,
    "proj": null,
-   "result": null,
+   "result": "W",
    "selection": "away",
    "sport": "NCAAB",
    "stat_key": null,
@@ -210992,12 +211068,13 @@
   },
   {
    "away": "Omaha Mavericks",
-   "clv": null,
+   "closing_price": -110,
+   "clv": 0.0,
    "commence": "2026-12-09T00:30:00Z",
    "edge": 14.933,
    "ev": 0.28508,
    "event": null,
-   "final": null,
+   "final": "38-79",
    "first_seen": "2026-12-08T02:42:11+00:00",
    "group": "Sides",
    "history": [
@@ -211028,7 +211105,7 @@
    "player": null,
    "price": -110,
    "proj": null,
-   "result": null,
+   "result": "W",
    "selection": "home",
    "sport": "NCAAB",
    "stat_key": null,
@@ -211036,12 +211113,13 @@
   },
   {
    "away": "Nebraska Cornhuskers",
-   "clv": null,
+   "closing_price": -335,
+   "clv": 0.0,
    "commence": "2026-12-09T01:00:00Z",
    "edge": 9.344,
    "ev": 0.12133,
    "event": null,
-   "final": null,
+   "final": "98-69",
    "first_seen": "2026-12-08T02:42:11+00:00",
    "group": "Sides",
    "history": [
@@ -211072,7 +211150,7 @@
    "player": null,
    "price": -335,
    "proj": null,
-   "result": null,
+   "result": "W",
    "selection": "away",
    "sport": "NCAAB",
    "stat_key": null,
@@ -211080,12 +211158,13 @@
   },
   {
    "away": "Nebraska Cornhuskers",
-   "clv": null,
+   "closing_price": -102,
+   "clv": 0.0,
    "commence": "2026-12-09T01:00:00Z",
    "edge": 9.261,
    "ev": 0.1834,
    "event": null,
-   "final": null,
+   "final": "98-69",
    "first_seen": "2026-12-08T02:42:11+00:00",
    "group": "Sides",
    "history": [
@@ -211116,7 +211195,7 @@
    "player": null,
    "price": -102,
    "proj": null,
-   "result": null,
+   "result": "W",
    "selection": "away",
    "sport": "NCAAB",
    "stat_key": null,
@@ -211279,6 +211358,11 @@
      "2026-12-08T19:50:49+00:00",
      -112,
      -118
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     -112,
+     -118
     ]
    ],
    "home": "San Francisco 49ers",
@@ -211379,6 +211463,11 @@
      "2026-12-08T19:50:49+00:00",
      -114,
      -114
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     -114,
+     -114
     ]
    ],
    "home": "San Francisco 49ers",
@@ -211423,6 +211512,11 @@
      "2026-12-08T19:50:49+00:00",
      -114,
      -114
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     -114,
+     -114
     ]
    ],
    "home": "San Francisco 49ers",
@@ -211444,12 +211538,13 @@
   },
   {
    "away": "Boston Celtics",
-   "clv": null,
+   "closing_price": 120,
+   "clv": 0.0,
    "commence": "2026-12-09T00:10:00Z",
    "edge": 16.044,
    "ev": 0.35297,
    "event": "d227a4aed470de9d15141e0e5fd3191e",
-   "final": null,
+   "final": "4",
    "first_seen": "2026-12-08T02:42:11+00:00",
    "group": "Props",
    "history": [
@@ -211470,7 +211565,7 @@
    "player": "Dyson Daniels",
    "price": 120,
    "proj": 5.013,
-   "result": null,
+   "result": "W",
    "selection": "under",
    "sport": "NBA",
    "stat_key": "player_assists",
@@ -211489,6 +211584,11 @@
    "history": [
     [
      "2026-12-08T02:42:11+00:00",
+     -114,
+     -114
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
      -114,
      -114
     ]
@@ -211540,12 +211640,13 @@
   },
   {
    "away": "Alabama Crimson Tide",
-   "clv": null,
+   "closing_price": 490,
+   "clv": 0.0,
    "commence": "2026-12-08T23:30:00Z",
    "edge": 5.14,
    "ev": 0.30329,
    "event": null,
-   "final": null,
+   "final": "78-84",
    "first_seen": "2026-12-08T08:02:12+00:00",
    "group": "Sides",
    "history": [
@@ -211571,7 +211672,7 @@
    "player": null,
    "price": 490,
    "proj": null,
-   "result": null,
+   "result": "L",
    "selection": "away",
    "sport": "NCAAB",
    "stat_key": null,
@@ -211597,6 +211698,11 @@
      "2026-12-08T19:50:49+00:00",
      -114,
      -114
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     -114,
+     -114
     ]
    ],
    "home": "Green Bay Packers",
@@ -211618,12 +211724,13 @@
   },
   {
    "away": "Boston Celtics",
-   "clv": null,
+   "closing_price": -106,
+   "clv": 0.0,
    "commence": "2026-12-09T00:10:00Z",
    "edge": 16.323,
    "ev": 0.31723,
    "event": "d227a4aed470de9d15141e0e5fd3191e",
-   "final": null,
+   "final": "5",
    "first_seen": "2026-12-08T08:02:12+00:00",
    "group": "Props",
    "history": [
@@ -211649,7 +211756,7 @@
    "player": "Kingston Flemings",
    "price": -106,
    "proj": 6.494,
-   "result": null,
+   "result": "W",
    "selection": "under",
    "sport": "NBA",
    "stat_key": "player_points",
@@ -211673,6 +211780,11 @@
     ],
     [
      "2026-12-08T19:50:49+00:00",
+     -114,
+     -114
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
      -114,
      -114
     ]
@@ -211753,6 +211865,16 @@
      "2026-12-08T19:50:49+00:00",
      -114,
      -114
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     154,
+     -210
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     -102,
+     -130
     ]
    ],
    "home": "Cincinnati Bengals",
@@ -211802,6 +211924,16 @@
      "2026-12-08T19:50:49+00:00",
      950,
      null
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     600,
+     null
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     900,
+     null
     ]
    ],
    "home": "Green Bay Packers",
@@ -211820,6 +211952,706 @@
    "sport": "NFL",
    "stat_key": "player_anytime_td",
    "week": "Week of Dec 14"
+  },
+  {
+   "away": "New Orleans Pelicans",
+   "clv": null,
+   "commence": "2026-12-11T00:40:00Z",
+   "edge": 6.917,
+   "ev": 0.12778,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-12-09T07:04:34+00:00",
+   "group": "Sides",
+   "history": [
+    [
+     "2026-12-09T07:04:34+00:00",
+     -118,
+     -104
+    ]
+   ],
+   "home": "Brooklyn Nets",
+   "id": "NBA|New Orleans Pelicans @ Brooklyn Nets|Spread|New Orleans Pelicans +1.5",
+   "lane": "value",
+   "line": 1.5,
+   "market": "Spread",
+   "other_price": -104,
+   "p": 0.61045,
+   "pick": "New Orleans Pelicans +1.5",
+   "player": null,
+   "price": -118,
+   "proj": null,
+   "result": null,
+   "selection": "away",
+   "sport": "NBA",
+   "stat_key": null,
+   "week": "Week of Dec 7"
+  },
+  {
+   "away": "San Antonio Spurs",
+   "clv": null,
+   "commence": "2026-12-12T01:10:00Z",
+   "edge": 5.818,
+   "ev": 0.11359,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-12-09T07:04:34+00:00",
+   "group": "Sides",
+   "history": [
+    [
+     "2026-12-09T07:04:34+00:00",
+     -105,
+     -115
+    ]
+   ],
+   "home": "Boston Celtics",
+   "id": "NBA|San Antonio Spurs @ Boston Celtics|Spread|Boston Celtics +2.5",
+   "lane": "value",
+   "line": 2.5,
+   "market": "Spread",
+   "other_price": -115,
+   "p": 0.570374,
+   "pick": "Boston Celtics +2.5",
+   "player": null,
+   "price": -105,
+   "proj": null,
+   "result": null,
+   "selection": "home",
+   "sport": "NBA",
+   "stat_key": null,
+   "week": "Week of Dec 7"
+  },
+  {
+   "away": "The Citadel Bulldogs",
+   "clv": null,
+   "commence": "2026-12-10T00:00:00Z",
+   "edge": 9.763,
+   "ev": 0.18639,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-12-09T07:04:34+00:00",
+   "group": "Sides",
+   "history": [
+    [
+     "2026-12-09T07:04:34+00:00",
+     -110,
+     -110
+    ]
+   ],
+   "home": "Georgia Tech Yellow Jackets",
+   "id": "NCAAB|The Citadel Bulldogs @ Georgia Tech Yellow Jackets|Spread|The Citadel Bulldogs +14.5",
+   "lane": "value",
+   "line": 14.5,
+   "market": "Spread",
+   "other_price": -110,
+   "p": 0.621441,
+   "pick": "The Citadel Bulldogs +14.5",
+   "player": null,
+   "price": -110,
+   "proj": null,
+   "result": null,
+   "selection": "away",
+   "sport": "NCAAB",
+   "stat_key": null,
+   "week": "Week of Dec 7"
+  },
+  {
+   "away": "Robert Morris Colonials",
+   "clv": null,
+   "commence": "2026-12-10T01:30:00Z",
+   "edge": 6.297,
+   "ev": 0.07556,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-12-09T07:04:34+00:00",
+   "group": "Sides",
+   "history": [
+    [
+     "2026-12-09T07:04:34+00:00",
+     -500,
+     385
+    ]
+   ],
+   "home": "Duquesne Dukes",
+   "id": "NCAAB|Robert Morris Colonials @ Duquesne Dukes|Moneyline|Duquesne Dukes ML",
+   "lane": "value",
+   "line": null,
+   "market": "Moneyline",
+   "other_price": 385,
+   "p": 0.896304,
+   "pick": "Duquesne Dukes ML",
+   "player": null,
+   "price": -500,
+   "proj": null,
+   "result": null,
+   "selection": "home",
+   "sport": "NCAAB",
+   "stat_key": null,
+   "week": "Week of Dec 7"
+  },
+  {
+   "away": "Robert Morris Colonials",
+   "clv": null,
+   "commence": "2026-12-10T01:30:00Z",
+   "edge": 7.507,
+   "ev": 0.13763,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-12-09T07:04:34+00:00",
+   "group": "Sides",
+   "history": [
+    [
+     "2026-12-09T07:04:34+00:00",
+     -120,
+     -102
+    ]
+   ],
+   "home": "Duquesne Dukes",
+   "id": "NCAAB|Robert Morris Colonials @ Duquesne Dukes|Spread|Duquesne Dukes -9.5",
+   "lane": "value",
+   "line": -9.5,
+   "market": "Spread",
+   "other_price": -102,
+   "p": 0.620524,
+   "pick": "Duquesne Dukes -9.5",
+   "player": null,
+   "price": -120,
+   "proj": null,
+   "result": null,
+   "selection": "home",
+   "sport": "NCAAB",
+   "stat_key": null,
+   "week": "Week of Dec 7"
+  },
+  {
+   "away": "New York Giants",
+   "clv": null,
+   "commence": "2026-12-13T21:25:00Z",
+   "edge": 16.919,
+   "ev": 0.91362,
+   "event": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
+   "final": null,
+   "first_seen": "2026-12-09T07:04:34+00:00",
+   "group": "Props",
+   "history": [
+    [
+     "2026-12-09T07:04:34+00:00",
+     440,
+     null
+    ]
+   ],
+   "home": "Seattle Seahawks",
+   "id": "NFL|New York Giants @ Seattle Seahawks|Anytime TD|Jameis Winston anytime TD",
+   "lane": "value",
+   "line": null,
+   "market": "Anytime TD",
+   "other_price": null,
+   "p": 0.354374,
+   "pick": "Jameis Winston anytime TD",
+   "player": "Jameis Winston",
+   "price": 440,
+   "proj": 0.438,
+   "result": null,
+   "selection": "yes",
+   "sport": "NFL",
+   "stat_key": "player_anytime_td",
+   "week": "Week of Dec 7"
+  },
+  {
+   "away": "Pittsburgh Steelers",
+   "clv": null,
+   "commence": "2026-12-15T01:15:00Z",
+   "edge": 16.044,
+   "ev": 0.96265,
+   "event": "690e2ee2ed5f0875f7cbaecdc51373f5",
+   "final": null,
+   "first_seen": "2026-12-09T07:04:34+00:00",
+   "group": "Props",
+   "history": [
+    [
+     "2026-12-09T07:04:34+00:00",
+     500,
+     null
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     1400,
+     null
+    ]
+   ],
+   "home": "Jacksonville Jaguars",
+   "id": "NFL|Pittsburgh Steelers @ Jacksonville Jaguars|Anytime TD|Pat Freiermuth anytime TD",
+   "lane": "value",
+   "line": null,
+   "market": "Anytime TD",
+   "other_price": null,
+   "p": 0.327109,
+   "pick": "Pat Freiermuth anytime TD",
+   "player": "Pat Freiermuth",
+   "price": 500,
+   "proj": 0.396,
+   "result": null,
+   "selection": "yes",
+   "sport": "NFL",
+   "stat_key": "player_anytime_td",
+   "week": "Week of Dec 14"
+  },
+  {
+   "away": "Tennessee Titans",
+   "clv": null,
+   "commence": "2026-12-13T18:00:00Z",
+   "edge": 16.036,
+   "ev": 0.30103,
+   "event": "a31f461ccd92e1072f23ccfae281ae9a",
+   "final": null,
+   "first_seen": "2026-12-09T07:04:34+00:00",
+   "group": "Props",
+   "history": [
+    [
+     "2026-12-09T07:04:34+00:00",
+     -114,
+     -114
+    ]
+   ],
+   "home": "Detroit Lions",
+   "id": "NFL|Tennessee Titans @ Detroit Lions|Receiving yards|Tony Pollard Under 16.5 receiving yards",
+   "lane": "value",
+   "line": 16.5,
+   "market": "Receiving yards",
+   "other_price": -114,
+   "p": 0.693072,
+   "pick": "Tony Pollard Under 16.5 receiving yards",
+   "player": "Tony Pollard",
+   "price": -114,
+   "proj": 15.189,
+   "result": null,
+   "selection": "under",
+   "sport": "NFL",
+   "stat_key": "player_reception_yds",
+   "week": "Week of Dec 7"
+  },
+  {
+   "away": "San Antonio Spurs",
+   "clv": null,
+   "commence": "2026-12-12T01:10:00Z",
+   "edge": 15.703,
+   "ev": 0.31407,
+   "event": "dbacd94b21acb42d8ed42a76ed0f7a73",
+   "final": null,
+   "first_seen": "2026-12-09T07:04:34+00:00",
+   "group": "Props",
+   "history": [
+    [
+     "2026-12-09T07:04:34+00:00",
+     100,
+     -132
+    ]
+   ],
+   "home": "Boston Celtics",
+   "id": "NBA|San Antonio Spurs @ Boston Celtics|Points|Dylan Harper Under 18.5 points",
+   "lane": "value",
+   "line": 18.5,
+   "market": "Points",
+   "other_price": -132,
+   "p": 0.657034,
+   "pick": "Dylan Harper Under 18.5 points",
+   "player": "Dylan Harper",
+   "price": 100,
+   "proj": 16.49,
+   "result": null,
+   "selection": "under",
+   "sport": "NBA",
+   "stat_key": "player_points",
+   "week": "Week of Dec 7"
+  },
+  {
+   "away": "New York Giants",
+   "clv": null,
+   "commence": "2026-12-13T21:25:00Z",
+   "edge": 14.953,
+   "ev": 0.28069,
+   "event": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
+   "final": null,
+   "first_seen": "2026-12-09T07:04:34+00:00",
+   "group": "Props",
+   "history": [
+    [
+     "2026-12-09T07:04:34+00:00",
+     -114,
+     -114
+    ]
+   ],
+   "home": "Seattle Seahawks",
+   "id": "NFL|New York Giants @ Seattle Seahawks|Rushing yards|J.J. McCarthy Under 14.5 rushing yards",
+   "lane": "value",
+   "line": 14.5,
+   "market": "Rushing yards",
+   "other_price": -114,
+   "p": 0.682237,
+   "pick": "J.J. McCarthy Under 14.5 rushing yards",
+   "player": "J.J. McCarthy",
+   "price": -114,
+   "proj": 13.111,
+   "result": null,
+   "selection": "under",
+   "sport": "NFL",
+   "stat_key": "player_rush_yds",
+   "week": "Week of Dec 7"
+  },
+  {
+   "away": "Tennessee Titans",
+   "clv": null,
+   "commence": "2026-12-13T18:00:00Z",
+   "edge": 13.721,
+   "ev": 0.24275,
+   "event": "a31f461ccd92e1072f23ccfae281ae9a",
+   "final": null,
+   "first_seen": "2026-12-09T07:04:34+00:00",
+   "group": "Props",
+   "history": [
+    [
+     "2026-12-09T07:04:34+00:00",
+     -130,
+     -102
+    ]
+   ],
+   "home": "Detroit Lions",
+   "id": "NFL|Tennessee Titans @ Detroit Lions|Receptions|Jahmyr Gibbs Over 3.5 receptions",
+   "lane": "value",
+   "line": 3.5,
+   "market": "Receptions",
+   "other_price": -102,
+   "p": 0.702423,
+   "pick": "Jahmyr Gibbs Over 3.5 receptions",
+   "player": "Jahmyr Gibbs",
+   "price": -130,
+   "proj": 4.875,
+   "result": null,
+   "selection": "over",
+   "sport": "NFL",
+   "stat_key": "player_receptions",
+   "week": "Week of Dec 7"
+  },
+  {
+   "away": "New York Giants",
+   "clv": null,
+   "commence": "2026-12-13T21:25:00Z",
+   "edge": 13.485,
+   "ev": 0.25314,
+   "event": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
+   "final": null,
+   "first_seen": "2026-12-09T07:04:34+00:00",
+   "group": "Props",
+   "history": [
+    [
+     "2026-12-09T07:04:34+00:00",
+     -114,
+     -114
+    ]
+   ],
+   "home": "Seattle Seahawks",
+   "id": "NFL|New York Giants @ Seattle Seahawks|Receiving yards|Rashid Shaheed Under 18.5 receiving yards",
+   "lane": "value",
+   "line": 18.5,
+   "market": "Receiving yards",
+   "other_price": -114,
+   "p": 0.667562,
+   "pick": "Rashid Shaheed Under 18.5 receiving yards",
+   "player": "Rashid Shaheed",
+   "price": -114,
+   "proj": 18.105,
+   "result": null,
+   "selection": "under",
+   "sport": "NFL",
+   "stat_key": "player_reception_yds",
+   "week": "Week of Dec 7"
+  },
+  {
+   "away": "San Antonio Spurs",
+   "clv": null,
+   "commence": "2026-12-12T01:10:00Z",
+   "edge": 13.193,
+   "ev": 0.235,
+   "event": "dbacd94b21acb42d8ed42a76ed0f7a73",
+   "final": null,
+   "first_seen": "2026-12-09T07:04:34+00:00",
+   "group": "Props",
+   "history": [
+    [
+     "2026-12-09T07:04:34+00:00",
+     -128,
+     -104
+    ],
+    [
+     "2026-12-09T07:04:34+00:00",
+     -125,
+     -106
+    ]
+   ],
+   "home": "Boston Celtics",
+   "id": "NBA|San Antonio Spurs @ Boston Celtics|Pts+Reb+Ast|Dylan Harper Under 28.5 pts+reb+ast",
+   "lane": "value",
+   "line": 28.5,
+   "market": "Pts+Reb+Ast",
+   "other_price": -104,
+   "p": 0.693336,
+   "pick": "Dylan Harper Under 28.5 pts+reb+ast",
+   "player": "Dylan Harper",
+   "price": -128,
+   "proj": 24.682,
+   "result": null,
+   "selection": "under",
+   "sport": "NBA",
+   "stat_key": "player_points_rebounds_assists",
+   "week": "Week of Dec 7"
+  },
+  {
+   "away": "Pittsburgh Steelers",
+   "clv": null,
+   "commence": "2026-12-15T01:15:00Z",
+   "edge": 13.036,
+   "ev": 0.27637,
+   "event": "690e2ee2ed5f0875f7cbaecdc51373f5",
+   "final": null,
+   "first_seen": "2026-12-09T07:04:34+00:00",
+   "group": "Props",
+   "history": [
+    [
+     "2026-12-09T07:04:34+00:00",
+     112,
+     -148
+    ]
+   ],
+   "home": "Jacksonville Jaguars",
+   "id": "NFL|Pittsburgh Steelers @ Jacksonville Jaguars|Receptions|Pat Freiermuth Over 2.5 receptions",
+   "lane": "value",
+   "line": 2.5,
+   "market": "Receptions",
+   "other_price": -148,
+   "p": 0.602063,
+   "pick": "Pat Freiermuth Over 2.5 receptions",
+   "player": "Pat Freiermuth",
+   "price": 112,
+   "proj": 3.115,
+   "result": null,
+   "selection": "over",
+   "sport": "NFL",
+   "stat_key": "player_receptions",
+   "week": "Week of Dec 14"
+  },
+  {
+   "away": "Tennessee Titans",
+   "clv": null,
+   "commence": "2026-12-13T18:00:00Z",
+   "edge": 12.542,
+   "ev": 0.23543,
+   "event": "a31f461ccd92e1072f23ccfae281ae9a",
+   "final": null,
+   "first_seen": "2026-12-09T07:04:34+00:00",
+   "group": "Props",
+   "history": [
+    [
+     "2026-12-09T07:04:34+00:00",
+     -114,
+     -114
+    ]
+   ],
+   "home": "Detroit Lions",
+   "id": "NFL|Tennessee Titans @ Detroit Lions|Rushing yards|Cam Ward Under 17.5 rushing yards",
+   "lane": "value",
+   "line": 17.5,
+   "market": "Rushing yards",
+   "other_price": -114,
+   "p": 0.658128,
+   "pick": "Cam Ward Under 17.5 rushing yards",
+   "player": "Cam Ward",
+   "price": -114,
+   "proj": 16.516,
+   "result": null,
+   "selection": "under",
+   "sport": "NFL",
+   "stat_key": "player_rush_yds",
+   "week": "Week of Dec 7"
+  },
+  {
+   "away": "Georgia Southern Eagles",
+   "clv": null,
+   "commence": "2026-12-09T23:00:00Z",
+   "cosmic": "New Moon, Moon in Sagittarius, date number 22",
+   "edge": 0.25,
+   "ev": 0.00495,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-12-09T07:04:34+00:00",
+   "group": "Cosmic",
+   "history": [
+    [
+     "2026-12-09T07:04:34+00:00",
+     -102,
+     -120
+    ]
+   ],
+   "home": "Wofford Terriers",
+   "id": "NCAAB|Georgia Southern Eagles @ Wofford Terriers|Spread|Georgia Southern Eagles +5.5-cosmic",
+   "lane": "cosmic",
+   "line": 5.5,
+   "market": "Spread",
+   "other_price": -120,
+   "p": 0.50745,
+   "pick": "Georgia Southern Eagles +5.5",
+   "player": null,
+   "price": -102,
+   "proj": null,
+   "result": null,
+   "selection": "away",
+   "sport": "NCAAB",
+   "stars": 2,
+   "stat_key": null,
+   "week": "Week of Dec 7"
+  },
+  {
+   "away": "The Citadel Bulldogs",
+   "clv": null,
+   "commence": "2026-12-10T00:00:00Z",
+   "cosmic": "New Moon, Moon in Sagittarius, date number 22",
+   "edge": 9.763,
+   "ev": 0.18639,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-12-09T07:04:34+00:00",
+   "group": "Cosmic",
+   "history": [
+    [
+     "2026-12-09T07:04:34+00:00",
+     -110,
+     -110
+    ]
+   ],
+   "home": "Georgia Tech Yellow Jackets",
+   "id": "NCAAB|The Citadel Bulldogs @ Georgia Tech Yellow Jackets|Spread|The Citadel Bulldogs +14.5-cosmic",
+   "lane": "cosmic",
+   "line": 14.5,
+   "market": "Spread",
+   "other_price": -110,
+   "p": 0.621441,
+   "pick": "The Citadel Bulldogs +14.5",
+   "player": null,
+   "price": -110,
+   "proj": null,
+   "result": null,
+   "selection": "away",
+   "sport": "NCAAB",
+   "stars": 2,
+   "stat_key": null,
+   "week": "Week of Dec 7"
+  },
+  {
+   "away": "NJIT Highlanders",
+   "clv": null,
+   "commence": "2026-12-10T00:00:17Z",
+   "cosmic": "New Moon, Moon in Sagittarius, date number 22",
+   "edge": 0.25,
+   "ev": 0.00495,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-12-09T07:04:34+00:00",
+   "group": "Cosmic",
+   "history": [
+    [
+     "2026-12-09T07:04:34+00:00",
+     -102,
+     -120
+    ]
+   ],
+   "home": "New Haven Chargers",
+   "id": "NCAAB|NJIT Highlanders @ New Haven Chargers|Spread|NJIT Highlanders +2.5-cosmic",
+   "lane": "cosmic",
+   "line": 2.5,
+   "market": "Spread",
+   "other_price": -120,
+   "p": 0.50745,
+   "pick": "NJIT Highlanders +2.5",
+   "player": null,
+   "price": -102,
+   "proj": null,
+   "result": null,
+   "selection": "away",
+   "sport": "NCAAB",
+   "stars": 2,
+   "stat_key": null,
+   "week": "Week of Dec 7"
+  },
+  {
+   "away": "New Hampshire Wildcats",
+   "clv": null,
+   "commence": "2026-12-10T00:30:00Z",
+   "cosmic": "New Moon, Moon in Sagittarius, date number 22",
+   "edge": 5.444,
+   "ev": 0.10392,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-12-09T07:04:34+00:00",
+   "group": "Cosmic",
+   "history": [
+    [
+     "2026-12-09T07:04:34+00:00",
+     -110,
+     -110
+    ]
+   ],
+   "home": "Marquette Golden Eagles",
+   "id": "NCAAB|New Hampshire Wildcats @ Marquette Golden Eagles|Spread|New Hampshire Wildcats +31.5-cosmic",
+   "lane": "cosmic",
+   "line": 31.5,
+   "market": "Spread",
+   "other_price": -110,
+   "p": 0.578246,
+   "pick": "New Hampshire Wildcats +31.5",
+   "player": null,
+   "price": -110,
+   "proj": null,
+   "result": null,
+   "selection": "away",
+   "sport": "NCAAB",
+   "stars": 2,
+   "stat_key": null,
+   "week": "Week of Dec 7"
+  },
+  {
+   "away": "Queens University Royals",
+   "clv": null,
+   "commence": "2026-12-10T01:00:00Z",
+   "cosmic": "New Moon, Moon in Sagittarius, date number 22",
+   "edge": 8.133,
+   "ev": 0.16107,
+   "event": null,
+   "final": null,
+   "first_seen": "2026-12-09T07:04:34+00:00",
+   "group": "Cosmic",
+   "history": [
+    [
+     "2026-12-09T07:04:34+00:00",
+     -102,
+     -120
+    ]
+   ],
+   "home": "Baylor Bears",
+   "id": "NCAAB|Queens University Royals @ Baylor Bears|Spread|Queens University Royals +24.5-cosmic",
+   "lane": "cosmic",
+   "line": 24.5,
+   "market": "Spread",
+   "other_price": -120,
+   "p": 0.586283,
+   "pick": "Queens University Royals +24.5",
+   "player": null,
+   "price": -102,
+   "proj": null,
+   "result": null,
+   "selection": "away",
+   "sport": "NCAAB",
+   "stars": 2,
+   "stat_key": null,
+   "week": "Week of Dec 7"
   }
  ],
  "prop_regrade_v1": true

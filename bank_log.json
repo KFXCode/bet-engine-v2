@@ -62804,10 +62804,10 @@
   "price": 451,
   "fairPctAtFlag": 19.2,
   "evPctAtFlag": 5.53,
-  "closeFairPct": 21.5,
+  "closeFairPct": 22.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-09T05:00:01+00:00",
-  "clvPct": 18.46,
+  "closeSeenAt": "2026-12-09T07:04:44+00:00",
+  "clvPct": 25.08,
   "closed": false
  },
  {
@@ -63131,7 +63131,7 @@
   "evPctAtFlag": 4.44,
   "closeFairPct": 55.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-09T05:00:01+00:00",
+  "closeSeenAt": "2026-12-09T07:04:44+00:00",
   "clvPct": 2.83,
   "closed": false
  },
@@ -63154,10 +63154,10 @@
   "price": -140,
   "fairPctAtFlag": 61.1,
   "evPctAtFlag": 4.81,
-  "closeFairPct": 61.1,
+  "closeFairPct": 61.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-09T05:00:01+00:00",
-  "clvPct": 4.74,
+  "closeSeenAt": "2026-12-09T07:04:44+00:00",
+  "clvPct": 4.57,
   "closed": false
  },
  {
@@ -63179,10 +63179,10 @@
   "price": 195,
   "fairPctAtFlag": 35.4,
   "evPctAtFlag": 4.46,
-  "closeFairPct": 35.4,
+  "closeFairPct": 35.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-09T05:00:01+00:00",
-  "clvPct": 4.43,
+  "closeSeenAt": "2026-12-09T07:04:44+00:00",
+  "clvPct": 5.61,
   "closed": false
  },
  {
@@ -63384,5 +63384,30 @@
   "closeSeenAt": "2026-12-08T23:45:12+00:00",
   "clvPct": 5.22,
   "closed": true
+ },
+ {
+  "key": "921087c3e5cdbd3156c059fff7a783d8|spreads|Stephen F. Austin Lumberjacks:-8.5/UT-Arlington Mavericks:8.5|Stephen F. Austin Lumberjacks|-8.5",
+  "eventId": "921087c3e5cdbd3156c059fff7a783d8",
+  "sport": "NCAAB",
+  "game": "UT-Arlington Mavericks at Stephen F. Austin Lumberjacks",
+  "time": "2026-12-10T00:30:00Z",
+  "market": "Spread",
+  "marketKey": "spreads",
+  "player": null,
+  "name": "Stephen F. Austin Lumberjacks",
+  "line": -8.5,
+  "team": "Stephen F. Austin Lumberjacks",
+  "point": -8.5,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-09T07:04:44+00:00",
+  "price": 108,
+  "fairPctAtFlag": 50.0,
+  "evPctAtFlag": 4.0,
+  "closeFairPct": 50.0,
+  "closeSource": "LowVig",
+  "closeSeenAt": "2026-12-09T07:04:44+00:00",
+  "clvPct": 4.0,
+  "closed": false
  }
 ]
