@@ -1,6 +1,6 @@
 name: Edge Agent weekly review
 on:
-  schedule: [{cron: "0 14 * * 2"}]   # Tuesdays 10am ET, after the weekend's grading
+  # TURNED OFF Dec 9, 2026 (Ken: no more engines). Schedule removed; can still be run by hand.
   workflow_dispatch:
 permissions: {contents: write, pull-requests: write}
 jobs:

@@ -31,7 +31,7 @@ BANK_ODDS_PATH = os.environ.get("BANK_ODDS_PATH", "bank_odds.json")
 ENGINE_ODDS_PATH = os.environ.get("MARKET_ODDS_PATH", "market_odds.json")
 BOOKS = ("fanduel,draftkings,betmgm,williamhill_us,betrivers,"
          "espnbet,fanatics,pinnacle,betonlineag,lowvig")
-GAME_MARKETS = "h2h,spreads,totals"
+GAME_MARKETS = "h2h,spreads"   # lean mode (Dec 9, 2026): spreads + moneylines only, 2 credits per sport
 ODDS = "https://api.the-odds-api.com/v4/sports/{key}/odds"
 EVENT_ODDS = "https://api.the-odds-api.com/v4/sports/{key}/events/{event}/odds"
 EVENTS = "https://api.the-odds-api.com/v4/sports/{key}/events"   # free: no credits
@@ -56,20 +56,20 @@ PROP_MARKETS = {   # over/unders, milestone ladders (150+ yards, 10+ threes, 2+ 
 # Refresh times in EASTERN time: (minute, hour, weekday "*"/"6"=Sat/"0"=Sun,
 # sports, hours ahead to look, buy player props?). Props are bought only at the
 # last-look times, for games starting within that run's window.
+# LEAN MODE (Dec 9, 2026): Ken turned off the engines. Only the Flip alert and the
+# Final line check run now, and they only need spreads + moneylines for
+# basketball and football. No props, no totals, no other sports.
+# About 2 credits per sport per check, roughly 300 credits a month.
+LEAN = ["basketball_nba", "basketball_ncaab", "americanfootball_nfl", "americanfootball_ncaaf"]
 LOCAL_PLAN = [
-    (5, 11, "*", ALL, 12, False),                        # daily 11:05am - college + early slates
-    (35, 13, "*", ALL, 12, False),                       # daily 1:35pm  - midday prices stay fresh
-    (35, 15, "*", ALL, 8, False),                        # daily 3:35pm  - afternoon prices stay fresh
-    (50, 17, "*", ALL, 3, True),                         # daily 5:50pm - NBA/NCAAB 7:00-7:30 tips
-    (45, 18, "*", ALL, 3, True),                         # daily 6:45pm - lineups, NFL night-game inactives
-    (35, 19, "*", ALL, 3, True),                         # daily 7:35pm - night games: SNF/MNF/TNF inactives, late NBA
-    (30, 9, "6", ALL, 6, True),                          # Sat 9:30am  - college football morning
-    (20, 14, "6", ALL, 4, True),                         # Sat 2:20pm  - before 3:30 kickoffs
-    (45, 14, "6", ALL, 4, False),                        # Sat 2:45pm  - before 3:30 kickoffs (backup)
-    (45, 11, "0", ALL, 3, True),                         # Sun 11:45am - NFL inactives for 1pm games
-    (30, 12, "0", ALL, 3, False),                        # Sun 12:30pm - last look before 1pm
-    (52, 14, "0", ALL, 3, True),                         # Sun 2:52pm  - NFL inactives for 4pm games
-    (10, 18, "0", ["americanfootball_ncaaf"], 168, False),  # Sun 6:10pm - next week's college openers
+    (5, 11, "*", LEAN, 14, False),                       # daily 11:05am - morning lines (flip alert 11:21)
+    (50, 17, "1", LEAN, 3, False),                       # Mon 5:50pm - before final line check 6:22
+    (50, 17, "2", LEAN, 3, False),                       # Tue 5:50pm
+    (50, 17, "3", LEAN, 3, False),                       # Wed 5:50pm
+    (50, 17, "4", LEAN, 3, False),                       # Thu 5:50pm
+    (50, 17, "5", LEAN, 3, False),                       # Fri 5:50pm
+    (20, 14, "6", LEAN, 4, False),                       # Sat 2:20pm  - before final line check 2:52
+    (30, 12, "0", LEAN, 3, False),                       # Sun 12:30pm - before final line check 12:42
 ]
 # GitHub only schedules in UTC, so every time is listed twice: once for daylight
 # time (Eastern = UTC-4, Mar-Nov) and once for standard time (UTC-5, Nov-Mar).
@@ -83,7 +83,7 @@ for _m, _h, _dow, _sports, _hours, _props in LOCAL_PLAN:
         _cron = f"{_m} {_hu} * * {_du}"
         assert _cron not in PLAN, f"schedule clash at {_cron}"
         PLAN[_cron] = (_sports, _hours, _props, _off)
-MANUAL = (ALL, 12, True, None)
+MANUAL = (LEAN, 12, False, None)   # lean mode: no props on manual runs either
 
 
 def eastern_offset(now: datetime) -> int:

@@ -8,17 +8,17 @@ def utc(*a):
 
 
 def test_tuesday_afternoon_shift_hits_every_daily_check_on_time():
-    # Tue Oct 13, 10:30am-4:30pm ET (daylight time = UTC-4)
-    todo = bk.planned_times(utc(2026, 10, 13, 14, 30), utc(2026, 10, 13, 20, 30))
-    assert [t.strftime("%H:%M") for t, _ in todo] == ["15:05", "17:35", "19:35"]   # 11:05, 1:35, 3:35 ET
-    assert [c for _, c in todo] == ["5 15 * * *", "35 17 * * *", "35 19 * * *"]
+    # Lean mode. Tue Oct 13, 10:30am-6:30pm ET (daylight time = UTC-4)
+    todo = bk.planned_times(utc(2026, 10, 13, 14, 30), utc(2026, 10, 13, 22, 30))
+    assert [t.strftime("%H:%M") for t, _ in todo] == ["15:05", "21:50"]   # 11:05am, 5:50pm ET
+    assert [c for _, c in todo] == ["5 15 * * *", "50 21 * * 2"]
 
 
 def test_saturday_and_sunday_extras_only_on_their_day():
     sat = [t.strftime("%H:%M") for t, _ in bk.planned_times(utc(2026, 10, 17, 13, 0), utc(2026, 10, 17, 19, 0))]
-    assert sat == ["13:30", "15:05", "17:35", "18:20", "18:45"]
-    sun = [t.strftime("%H:%M") for t, _ in bk.planned_times(utc(2026, 10, 18, 15, 0), utc(2026, 10, 18, 19, 0))]
-    assert sun == ["15:05", "15:45", "16:30", "17:35", "18:52"]
+    assert sat == ["15:05", "18:20"]                      # lean mode: 11:05am, 2:20pm ET
+    sun = [t.strftime("%H:%M") for t, _ in bk.planned_times(utc(2026, 10, 18, 15, 0), utc(2026, 10, 18, 23, 0))]
+    assert sun == ["15:05", "16:30"]                      # 11:05am, 12:30pm ET; no weekday 5:50pm
 
 
 def test_winter_uses_standard_time_copies():

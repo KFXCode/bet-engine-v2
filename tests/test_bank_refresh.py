@@ -63,8 +63,17 @@ def test_only_buys_sports_with_games_soon(tmp_path, monkeypatch):
     assert any("skipped (0 credits)" in n for n in notes)
 
 
-def test_props_bought_on_last_look_and_graded(tmp_path, monkeypatch):
-    calls = setup(tmp_path, monkeypatch, "45 22 * * *")         # 6:45pm: props run
+def test_lean_mode_never_buys_props(tmp_path, monkeypatch):
+    calls = setup(tmp_path, monkeypatch, "50 21 * * 1")         # Mon 5:50pm lean check
+    br.main(NOW)
+    assert not any("/events/n1/odds" in u for u in calls)
+    assert br.GAME_MARKETS == "h2h,spreads"
+    assert all(not p for _s, _h, p, _o in br.PLAN.values()) and br.MANUAL[2] is False
+
+
+def test_props_graded(tmp_path, monkeypatch):
+    calls = setup(tmp_path, monkeypatch, "50 21 * * 1")
+    monkeypatch.setattr(br, "PLAN", {"50 21 * * 1": (["basketball_nba"], 3, True, 4)})
     br.main(NOW)
     assert any("/events/n1/odds" in u for u in calls)
     out = json.load(open(tmp_path / "bank_mode.json"))
@@ -112,12 +121,12 @@ def test_every_workflow_time_has_a_plan():
 
 def test_only_the_right_clock_copy_runs(tmp_path, monkeypatch):
     # October is daylight time: the 6:45pm standard-time copy (23:45 UTC) must do nothing
-    calls = setup(tmp_path, monkeypatch, "45 23 * * *")
-    notes = br.main(datetime(2026, 10, 12, 23, 45, tzinfo=timezone.utc))
+    calls = setup(tmp_path, monkeypatch, "50 22 * * 1")
+    notes = br.main(datetime(2026, 10, 12, 22, 50, tzinfo=timezone.utc))
     assert calls == [] and "Nothing bought" in notes[0]
     # December is standard time: the daylight copy (22:45 UTC) must do nothing
-    calls = setup(tmp_path, monkeypatch, "45 22 * * *")
-    notes = br.main(datetime(2026, 12, 14, 22, 45, tzinfo=timezone.utc))
+    calls = setup(tmp_path, monkeypatch, "50 21 * * 1")
+    notes = br.main(datetime(2026, 12, 14, 21, 50, tzinfo=timezone.utc))
     assert calls == [] and "Nothing bought" in notes[0]
     assert br.eastern_offset(datetime(2026, 10, 12, tzinfo=timezone.utc)) == 4
     assert br.eastern_offset(datetime(2026, 12, 14, tzinfo=timezone.utc)) == 5

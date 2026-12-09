@@ -7,9 +7,7 @@ name: Engine V1
 #   - 2:00 AM ET: grades yesterday's picks, does not publish
 
 on:
-  schedule:
-    - cron: "7 11-23,0-3 * * *"   # hourly, 07:00-23:00 ET
-    - cron: "7 6 * * *"           # 02:00 ET overnight grading (GRADE ONLY)
+  # TURNED OFF Dec 9, 2026 (Ken: no more engines). Schedule removed; can still be run by hand.
   workflow_dispatch: {}
 
 permissions:
