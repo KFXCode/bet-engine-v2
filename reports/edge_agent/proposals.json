@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-09",
+  "proposals": [
+    {
+      "type": "review_segment",
+      "segment": "NFL/props/Receiving yards|value",
+      "evidence": "CLV -0.13 pts, 95% CI [-0.18, -0.09], n=165",
+      "suggestion": "Pause or raise threshold for this segment pending review of its inputs."
+    },
+    {
+      "type": "review_segment",
+      "segment": "NFL/props/Passing yards|value",
+      "evidence": "CLV -0.08 pts, 95% CI [-0.12, -0.04], n=33",
+      "suggestion": "Pause or raise threshold for this segment pending review of its inputs."
+    },
+    {
+      "type": "review_segment",
+      "segment": "NFL/props/Rushing yards|value",
+      "evidence": "CLV -0.06 pts, 95% CI [-0.11, -0.01], n=126",
+      "suggestion": "Pause or raise threshold for this segment pending review of its inputs."
+    },
+    {
+      "type": "review_model",
+      "segment": "props",
+      "evidence": "best blend 0.15 < floor 0.3",
+      "suggestion": "Audit model inputs; model not beating market-at-bet out of sample."
+    },
+    {
+      "type": "param",
+      "key": "thresholds.props",
+      "from": 7,
+      "to": 9.0,
+      "evidence": "holdout EV at close -20.73u \u2192 -19.55u"
+    },
+    {
+      "type": "review_model",
+      "segment": "sides",
+      "evidence": "best blend 0.10 < floor 0.3",
+      "suggestion": "Audit model inputs; model not beating market-at-bet out of sample."
+    },
+    {
+      "type": "param",
+      "key": "thresholds.sides",
+      "from": 5,
+      "to": 7.0,
+      "evidence": "holdout EV at close -14.49u \u2192 -10.25u"
+    }
+  ]
+}
