@@ -62806,7 +62806,7 @@
   "evPctAtFlag": 5.53,
   "closeFairPct": 21.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-09T00:35:17+00:00",
+  "closeSeenAt": "2026-12-09T01:48:02+00:00",
   "clvPct": 18.46,
   "closed": false
  },
@@ -63131,7 +63131,7 @@
   "evPctAtFlag": 4.44,
   "closeFairPct": 55.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-09T00:35:17+00:00",
+  "closeSeenAt": "2026-12-09T01:48:02+00:00",
   "clvPct": 2.83,
   "closed": false
  },
@@ -63156,7 +63156,7 @@
   "evPctAtFlag": 4.81,
   "closeFairPct": 61.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-09T00:35:17+00:00",
+  "closeSeenAt": "2026-12-09T01:48:02+00:00",
   "clvPct": 4.74,
   "closed": false
  },
@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 35.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-09T00:35:17+00:00",
+  "closeSeenAt": "2026-12-09T01:48:02+00:00",
   "clvPct": 4.43,
   "closed": false
  },
@@ -63233,7 +63233,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-09T00:35:17+00:00",
   "clvPct": 7.1,
-  "closed": false
+  "closed": true
  },
  {
   "key": "7602bc502660d2b83ff1d9a904a1b0e8|h2h|IUPUI Jaguars|None",
@@ -63256,7 +63256,7 @@
   "evPctAtFlag": 6.46,
   "closeFairPct": 9.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-09T00:35:17+00:00",
+  "closeSeenAt": "2026-12-09T01:48:02+00:00",
   "clvPct": -1.0,
   "closed": false
  },
@@ -63306,7 +63306,7 @@
   "evPctAtFlag": 4.3,
   "closeFairPct": 33.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-09T00:35:17+00:00",
+  "closeSeenAt": "2026-12-09T01:48:02+00:00",
   "clvPct": 1.1,
   "closed": false
  },
@@ -63333,7 +63333,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-09T00:35:17+00:00",
   "clvPct": 3.63,
-  "closed": false
+  "closed": true
  },
  {
   "key": "7a64af00fc5ff9143b589a3040179926|h2h|Queens University Royals|None",
@@ -63354,10 +63354,10 @@
   "price": 520,
   "fairPctAtFlag": 17.4,
   "evPctAtFlag": 7.59,
-  "closeFairPct": 16.6,
+  "closeFairPct": 16.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-09T00:35:17+00:00",
-  "clvPct": 2.92,
+  "closeSeenAt": "2026-12-09T01:48:02+00:00",
+  "clvPct": 3.54,
   "closed": false
  },
  {
