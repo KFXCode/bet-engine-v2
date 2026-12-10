@@ -62806,7 +62806,7 @@
   "evPctAtFlag": 5.53,
   "closeFairPct": 22.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-09T22:50:10+00:00",
+  "closeSeenAt": "2026-12-10T06:13:04+00:00",
   "clvPct": 25.08,
   "closed": false
  },
@@ -63131,7 +63131,7 @@
   "evPctAtFlag": 4.44,
   "closeFairPct": 55.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-09T22:50:10+00:00",
+  "closeSeenAt": "2026-12-10T06:13:04+00:00",
   "clvPct": 2.83,
   "closed": false
  },
@@ -63156,7 +63156,7 @@
   "evPctAtFlag": 4.81,
   "closeFairPct": 61.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-09T22:50:10+00:00",
+  "closeSeenAt": "2026-12-10T06:13:04+00:00",
   "clvPct": 4.57,
   "closed": false
  },
@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 35.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-09T22:50:10+00:00",
+  "closeSeenAt": "2026-12-10T06:13:04+00:00",
   "clvPct": 5.61,
   "closed": false
  },
@@ -63408,7 +63408,7 @@
   "closeSource": "LowVig",
   "closeSeenAt": "2026-12-09T11:54:49+00:00",
   "clvPct": 4.0,
-  "closed": false
+  "closed": true
  },
  {
   "key": "c51ebd3b179f8da292ad92cd8d29249a|h2h|Weber State Wildcats|None",
@@ -63458,7 +63458,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-09T22:50:10+00:00",
   "clvPct": 6.56,
-  "closed": false
+  "closed": true
  },
  {
   "key": "bb4365aaaada972a58a50e3cb2e35ee1|h2h|Northeastern Huskies|None",
@@ -63483,7 +63483,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-09T22:50:10+00:00",
   "clvPct": 6.7,
-  "closed": false
+  "closed": true
  },
  {
   "key": "2fc127dcbfcf4166d38e3de79a27e540|h2h|Loyola Marymount Lions|None",
@@ -63508,6 +63508,6 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-09T22:50:10+00:00",
   "clvPct": 5.0,
-  "closed": false
+  "closed": true
  }
 ]
