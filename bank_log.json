@@ -62806,7 +62806,7 @@
   "evPctAtFlag": 5.53,
   "closeFairPct": 20.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-11T18:09:32+00:00",
+  "closeSeenAt": "2026-12-11T18:13:31+00:00",
   "clvPct": 14.61,
   "closed": false
  },
@@ -63131,7 +63131,7 @@
   "evPctAtFlag": 4.44,
   "closeFairPct": 55.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-11T18:09:32+00:00",
+  "closeSeenAt": "2026-12-11T18:13:31+00:00",
   "clvPct": 2.83,
   "closed": false
  },
@@ -63156,7 +63156,7 @@
   "evPctAtFlag": 4.81,
   "closeFairPct": 61.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-11T18:09:32+00:00",
+  "closeSeenAt": "2026-12-11T18:13:31+00:00",
   "clvPct": 4.57,
   "closed": false
  },
@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 35.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-11T18:09:32+00:00",
+  "closeSeenAt": "2026-12-11T18:13:31+00:00",
   "clvPct": 5.61,
   "closed": false
  },
@@ -63559,5 +63559,30 @@
   "closeSeenAt": "2026-12-10T22:50:11+00:00",
   "clvPct": 5.08,
   "closed": true
+ },
+ {
+  "key": "e0f08ede4b58f9b29e8eb7f1be85089e|h2h|Lamar Cardinals|None",
+  "eventId": "e0f08ede4b58f9b29e8eb7f1be85089e",
+  "sport": "NCAAB",
+  "game": "Lamar Cardinals at Oregon St Beavers",
+  "time": "2026-12-12T02:30:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Lamar Cardinals",
+  "line": null,
+  "team": "Lamar Cardinals",
+  "point": null,
+  "book": "espnbet",
+  "bookName": "ESPN Bet",
+  "flaggedAt": "2026-12-11T18:13:31+00:00",
+  "price": 900,
+  "fairPctAtFlag": 10.5,
+  "evPctAtFlag": 5.12,
+  "closeFairPct": 10.5,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-11T18:13:31+00:00",
+  "clvPct": 5.0,
+  "closed": false
  }
 ]
