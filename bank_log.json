@@ -62806,7 +62806,7 @@
   "evPctAtFlag": 5.53,
   "closeFairPct": 20.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-12T16:05:15+00:00",
+  "closeSeenAt": "2026-12-12T19:20:20+00:00",
   "clvPct": 14.61,
   "closed": false
  },
@@ -63131,7 +63131,7 @@
   "evPctAtFlag": 4.44,
   "closeFairPct": 55.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-12T16:05:15+00:00",
+  "closeSeenAt": "2026-12-12T19:20:20+00:00",
   "clvPct": 2.83,
   "closed": false
  },
@@ -63156,7 +63156,7 @@
   "evPctAtFlag": 4.81,
   "closeFairPct": 61.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-12T16:05:15+00:00",
+  "closeSeenAt": "2026-12-12T19:20:20+00:00",
   "clvPct": 4.57,
   "closed": false
  },
@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 36.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-12T16:05:15+00:00",
+  "closeSeenAt": "2026-12-12T19:20:20+00:00",
   "clvPct": 7.97,
   "closed": false
  },
@@ -63631,7 +63631,7 @@
   "evPctAtFlag": 9.37,
   "closeFairPct": 5.8,
   "closeSource": "LowVig",
-  "closeSeenAt": "2026-12-12T16:05:15+00:00",
+  "closeSeenAt": "2026-12-12T19:20:20+00:00",
   "clvPct": 10.2,
   "closed": false
  },
@@ -63656,7 +63656,7 @@
   "evPctAtFlag": 9.55,
   "closeFairPct": 8.4,
   "closeSource": "LowVig",
-  "closeSeenAt": "2026-12-12T16:05:15+00:00",
+  "closeSeenAt": "2026-12-12T19:20:20+00:00",
   "clvPct": 9.2,
   "closed": false
  },
@@ -63681,7 +63681,7 @@
   "evPctAtFlag": 8.66,
   "closeFairPct": 55.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-12T16:05:15+00:00",
+  "closeSeenAt": "2026-12-12T19:20:20+00:00",
   "clvPct": 8.67,
   "closed": false
  },
@@ -63706,7 +63706,7 @@
   "evPctAtFlag": 7.12,
   "closeFairPct": 61.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-12T16:05:15+00:00",
+  "closeSeenAt": "2026-12-12T19:20:20+00:00",
   "clvPct": 7.05,
   "closed": false
  },
@@ -63729,10 +63729,10 @@
   "price": -182,
   "fairPctAtFlag": 69.5,
   "evPctAtFlag": 7.69,
-  "closeFairPct": 69.5,
+  "closeFairPct": 69.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-12T16:05:15+00:00",
-  "clvPct": 7.69,
+  "closeSeenAt": "2026-12-12T19:20:20+00:00",
+  "clvPct": 7.07,
   "closed": false
  },
  {
@@ -63756,7 +63756,7 @@
   "evPctAtFlag": 8.63,
   "closeFairPct": 55.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-12T16:05:15+00:00",
+  "closeSeenAt": "2026-12-12T19:20:20+00:00",
   "clvPct": 15.5,
   "closed": false
  },
@@ -63783,7 +63783,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-12T16:05:15+00:00",
   "clvPct": 5.41,
-  "closed": false
+  "closed": true
  },
  {
   "key": "1c1e59c34772786fa60707775e235b1a|h2h|Maine Black Bears|None",
@@ -63808,7 +63808,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-12T16:05:15+00:00",
   "clvPct": 4.16,
-  "closed": false
+  "closed": true
  },
  {
   "key": "a6415ce396bfa06d010a28094f4bbdfb|h2h|Albany Great Danes|None",
@@ -63829,10 +63829,10 @@
   "price": 480,
   "fairPctAtFlag": 18.0,
   "evPctAtFlag": 4.57,
-  "closeFairPct": 18.0,
+  "closeFairPct": 18.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-12T16:05:15+00:00",
-  "clvPct": 4.4,
+  "closeSeenAt": "2026-12-12T19:20:20+00:00",
+  "clvPct": 4.98,
   "closed": false
  },
  {
@@ -63854,10 +63854,10 @@
   "price": 750,
   "fairPctAtFlag": 12.5,
   "evPctAtFlag": 6.3,
-  "closeFairPct": 12.5,
+  "closeFairPct": 12.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-12T16:05:15+00:00",
-  "clvPct": 6.25,
+  "closeSeenAt": "2026-12-12T19:20:20+00:00",
+  "clvPct": 7.1,
   "closed": false
  },
  {
@@ -63879,10 +63879,10 @@
   "price": 285,
   "fairPctAtFlag": 27.7,
   "evPctAtFlag": 6.52,
-  "closeFairPct": 27.7,
+  "closeFairPct": 26.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-12T16:05:15+00:00",
-  "clvPct": 6.64,
+  "closeSeenAt": "2026-12-12T19:20:20+00:00",
+  "clvPct": 0.87,
   "closed": false
  },
  {
@@ -63904,10 +63904,35 @@
   "price": 900,
   "fairPctAtFlag": 10.9,
   "evPctAtFlag": 9.18,
-  "closeFairPct": 10.9,
+  "closeFairPct": 10.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-12T16:05:15+00:00",
-  "clvPct": 9.0,
+  "closeSeenAt": "2026-12-12T19:20:20+00:00",
+  "clvPct": 3.0,
+  "closed": false
+ },
+ {
+  "key": "ea19c798fc1f9c5f8c38a3a60be9448f|h2h|Navy Midshipmen|None",
+  "eventId": "ea19c798fc1f9c5f8c38a3a60be9448f",
+  "sport": "NCAAF",
+  "game": "Army Black Knights at Navy Midshipmen",
+  "time": "2026-12-12T20:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Navy Midshipmen",
+  "line": null,
+  "team": "Navy Midshipmen",
+  "point": null,
+  "book": "williamhill_us",
+  "bookName": "Caesars",
+  "flaggedAt": "2026-12-12T19:20:20+00:00",
+  "price": -132,
+  "fairPctAtFlag": 60.6,
+  "evPctAtFlag": 6.58,
+  "closeFairPct": 60.6,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-12T19:20:20+00:00",
+  "clvPct": 6.51,
   "closed": false
  }
 ]
