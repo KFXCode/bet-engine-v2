@@ -62806,7 +62806,7 @@
   "evPctAtFlag": 5.53,
   "closeFairPct": 20.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-12T19:20:20+00:00",
+  "closeSeenAt": "2026-12-13T06:22:01+00:00",
   "clvPct": 14.61,
   "closed": false
  },
@@ -63131,7 +63131,7 @@
   "evPctAtFlag": 4.44,
   "closeFairPct": 55.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-12T19:20:20+00:00",
+  "closeSeenAt": "2026-12-13T06:22:01+00:00",
   "clvPct": 2.83,
   "closed": false
  },
@@ -63156,7 +63156,7 @@
   "evPctAtFlag": 4.81,
   "closeFairPct": 61.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-12T19:20:20+00:00",
+  "closeSeenAt": "2026-12-13T06:22:01+00:00",
   "clvPct": 4.57,
   "closed": false
  },
@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 36.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-12T19:20:20+00:00",
+  "closeSeenAt": "2026-12-13T06:22:01+00:00",
   "clvPct": 7.97,
   "closed": false
  },
@@ -63633,7 +63633,7 @@
   "closeSource": "LowVig",
   "closeSeenAt": "2026-12-12T19:20:20+00:00",
   "clvPct": 10.2,
-  "closed": false
+  "closed": true
  },
  {
   "key": "6dfe77dd9bf7bb3ee818d1585e9d34d7|h2h|Northwestern Wildcats|None",
@@ -63658,7 +63658,7 @@
   "closeSource": "LowVig",
   "closeSeenAt": "2026-12-12T19:20:20+00:00",
   "clvPct": 9.2,
-  "closed": false
+  "closed": true
  },
  {
   "key": "f035cad2bdb8b19bf0938d18f4915676|h2h|Louisiana Ragin Cajuns|None",
@@ -63681,7 +63681,7 @@
   "evPctAtFlag": 8.66,
   "closeFairPct": 55.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-12T19:20:20+00:00",
+  "closeSeenAt": "2026-12-13T06:22:01+00:00",
   "clvPct": 8.67,
   "closed": false
  },
@@ -63706,7 +63706,7 @@
   "evPctAtFlag": 7.12,
   "closeFairPct": 61.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-12T19:20:20+00:00",
+  "closeSeenAt": "2026-12-13T06:22:01+00:00",
   "clvPct": 7.05,
   "closed": false
  },
@@ -63731,7 +63731,7 @@
   "evPctAtFlag": 7.69,
   "closeFairPct": 69.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-12T19:20:20+00:00",
+  "closeSeenAt": "2026-12-13T06:22:01+00:00",
   "clvPct": 7.07,
   "closed": false
  },
@@ -63756,7 +63756,7 @@
   "evPctAtFlag": 8.63,
   "closeFairPct": 55.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-12T19:20:20+00:00",
+  "closeSeenAt": "2026-12-13T06:22:01+00:00",
   "clvPct": 15.5,
   "closed": false
  },
@@ -63833,7 +63833,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-12T19:20:20+00:00",
   "clvPct": 4.98,
-  "closed": false
+  "closed": true
  },
  {
   "key": "bf6377588dcd71c8853a281933746024|h2h|IUPUI Jaguars|None",
@@ -63858,7 +63858,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-12T19:20:20+00:00",
   "clvPct": 7.1,
-  "closed": false
+  "closed": true
  },
  {
   "key": "fc540e154955a6335bd8b382ed3027b8|h2h|Yale Bulldogs|None",
@@ -63883,7 +63883,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-12T19:20:20+00:00",
   "clvPct": 0.87,
-  "closed": false
+  "closed": true
  },
  {
   "key": "ec9793201fc719ca4297f49877367274|h2h|Sam Houston St Bearkats|None",
@@ -63908,7 +63908,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-12T19:20:20+00:00",
   "clvPct": 3.0,
-  "closed": false
+  "closed": true
  },
  {
   "key": "ea19c798fc1f9c5f8c38a3a60be9448f|h2h|Navy Midshipmen|None",
@@ -63933,6 +63933,56 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-12T19:20:20+00:00",
   "clvPct": 6.51,
+  "closed": true
+ },
+ {
+  "key": "f7fba6b1804e02292ee0ce4738484258|h2h|Atlanta Falcons|None",
+  "eventId": "f7fba6b1804e02292ee0ce4738484258",
+  "sport": "NFL",
+  "game": "Atlanta Falcons at Cleveland Browns",
+  "time": "2026-12-13T18:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Atlanta Falcons",
+  "line": null,
+  "team": "Atlanta Falcons",
+  "point": null,
+  "book": "williamhill_us",
+  "bookName": "Caesars",
+  "flaggedAt": "2026-12-13T06:22:01+00:00",
+  "price": 178,
+  "fairPctAtFlag": 38.9,
+  "evPctAtFlag": 8.26,
+  "closeFairPct": 38.9,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-13T06:22:01+00:00",
+  "clvPct": 8.14,
+  "closed": false
+ },
+ {
+  "key": "f5ab9d8455daf9e2a6c4c443fe0cd19f|h2h|New York Giants|None",
+  "eventId": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
+  "sport": "NFL",
+  "game": "New York Giants at Seattle Seahawks",
+  "time": "2026-12-13T21:25:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "New York Giants",
+  "line": null,
+  "team": "New York Giants",
+  "point": null,
+  "book": "fanduel",
+  "bookName": "FanDuel",
+  "flaggedAt": "2026-12-13T06:22:01+00:00",
+  "price": 385,
+  "fairPctAtFlag": 21.7,
+  "evPctAtFlag": 5.31,
+  "closeFairPct": 21.7,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-13T06:22:01+00:00",
+  "clvPct": 5.24,
   "closed": false
  }
 ]
