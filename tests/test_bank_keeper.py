@@ -18,7 +18,7 @@ def test_saturday_and_sunday_extras_only_on_their_day():
     sat = [t.strftime("%H:%M") for t, _ in bk.planned_times(utc(2026, 10, 17, 13, 0), utc(2026, 10, 17, 19, 0))]
     assert sat == ["15:05", "18:20"]                      # lean mode: 11:05am, 2:20pm ET
     sun = [t.strftime("%H:%M") for t, _ in bk.planned_times(utc(2026, 10, 18, 15, 0), utc(2026, 10, 18, 23, 0))]
-    assert sun == ["15:05", "16:30"]                      # 11:05am, 12:30pm ET; no weekday 5:50pm
+    assert sun == ["15:05", "15:40", "16:30"]             # 11:05am, 11:40am (college only), 12:30pm ET; no weekday 5:50pm
 
 
 def test_winter_uses_standard_time_copies():

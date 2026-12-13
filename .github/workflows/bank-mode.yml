@@ -26,6 +26,8 @@ on:
     - cron: "50 22 * * 5"     # standard time
     - cron: "20 18 * * 6"     # daylight time
     - cron: "20 19 * * 6"     # standard time
+    - cron: "40 15 * * 0"     # daylight time
+    - cron: "40 16 * * 0"     # standard time
     - cron: "30 16 * * 0"     # daylight time
     - cron: "30 17 * * 0"     # standard time
   workflow_dispatch:

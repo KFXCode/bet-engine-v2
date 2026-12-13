@@ -69,6 +69,7 @@ LOCAL_PLAN = [
     (50, 17, "4", LEAN, 3, False),                       # Thu 5:50pm
     (50, 17, "5", LEAN, 3, False),                       # Fri 5:50pm
     (20, 14, "6", LEAN, 4, False),                       # Sat 2:20pm  - before final line check 2:52
+    (40, 11, "0", ["basketball_ncaab"], 2, False),       # Sun 11:40am - last look before early college tips (noon/1pm)
     (30, 12, "0", LEAN, 3, False),                       # Sun 12:30pm - before final line check 12:42
 ]
 # GitHub only schedules in UTC, so every time is listed twice: once for daylight
