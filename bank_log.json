@@ -62808,7 +62808,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-13T17:30:10+00:00",
   "clvPct": 16.81,
-  "closed": false
+  "closed": true
  },
  {
   "key": "6bba72706477961301f1266ebd9b93ec|h2h|Incarnate Word Cardinals|None",
@@ -63131,7 +63131,7 @@
   "evPctAtFlag": 4.44,
   "closeFairPct": 55.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-13T17:30:10+00:00",
+  "closeSeenAt": "2026-12-14T06:20:12+00:00",
   "clvPct": 2.83,
   "closed": false
  },
@@ -63156,7 +63156,7 @@
   "evPctAtFlag": 4.81,
   "closeFairPct": 61.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-13T17:30:10+00:00",
+  "closeSeenAt": "2026-12-14T06:20:12+00:00",
   "clvPct": 4.57,
   "closed": false
  },
@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 36.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-13T17:30:10+00:00",
+  "closeSeenAt": "2026-12-14T06:20:12+00:00",
   "clvPct": 7.97,
   "closed": false
  },
@@ -63681,7 +63681,7 @@
   "evPctAtFlag": 8.66,
   "closeFairPct": 55.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-13T17:30:10+00:00",
+  "closeSeenAt": "2026-12-14T06:20:12+00:00",
   "clvPct": 8.67,
   "closed": false
  },
@@ -63706,7 +63706,7 @@
   "evPctAtFlag": 7.12,
   "closeFairPct": 61.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-13T17:30:10+00:00",
+  "closeSeenAt": "2026-12-14T06:20:12+00:00",
   "clvPct": 7.05,
   "closed": false
  },
@@ -63731,7 +63731,7 @@
   "evPctAtFlag": 7.69,
   "closeFairPct": 69.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-13T17:30:10+00:00",
+  "closeSeenAt": "2026-12-14T06:20:12+00:00",
   "clvPct": 7.07,
   "closed": false
  },
@@ -63756,7 +63756,7 @@
   "evPctAtFlag": 8.63,
   "closeFairPct": 55.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-13T17:30:10+00:00",
+  "closeSeenAt": "2026-12-14T06:20:12+00:00",
   "clvPct": 15.5,
   "closed": false
  },
@@ -63958,7 +63958,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-13T17:30:10+00:00",
   "clvPct": 4.25,
-  "closed": false
+  "closed": true
  },
  {
   "key": "f5ab9d8455daf9e2a6c4c443fe0cd19f|h2h|New York Giants|None",
@@ -63983,7 +63983,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-13T17:30:10+00:00",
   "clvPct": 3.31,
-  "closed": false
+  "closed": true
  },
  {
   "key": "c9ecf427e55fea31c4aebf4fbe6d9c81|h2h|Maryland-Eastern Shore Hawks|None",
@@ -64008,7 +64008,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-13T17:30:10+00:00",
   "clvPct": 6.64,
-  "closed": false
+  "closed": true
  },
  {
   "key": "84c5fff1fe1f30de29fd0b8762ffead9|h2h|North Dakota St Bison|None",
@@ -64033,6 +64033,6 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-13T17:30:10+00:00",
   "clvPct": 6.64,
-  "closed": false
+  "closed": true
  }
 ]
