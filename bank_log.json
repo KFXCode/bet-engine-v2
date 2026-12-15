@@ -63131,7 +63131,7 @@
   "evPctAtFlag": 4.44,
   "closeFairPct": 55.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-14T22:50:19+00:00",
+  "closeSeenAt": "2026-12-15T12:34:39+00:00",
   "clvPct": 2.83,
   "closed": false
  },
@@ -63154,10 +63154,10 @@
   "price": -140,
   "fairPctAtFlag": 61.1,
   "evPctAtFlag": 4.81,
-  "closeFairPct": 61.0,
+  "closeFairPct": 60.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-14T22:50:19+00:00",
-  "clvPct": 4.57,
+  "closeSeenAt": "2026-12-15T12:34:39+00:00",
+  "clvPct": 3.03,
   "closed": false
  },
  {
@@ -63179,10 +63179,10 @@
   "price": 195,
   "fairPctAtFlag": 35.4,
   "evPctAtFlag": 4.46,
-  "closeFairPct": 36.6,
+  "closeFairPct": 36.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-14T22:50:19+00:00",
-  "clvPct": 7.97,
+  "closeSeenAt": "2026-12-15T12:34:39+00:00",
+  "clvPct": 8.27,
   "closed": false
  },
  {
@@ -63679,10 +63679,10 @@
   "price": -104,
   "fairPctAtFlag": 55.4,
   "evPctAtFlag": 8.66,
-  "closeFairPct": 55.4,
+  "closeFairPct": 55.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-14T22:50:19+00:00",
-  "clvPct": 8.67,
+  "closeSeenAt": "2026-12-15T12:34:39+00:00",
+  "clvPct": 7.88,
   "closed": false
  },
  {
@@ -63704,10 +63704,10 @@
   "price": -134,
   "fairPctAtFlag": 61.3,
   "evPctAtFlag": 7.12,
-  "closeFairPct": 61.3,
+  "closeFairPct": 62.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-14T22:50:19+00:00",
-  "clvPct": 7.05,
+  "closeSeenAt": "2026-12-15T12:34:39+00:00",
+  "clvPct": 9.32,
   "closed": false
  },
  {
@@ -63729,10 +63729,10 @@
   "price": -182,
   "fairPctAtFlag": 69.5,
   "evPctAtFlag": 7.69,
-  "closeFairPct": 69.1,
+  "closeFairPct": 68.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-14T22:50:19+00:00",
-  "clvPct": 7.07,
+  "closeSeenAt": "2026-12-15T12:34:39+00:00",
+  "clvPct": 6.6,
   "closed": false
  },
  {
@@ -63756,7 +63756,7 @@
   "evPctAtFlag": 8.63,
   "closeFairPct": 55.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-14T22:50:19+00:00",
+  "closeSeenAt": "2026-12-15T12:34:39+00:00",
   "clvPct": 15.5,
   "closed": false
  },
@@ -64056,7 +64056,7 @@
   "evPctAtFlag": 7.75,
   "closeFairPct": 55.6,
   "closeSource": "LowVig",
-  "closeSeenAt": "2026-12-14T22:50:19+00:00",
+  "closeSeenAt": "2026-12-15T12:34:39+00:00",
   "clvPct": 2.72,
   "closed": false
  },
@@ -64081,7 +64081,7 @@
   "evPctAtFlag": 6.64,
   "closeFairPct": 35.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-14T22:50:19+00:00",
+  "closeSeenAt": "2026-12-15T12:34:39+00:00",
   "clvPct": 14.88,
   "closed": false
  },
@@ -64106,7 +64106,7 @@
   "evPctAtFlag": 8.46,
   "closeFairPct": 63.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-14T22:50:19+00:00",
+  "closeSeenAt": "2026-12-15T12:34:39+00:00",
   "clvPct": 8.88,
   "closed": false
  },
@@ -64133,7 +64133,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-14T22:50:19+00:00",
   "clvPct": 4.37,
-  "closed": false
+  "closed": true
  },
  {
   "key": "690e2ee2ed5f0875f7cbaecdc51373f5|h2h|Pittsburgh Steelers|None",
@@ -64158,7 +64158,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-14T22:50:19+00:00",
   "clvPct": 6.42,
-  "closed": false
+  "closed": true
  },
  {
   "key": "3a614ea3edcbd2d15557dd51c88f13d1|h2h|N Colorado Bears|None",
@@ -64183,7 +64183,7 @@
   "closeSource": "LowVig",
   "closeSeenAt": "2026-12-14T22:50:19+00:00",
   "clvPct": 9.2,
-  "closed": false
+  "closed": true
  },
  {
   "key": "3b696c07ff6a1ef461d023a73db17584|h2h|Indianapolis Colts|None",
@@ -64206,8 +64206,58 @@
   "evPctAtFlag": 8.0,
   "closeFairPct": 50.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-14T22:50:19+00:00",
+  "closeSeenAt": "2026-12-15T12:34:39+00:00",
   "clvPct": 8.0,
+  "closed": false
+ },
+ {
+  "key": "8bf72d4cb8d7d39f79e05702829dedd9|h2h|Appalachian State Mountaineers|None",
+  "eventId": "8bf72d4cb8d7d39f79e05702829dedd9",
+  "sport": "NCAAF",
+  "game": "Appalachian State Mountaineers at Middle Tennessee Blue Raiders",
+  "time": "2026-12-21T16:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Appalachian State Mountaineers",
+  "line": null,
+  "team": "Appalachian State Mountaineers",
+  "point": null,
+  "book": "williamhill_us",
+  "bookName": "Caesars",
+  "flaggedAt": "2026-12-15T12:34:39+00:00",
+  "price": -173,
+  "fairPctAtFlag": 68.2,
+  "evPctAtFlag": 7.65,
+  "closeFairPct": 68.2,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-15T12:34:39+00:00",
+  "clvPct": 7.62,
+  "closed": false
+ },
+ {
+  "key": "68a4f15bd92b2fba6805710e62db9180|h2h|Marshall Thundering Herd|None",
+  "eventId": "68a4f15bd92b2fba6805710e62db9180",
+  "sport": "NCAAF",
+  "game": "Marshall Thundering Herd at Central Michigan Chippewas",
+  "time": "2026-12-26T22:30:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Marshall Thundering Herd",
+  "line": null,
+  "team": "Marshall Thundering Herd",
+  "point": null,
+  "book": "williamhill_us",
+  "bookName": "Caesars",
+  "flaggedAt": "2026-12-15T12:34:39+00:00",
+  "price": -129,
+  "fairPctAtFlag": 58.9,
+  "evPctAtFlag": 4.53,
+  "closeFairPct": 58.9,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-15T12:34:39+00:00",
+  "clvPct": 4.56,
   "closed": false
  }
 ]
