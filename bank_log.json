@@ -63131,7 +63131,7 @@
   "evPctAtFlag": 4.44,
   "closeFairPct": 55.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-16T22:50:18+00:00",
+  "closeSeenAt": "2026-12-17T02:51:40+00:00",
   "clvPct": 2.83,
   "closed": false
  },
@@ -63156,7 +63156,7 @@
   "evPctAtFlag": 4.81,
   "closeFairPct": 60.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-16T22:50:18+00:00",
+  "closeSeenAt": "2026-12-17T02:51:40+00:00",
   "clvPct": 3.03,
   "closed": false
  },
@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 36.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-16T22:50:18+00:00",
+  "closeSeenAt": "2026-12-17T02:51:40+00:00",
   "clvPct": 8.27,
   "closed": false
  },
@@ -63681,7 +63681,7 @@
   "evPctAtFlag": 8.66,
   "closeFairPct": 57.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-16T22:50:18+00:00",
+  "closeSeenAt": "2026-12-17T02:51:40+00:00",
   "clvPct": 12.2,
   "closed": false
  },
@@ -63706,7 +63706,7 @@
   "evPctAtFlag": 7.12,
   "closeFairPct": 62.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-16T22:50:18+00:00",
+  "closeSeenAt": "2026-12-17T02:51:40+00:00",
   "clvPct": 8.97,
   "closed": false
  },
@@ -63731,7 +63731,7 @@
   "evPctAtFlag": 7.69,
   "closeFairPct": 68.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-16T22:50:18+00:00",
+  "closeSeenAt": "2026-12-17T02:51:40+00:00",
   "clvPct": 6.45,
   "closed": false
  },
@@ -63756,7 +63756,7 @@
   "evPctAtFlag": 8.63,
   "closeFairPct": 54.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-16T22:50:18+00:00",
+  "closeSeenAt": "2026-12-17T02:51:40+00:00",
   "clvPct": 15.08,
   "closed": false
  },
@@ -64056,7 +64056,7 @@
   "evPctAtFlag": 7.75,
   "closeFairPct": 55.6,
   "closeSource": "LowVig",
-  "closeSeenAt": "2026-12-16T22:50:18+00:00",
+  "closeSeenAt": "2026-12-17T02:51:40+00:00",
   "clvPct": 2.72,
   "closed": false
  },
@@ -64081,7 +64081,7 @@
   "evPctAtFlag": 6.64,
   "closeFairPct": 35.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-16T22:50:18+00:00",
+  "closeSeenAt": "2026-12-17T02:51:40+00:00",
   "clvPct": 14.88,
   "closed": false
  },
@@ -64106,7 +64106,7 @@
   "evPctAtFlag": 8.46,
   "closeFairPct": 63.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-16T22:50:18+00:00",
+  "closeSeenAt": "2026-12-17T02:51:40+00:00",
   "clvPct": 8.88,
   "closed": false
  },
@@ -64206,7 +64206,7 @@
   "evPctAtFlag": 8.0,
   "closeFairPct": 50.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-16T22:50:18+00:00",
+  "closeSeenAt": "2026-12-17T02:51:40+00:00",
   "clvPct": 8.0,
   "closed": false
  },
@@ -64231,7 +64231,7 @@
   "evPctAtFlag": 7.65,
   "closeFairPct": 68.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-16T22:50:18+00:00",
+  "closeSeenAt": "2026-12-17T02:51:40+00:00",
   "clvPct": 7.78,
   "closed": false
  },
@@ -64256,7 +64256,7 @@
   "evPctAtFlag": 4.53,
   "closeFairPct": 61.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-16T22:50:18+00:00",
+  "closeSeenAt": "2026-12-17T02:51:40+00:00",
   "clvPct": 9.71,
   "closed": false
  },
@@ -64381,7 +64381,7 @@
   "evPctAtFlag": 4.83,
   "closeFairPct": 45.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-16T22:50:18+00:00",
+  "closeSeenAt": "2026-12-17T02:51:40+00:00",
   "clvPct": 4.88,
   "closed": false
  },
@@ -64433,7 +64433,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-16T22:50:18+00:00",
   "clvPct": -1.64,
-  "closed": false
+  "closed": true
  },
  {
   "key": "049474ab261099ef149b8dd94d7668fa|h2h|Washington Wizards|None",
@@ -64458,7 +64458,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-16T22:50:18+00:00",
   "clvPct": 4.16,
-  "closed": false
+  "closed": true
  },
  {
   "key": "ef6578ae39d519b9df4a9232a6711f3c|h2h|Lipscomb Bisons|None",
@@ -64483,7 +64483,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-16T22:50:18+00:00",
   "clvPct": 2.3,
-  "closed": false
+  "closed": true
  },
  {
   "key": "6d2aee0f02711c56dbf46092ea388a29|h2h|South Alabama Jaguars|None",
@@ -64508,7 +64508,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-16T22:50:18+00:00",
   "clvPct": 2.96,
-  "closed": false
+  "closed": true
  },
  {
   "key": "17d31bfbbb6873458ab165e698b20714|h2h|Sacramento Kings|None",
@@ -64533,7 +64533,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-16T22:50:18+00:00",
   "clvPct": 3.28,
-  "closed": false
+  "closed": true
  },
  {
   "key": "7e166451c3b8a399a026860b1dd00ab6|h2h|Milwaukee Bucks|None",
@@ -64558,7 +64558,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-16T22:50:18+00:00",
   "clvPct": 7.2,
-  "closed": false
+  "closed": true
  },
  {
   "key": "37890d5f774a31f9941a2c4a66062aa6|h2h|Memphis Tigers|None",
@@ -64583,7 +64583,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-16T22:50:18+00:00",
   "clvPct": 5.6,
-  "closed": false
+  "closed": true
  },
  {
   "key": "0d39c8a6c2d8f2be3fa8d9c036291135|h2h|Norfolk St Spartans|None",
@@ -64608,7 +64608,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-16T22:50:18+00:00",
   "clvPct": 9.85,
-  "closed": false
+  "closed": true
  },
  {
   "key": "aa1b17a07ae294b3058b4d7f8d29e7db|h2h|UNC Asheville Bulldogs|None",
@@ -64633,7 +64633,7 @@
   "closeSource": "LowVig",
   "closeSeenAt": "2026-12-16T22:50:18+00:00",
   "clvPct": 10.05,
-  "closed": false
+  "closed": true
  },
  {
   "key": "af8483d8a7159f73fddd74979251ea1a|h2h|Troy Trojans|None",
@@ -64658,7 +64658,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-16T22:50:18+00:00",
   "clvPct": 4.66,
-  "closed": false
+  "closed": true
  },
  {
   "key": "f35c65fab6966da6e008ef09d7b72f6f|h2h|San Francisco Dons|None",
@@ -64683,6 +64683,31 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-16T22:50:18+00:00",
   "clvPct": 7.18,
+  "closed": true
+ },
+ {
+  "key": "db43c8c03694fbf0c7db046dec911fd9|h2h|Illinois St Redbirds|None",
+  "eventId": "db43c8c03694fbf0c7db046dec911fd9",
+  "sport": "NCAAB",
+  "game": "Illinois St Redbirds at Murray St Racers",
+  "time": "2026-12-17T23:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Illinois St Redbirds",
+  "line": null,
+  "team": "Illinois St Redbirds",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-17T02:51:40+00:00",
+  "price": 390,
+  "fairPctAtFlag": 21.5,
+  "evPctAtFlag": 5.58,
+  "closeFairPct": 21.5,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-17T02:51:40+00:00",
+  "clvPct": 5.35,
   "closed": false
  }
 ]
