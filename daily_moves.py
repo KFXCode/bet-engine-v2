@@ -58,7 +58,11 @@ def short(team: str, pro: bool) -> str:
     for t in TWO_WORD:  # college: school name
         if team.endswith(" " + t):
             return team[: -len(t) - 1]
-    return team.rsplit(" ", 1)[0] if " " in team else team
+    name = team.rsplit(" ", 1)[0] if " " in team else team
+    for w in (" Fighting", " Golden", " Blue", " Red", " Green", " Mean", " Big", " Purple", " Black", " Scarlet"):
+        if name.endswith(w):          # e.g. "Campbell Fighting Camels" -> "Campbell"
+            name = name[: -len(w)]
+    return name
 
 
 def sharp_market(bk: dict, key: str):
