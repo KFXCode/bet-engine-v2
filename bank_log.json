@@ -63131,7 +63131,7 @@
   "evPctAtFlag": 4.44,
   "closeFairPct": 54.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-19T22:18:02+00:00",
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
   "clvPct": 1.33,
   "closed": false
  },
@@ -63156,7 +63156,7 @@
   "evPctAtFlag": 4.81,
   "closeFairPct": 60.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-19T22:18:02+00:00",
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
   "clvPct": 3.03,
   "closed": false
  },
@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 42.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-19T22:18:02+00:00",
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
   "clvPct": 24.49,
   "closed": false
  },
@@ -63681,7 +63681,7 @@
   "evPctAtFlag": 8.66,
   "closeFairPct": 58.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-19T22:18:02+00:00",
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
   "clvPct": 14.16,
   "closed": false
  },
@@ -63706,7 +63706,7 @@
   "evPctAtFlag": 7.12,
   "closeFairPct": 64.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-19T22:18:02+00:00",
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
   "clvPct": 13.33,
   "closed": false
  },
@@ -63731,7 +63731,7 @@
   "evPctAtFlag": 7.69,
   "closeFairPct": 68.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-19T22:18:02+00:00",
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
   "clvPct": 6.45,
   "closed": false
  },
@@ -63756,7 +63756,7 @@
   "evPctAtFlag": 8.63,
   "closeFairPct": 54.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-19T22:18:02+00:00",
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
   "clvPct": 15.08,
   "closed": false
  },
@@ -64054,10 +64054,10 @@
   "price": -118,
   "fairPctAtFlag": 58.3,
   "evPctAtFlag": 7.75,
-  "closeFairPct": 35.3,
+  "closeFairPct": 34.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-19T22:18:02+00:00",
-  "clvPct": -34.78,
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
+  "clvPct": -35.89,
   "closed": false
  },
  {
@@ -64081,7 +64081,7 @@
   "evPctAtFlag": 6.64,
   "closeFairPct": 35.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-19T22:18:02+00:00",
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
   "clvPct": 14.24,
   "closed": false
  },
@@ -64104,10 +64104,10 @@
   "price": -141,
   "fairPctAtFlag": 63.5,
   "evPctAtFlag": 8.46,
-  "closeFairPct": 65.4,
+  "closeFairPct": 63.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-19T22:18:02+00:00",
-  "clvPct": 11.78,
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
+  "clvPct": 8.36,
   "closed": false
  },
  {
@@ -64204,10 +64204,10 @@
   "price": 116,
   "fairPctAtFlag": 50.0,
   "evPctAtFlag": 8.0,
-  "closeFairPct": 52.3,
+  "closeFairPct": 45.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-19T22:18:02+00:00",
-  "clvPct": 12.97,
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
+  "clvPct": -0.86,
   "closed": false
  },
  {
@@ -64231,7 +64231,7 @@
   "evPctAtFlag": 7.65,
   "closeFairPct": 70.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-19T22:18:02+00:00",
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
   "clvPct": 10.94,
   "closed": false
  },
@@ -64256,7 +64256,7 @@
   "evPctAtFlag": 4.53,
   "closeFairPct": 61.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-19T22:18:02+00:00",
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
   "clvPct": 9.71,
   "closed": false
  },
@@ -64758,7 +64758,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-19T22:18:02+00:00",
   "clvPct": 13.04,
-  "closed": false
+  "closed": true
  },
  {
   "key": "d8cd12e7684fa2aa39f5b188ef6e62e0|h2h|New York Jets|None",
@@ -64779,10 +64779,10 @@
   "price": -170,
   "fairPctAtFlag": 67.6,
   "evPctAtFlag": 7.37,
-  "closeFairPct": 66.1,
+  "closeFairPct": 65.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-19T22:18:02+00:00",
-  "clvPct": 4.98,
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
+  "clvPct": 3.39,
   "closed": false
  },
  {
@@ -64804,10 +64804,10 @@
   "price": -218,
   "fairPctAtFlag": 73.0,
   "evPctAtFlag": 6.52,
-  "closeFairPct": 72.3,
+  "closeFairPct": 71.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-19T22:18:02+00:00",
-  "clvPct": 5.47,
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
+  "clvPct": 4.59,
   "closed": false
  },
  {
@@ -64981,7 +64981,7 @@
   "evPctAtFlag": 5.14,
   "closeFairPct": 81.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-19T22:18:02+00:00",
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
   "clvPct": 5.12,
   "closed": false
  },
@@ -65006,7 +65006,7 @@
   "evPctAtFlag": 4.67,
   "closeFairPct": 78.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-19T22:18:02+00:00",
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
   "clvPct": 4.71,
   "closed": false
  },
@@ -65031,7 +65031,7 @@
   "evPctAtFlag": 8.3,
   "closeFairPct": 73.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-19T22:18:02+00:00",
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
   "clvPct": 9.95,
   "closed": false
  },
@@ -65056,7 +65056,7 @@
   "evPctAtFlag": 5.12,
   "closeFairPct": 56.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-19T22:18:02+00:00",
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
   "clvPct": 8.53,
   "closed": false
  },
@@ -65483,7 +65483,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-19T22:18:02+00:00",
   "clvPct": 8.67,
-  "closed": false
+  "closed": true
  },
  {
   "key": "7dc75447d34388632fb0c1557ee919d0|h2h|San Diego St Aztecs|None",
@@ -65508,7 +65508,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-19T22:18:02+00:00",
   "clvPct": -4.21,
-  "closed": false
+  "closed": true
  },
  {
   "key": "56d0e4ce7716f0a022abdd2de114ede6|h2h|Georgia Southern Eagles|None",
@@ -65559,5 +65559,105 @@
   "closeSeenAt": "2026-12-19T19:20:16+00:00",
   "clvPct": 7.95,
   "closed": true
+ },
+ {
+  "key": "471e20cf5f923043fdcf3bc9d67b59fc|h2h|Portland St Vikings|None",
+  "eventId": "471e20cf5f923043fdcf3bc9d67b59fc",
+  "sport": "NCAAB",
+  "game": "Portland St Vikings at Oregon Ducks",
+  "time": "2026-12-20T21:30:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Portland St Vikings",
+  "line": null,
+  "team": "Portland St Vikings",
+  "point": null,
+  "book": "espnbet",
+  "bookName": "ESPN Bet",
+  "flaggedAt": "2026-12-20T16:19:22+00:00",
+  "price": 900,
+  "fairPctAtFlag": 11.0,
+  "evPctAtFlag": 9.67,
+  "closeFairPct": 11.0,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
+  "clvPct": 10.0,
+  "closed": false
+ },
+ {
+  "key": "f065cbe4838e897ec6b8c5dabc8b8c64|h2h|Utah Tech Trailblazers|None",
+  "eventId": "f065cbe4838e897ec6b8c5dabc8b8c64",
+  "sport": "NCAAB",
+  "game": "Utah Tech Trailblazers at CSU Fullerton Titans",
+  "time": "2026-12-20T22:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Utah Tech Trailblazers",
+  "line": null,
+  "team": "Utah Tech Trailblazers",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-20T16:19:22+00:00",
+  "price": 390,
+  "fairPctAtFlag": 21.4,
+  "evPctAtFlag": 4.83,
+  "closeFairPct": 21.4,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
+  "clvPct": 4.86,
+  "closed": false
+ },
+ {
+  "key": "24552395aea48129184bccf0620fdb28|h2h|Missouri Tigers|None",
+  "eventId": "24552395aea48129184bccf0620fdb28",
+  "sport": "NCAAB",
+  "game": "Illinois Fighting Illini at Missouri Tigers",
+  "time": "2026-12-21T00:30:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Missouri Tigers",
+  "line": null,
+  "team": "Missouri Tigers",
+  "point": null,
+  "book": "draftkings",
+  "bookName": "DraftKings",
+  "flaggedAt": "2026-12-20T16:19:22+00:00",
+  "price": 1540,
+  "fairPctAtFlag": 6.6,
+  "evPctAtFlag": 8.21,
+  "closeFairPct": 6.6,
+  "closeSource": "LowVig",
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
+  "clvPct": 8.24,
+  "closed": false
+ },
+ {
+  "key": "66dfd08f50f45ef0490f9f72be0697e9|h2h|Loyola (Chi) Ramblers|None",
+  "eventId": "66dfd08f50f45ef0490f9f72be0697e9",
+  "sport": "NCAAB",
+  "game": "Nevada Wolf Pack at Loyola (Chi) Ramblers",
+  "time": "2026-12-21T01:30:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Loyola (Chi) Ramblers",
+  "line": null,
+  "team": "Loyola (Chi) Ramblers",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-20T16:19:22+00:00",
+  "price": 310,
+  "fairPctAtFlag": 26.0,
+  "evPctAtFlag": 6.41,
+  "closeFairPct": 26.0,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-20T16:19:22+00:00",
+  "clvPct": 6.6,
+  "closed": false
  }
 ]
