@@ -63129,10 +63129,10 @@
   "price": -115,
   "fairPctAtFlag": 55.9,
   "evPctAtFlag": 4.44,
-  "closeFairPct": 54.2,
+  "closeFairPct": 53.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-20T19:56:58+00:00",
-  "clvPct": 1.33,
+  "closeSeenAt": "2026-12-21T16:05:16+00:00",
+  "clvPct": -0.73,
   "closed": false
  },
  {
@@ -63156,7 +63156,7 @@
   "evPctAtFlag": 4.81,
   "closeFairPct": 60.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-20T19:56:58+00:00",
+  "closeSeenAt": "2026-12-21T16:05:16+00:00",
   "clvPct": 3.03,
   "closed": false
  },
@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 42.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-20T19:56:58+00:00",
+  "closeSeenAt": "2026-12-21T16:05:16+00:00",
   "clvPct": 24.49,
   "closed": false
  },
@@ -63679,10 +63679,10 @@
   "price": -104,
   "fairPctAtFlag": 55.4,
   "evPctAtFlag": 8.66,
-  "closeFairPct": 58.2,
+  "closeFairPct": 58.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-20T19:56:58+00:00",
-  "clvPct": 14.16,
+  "closeSeenAt": "2026-12-21T16:05:16+00:00",
+  "clvPct": 13.77,
   "closed": false
  },
  {
@@ -63706,7 +63706,7 @@
   "evPctAtFlag": 7.12,
   "closeFairPct": 64.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-20T19:56:58+00:00",
+  "closeSeenAt": "2026-12-21T16:05:16+00:00",
   "clvPct": 13.33,
   "closed": false
  },
@@ -63731,7 +63731,7 @@
   "evPctAtFlag": 7.69,
   "closeFairPct": 68.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-20T19:56:58+00:00",
+  "closeSeenAt": "2026-12-21T16:05:16+00:00",
   "clvPct": 6.45,
   "closed": false
  },
@@ -63756,7 +63756,7 @@
   "evPctAtFlag": 8.63,
   "closeFairPct": 54.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-20T19:56:58+00:00",
+  "closeSeenAt": "2026-12-21T16:05:16+00:00",
   "clvPct": 15.08,
   "closed": false
  },
@@ -64083,7 +64083,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-20T19:56:58+00:00",
   "clvPct": 13.28,
-  "closed": false
+  "closed": true
  },
  {
   "key": "b34897a0368d570291d44e176c0c2331|h2h|Minnesota Vikings|None",
@@ -64108,7 +64108,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-20T19:56:58+00:00",
   "clvPct": 8.02,
-  "closed": false
+  "closed": true
  },
  {
   "key": "88205a7c65a254c1bbb2729cd125dc05|h2h|Northwestern St Demons|None",
@@ -64233,7 +64233,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-20T19:56:58+00:00",
   "clvPct": 10.94,
-  "closed": false
+  "closed": true
  },
  {
   "key": "68a4f15bd92b2fba6805710e62db9180|h2h|Marshall Thundering Herd|None",
@@ -64256,7 +64256,7 @@
   "evPctAtFlag": 4.53,
   "closeFairPct": 61.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-20T19:56:58+00:00",
+  "closeSeenAt": "2026-12-21T16:05:16+00:00",
   "clvPct": 9.71,
   "closed": false
  },
@@ -64783,7 +64783,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-20T19:56:58+00:00",
   "clvPct": 3.39,
-  "closed": false
+  "closed": true
  },
  {
   "key": "9f507007b9c0a7082c1471a5fa841336|h2h|Denver Broncos|None",
@@ -64808,7 +64808,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-20T19:56:58+00:00",
   "clvPct": 4.74,
-  "closed": false
+  "closed": true
  },
  {
   "key": "19720efd136dd38aac24f0a2d023c57d|h2h|SIU-Edwardsville Cougars|None",
@@ -64979,10 +64979,10 @@
   "price": -345,
   "fairPctAtFlag": 81.5,
   "evPctAtFlag": 5.14,
-  "closeFairPct": 81.5,
+  "closeFairPct": 81.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-20T19:56:58+00:00",
-  "clvPct": 5.12,
+  "closeSeenAt": "2026-12-21T16:05:16+00:00",
+  "clvPct": 4.99,
   "closed": false
  },
  {
@@ -65004,10 +65004,10 @@
   "price": -295,
   "fairPctAtFlag": 78.2,
   "evPctAtFlag": 4.67,
-  "closeFairPct": 78.2,
+  "closeFairPct": 77.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-20T19:56:58+00:00",
-  "clvPct": 4.71,
+  "closeSeenAt": "2026-12-21T16:05:16+00:00",
+  "clvPct": 3.77,
   "closed": false
  },
  {
@@ -65029,10 +65029,10 @@
   "price": -205,
   "fairPctAtFlag": 72.8,
   "evPctAtFlag": 8.3,
-  "closeFairPct": 73.9,
+  "closeFairPct": 75.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-20T19:56:58+00:00",
-  "clvPct": 9.95,
+  "closeSeenAt": "2026-12-21T16:05:16+00:00",
+  "clvPct": 11.73,
   "closed": false
  },
  {
@@ -65056,7 +65056,7 @@
   "evPctAtFlag": 5.12,
   "closeFairPct": 56.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-20T19:56:58+00:00",
+  "closeSeenAt": "2026-12-21T16:05:16+00:00",
   "clvPct": 8.53,
   "closed": false
  },
@@ -65583,7 +65583,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-20T19:56:58+00:00",
   "clvPct": 5.0,
-  "closed": false
+  "closed": true
  },
  {
   "key": "f065cbe4838e897ec6b8c5dabc8b8c64|h2h|Utah Tech Trailblazers|None",
@@ -65608,7 +65608,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-20T19:56:58+00:00",
   "clvPct": 7.31,
-  "closed": false
+  "closed": true
  },
  {
   "key": "24552395aea48129184bccf0620fdb28|h2h|Missouri Tigers|None",
@@ -65633,7 +65633,7 @@
   "closeSource": "LowVig",
   "closeSeenAt": "2026-12-20T19:56:58+00:00",
   "clvPct": 8.24,
-  "closed": false
+  "closed": true
  },
  {
   "key": "66dfd08f50f45ef0490f9f72be0697e9|h2h|Loyola (Chi) Ramblers|None",
@@ -65658,7 +65658,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-20T19:56:58+00:00",
   "clvPct": 11.11,
-  "closed": false
+  "closed": true
  },
  {
   "key": "5931eee49f5f2656a5344e1388a68816|h2h|Atlanta Falcons|None",
@@ -65733,7 +65733,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-20T19:56:58+00:00",
   "clvPct": 4.22,
-  "closed": false
+  "closed": true
  },
  {
   "key": "f5423e39cf96d0eb350cd818dc3b1edf|h2h|San Diego Toreros|None",
@@ -65758,6 +65758,156 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-20T19:56:58+00:00",
   "clvPct": 4.55,
+  "closed": true
+ },
+ {
+  "key": "20dbaf424b47ec93aa4ec5bcaac01132|h2h|Eastern Kentucky Colonels|None",
+  "eventId": "20dbaf424b47ec93aa4ec5bcaac01132",
+  "sport": "NCAAB",
+  "game": "Eastern Kentucky Colonels at Air Force Falcons",
+  "time": "2026-12-21T20:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Eastern Kentucky Colonels",
+  "line": null,
+  "team": "Eastern Kentucky Colonels",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-21T16:05:16+00:00",
+  "price": 260,
+  "fairPctAtFlag": 30.4,
+  "evPctAtFlag": 9.36,
+  "closeFairPct": 30.4,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-21T16:05:16+00:00",
+  "clvPct": 9.44,
+  "closed": false
+ },
+ {
+  "key": "8a2e0d350244f7edb9fe1c082392d5df|h2h|Bucknell Bison|None",
+  "eventId": "8a2e0d350244f7edb9fe1c082392d5df",
+  "sport": "NCAAB",
+  "game": "Bucknell Bison at Hofstra Pride",
+  "time": "2026-12-22T00:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Bucknell Bison",
+  "line": null,
+  "team": "Bucknell Bison",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-21T16:05:16+00:00",
+  "price": 250,
+  "fairPctAtFlag": 30.1,
+  "evPctAtFlag": 5.32,
+  "closeFairPct": 30.1,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-21T16:05:16+00:00",
+  "clvPct": 5.35,
+  "closed": false
+ },
+ {
+  "key": "409063543765398c8f1909f69503c4fe|h2h|Lafayette Leopards|None",
+  "eventId": "409063543765398c8f1909f69503c4fe",
+  "sport": "NCAAB",
+  "game": "Lafayette Leopards at Richmond Spiders",
+  "time": "2026-12-22T00:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Lafayette Leopards",
+  "line": null,
+  "team": "Lafayette Leopards",
+  "point": null,
+  "book": "fanduel",
+  "bookName": "FanDuel",
+  "flaggedAt": "2026-12-21T16:05:16+00:00",
+  "price": 760,
+  "fairPctAtFlag": 12.1,
+  "evPctAtFlag": 4.17,
+  "closeFairPct": 12.1,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-21T16:05:16+00:00",
+  "clvPct": 4.06,
+  "closed": false
+ },
+ {
+  "key": "cb8922b3ac0e004b0dbf29e5bf98509e|h2h|Sacramento Kings|None",
+  "eventId": "cb8922b3ac0e004b0dbf29e5bf98509e",
+  "sport": "NBA",
+  "game": "Sacramento Kings at Orlando Magic",
+  "time": "2026-12-22T00:10:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Sacramento Kings",
+  "line": null,
+  "team": "Sacramento Kings",
+  "point": null,
+  "book": "betmgm",
+  "bookName": "BetMGM",
+  "flaggedAt": "2026-12-21T16:05:16+00:00",
+  "price": 425,
+  "fairPctAtFlag": 20.3,
+  "evPctAtFlag": 6.71,
+  "closeFairPct": 20.3,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-21T16:05:16+00:00",
+  "clvPct": 6.57,
+  "closed": false
+ },
+ {
+  "key": "54cb60b92a5804d863119d56d0448c86|h2h|East Texas A&M Lions|None",
+  "eventId": "54cb60b92a5804d863119d56d0448c86",
+  "sport": "NCAAB",
+  "game": "McNeese Cowboys at East Texas A&M Lions",
+  "time": "2026-12-22T00:30:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "East Texas A&M Lions",
+  "line": null,
+  "team": "East Texas A&M Lions",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-21T16:05:16+00:00",
+  "price": 480,
+  "fairPctAtFlag": 18.1,
+  "evPctAtFlag": 4.98,
+  "closeFairPct": 18.1,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-21T16:05:16+00:00",
+  "clvPct": 4.98,
+  "closed": false
+ },
+ {
+  "key": "f290dd1d90896d25e7700c5440891d87|h2h|Green Bay Phoenix|None",
+  "eventId": "f290dd1d90896d25e7700c5440891d87",
+  "sport": "NCAAB",
+  "game": "Green Bay Phoenix at South Dakota St Jackrabbits",
+  "time": "2026-12-22T01:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Green Bay Phoenix",
+  "line": null,
+  "team": "Green Bay Phoenix",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-21T16:05:16+00:00",
+  "price": 210,
+  "fairPctAtFlag": 33.7,
+  "evPctAtFlag": 4.41,
+  "closeFairPct": 33.7,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-21T16:05:16+00:00",
+  "clvPct": 4.47,
   "closed": false
  }
 ]
