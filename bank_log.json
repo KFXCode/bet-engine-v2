@@ -63131,7 +63131,7 @@
   "evPctAtFlag": 4.44,
   "closeFairPct": 52.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T16:05:19+00:00",
+  "closeSeenAt": "2026-12-22T21:23:41+00:00",
   "clvPct": -1.66,
   "closed": false
  },
@@ -63156,7 +63156,7 @@
   "evPctAtFlag": 4.81,
   "closeFairPct": 59.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T16:05:19+00:00",
+  "closeSeenAt": "2026-12-22T21:23:41+00:00",
   "clvPct": 2.34,
   "closed": false
  },
@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 42.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T16:05:19+00:00",
+  "closeSeenAt": "2026-12-22T21:23:41+00:00",
   "clvPct": 24.49,
   "closed": false
  },
@@ -63681,7 +63681,7 @@
   "evPctAtFlag": 8.66,
   "closeFairPct": 58.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T16:05:19+00:00",
+  "closeSeenAt": "2026-12-22T21:23:41+00:00",
   "clvPct": 14.16,
   "closed": false
  },
@@ -63706,7 +63706,7 @@
   "evPctAtFlag": 7.12,
   "closeFairPct": 64.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T16:05:19+00:00",
+  "closeSeenAt": "2026-12-22T21:23:41+00:00",
   "clvPct": 13.33,
   "closed": false
  },
@@ -63731,7 +63731,7 @@
   "evPctAtFlag": 7.69,
   "closeFairPct": 67.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T16:05:19+00:00",
+  "closeSeenAt": "2026-12-22T21:23:41+00:00",
   "clvPct": 5.05,
   "closed": false
  },
@@ -63754,10 +63754,10 @@
   "price": 110,
   "fairPctAtFlag": 51.7,
   "evPctAtFlag": 8.63,
-  "closeFairPct": 53.9,
+  "closeFairPct": 54.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T16:05:19+00:00",
-  "clvPct": 13.19,
+  "closeSeenAt": "2026-12-22T21:23:41+00:00",
+  "clvPct": 14.45,
   "closed": false
  },
  {
@@ -64256,7 +64256,7 @@
   "evPctAtFlag": 4.53,
   "closeFairPct": 60.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T16:05:19+00:00",
+  "closeSeenAt": "2026-12-22T21:23:41+00:00",
   "clvPct": 7.04,
   "closed": false
  },
@@ -65004,10 +65004,10 @@
   "price": -295,
   "fairPctAtFlag": 78.2,
   "evPctAtFlag": 4.67,
-  "closeFairPct": 78.2,
+  "closeFairPct": 79.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T16:05:19+00:00",
-  "clvPct": 4.71,
+  "closeSeenAt": "2026-12-22T21:23:41+00:00",
+  "clvPct": 6.85,
   "closed": false
  },
  {
@@ -65029,10 +65029,10 @@
   "price": -205,
   "fairPctAtFlag": 72.8,
   "evPctAtFlag": 8.3,
-  "closeFairPct": 75.1,
+  "closeFairPct": 75.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T16:05:19+00:00",
-  "clvPct": 11.73,
+  "closeSeenAt": "2026-12-22T21:23:41+00:00",
+  "clvPct": 12.18,
   "closed": false
  },
  {
@@ -65056,7 +65056,7 @@
   "evPctAtFlag": 5.12,
   "closeFairPct": 56.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T16:05:19+00:00",
+  "closeSeenAt": "2026-12-22T21:23:41+00:00",
   "clvPct": 8.53,
   "closed": false
  },
@@ -65983,7 +65983,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-22T16:05:19+00:00",
   "clvPct": 5.28,
-  "closed": false
+  "closed": true
  },
  {
   "key": "1aa18f4d688382ac9ffef3adb8cb30d5|h2h|Tenn-Martin Skyhawks|None",
@@ -66008,7 +66008,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-22T16:05:19+00:00",
   "clvPct": 5.04,
-  "closed": false
+  "closed": true
  },
  {
   "key": "bf22758383fe397933f5dbe2af08bd74|h2h|Texas Southern Tigers|None",
@@ -66033,7 +66033,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-22T16:05:19+00:00",
   "clvPct": 8.9,
-  "closed": false
+  "closed": true
  },
  {
   "key": "f190d4047c9ca5dc5733ea8e8817b723|h2h|Jackson St Tigers|None",
@@ -66058,7 +66058,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-22T16:05:19+00:00",
   "clvPct": 5.4,
-  "closed": false
+  "closed": true
  },
  {
   "key": "fe5f07db6ae9c756cd9a46dc5b47cc8a|h2h|Arkansas-Little Rock Trojans|None",
@@ -66079,10 +66079,10 @@
   "price": 1300,
   "fairPctAtFlag": 7.8,
   "evPctAtFlag": 8.82,
-  "closeFairPct": 7.8,
+  "closeFairPct": 7.6,
   "closeSource": "LowVig",
-  "closeSeenAt": "2026-12-22T16:05:19+00:00",
-  "clvPct": 9.2,
+  "closeSeenAt": "2026-12-22T21:23:41+00:00",
+  "clvPct": 6.4,
   "closed": false
  },
  {
@@ -66106,8 +66106,33 @@
   "evPctAtFlag": 7.63,
   "closeFairPct": 7.1,
   "closeSource": "LowVig",
-  "closeSeenAt": "2026-12-22T16:05:19+00:00",
+  "closeSeenAt": "2026-12-22T21:23:41+00:00",
   "clvPct": 7.92,
+  "closed": false
+ },
+ {
+  "key": "61ecd1755df3a06d4fb1bfdc43b677a7|h2h|St. Thomas (MN) Tommies|None",
+  "eventId": "61ecd1755df3a06d4fb1bfdc43b677a7",
+  "sport": "NCAAB",
+  "game": "St. Thomas (MN) Tommies at Stanford Cardinal",
+  "time": "2026-12-23T01:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "St. Thomas (MN) Tommies",
+  "line": null,
+  "team": "St. Thomas (MN) Tommies",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-22T21:23:41+00:00",
+  "price": 420,
+  "fairPctAtFlag": 20.1,
+  "evPctAtFlag": 4.54,
+  "closeFairPct": 20.1,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-22T21:23:41+00:00",
+  "clvPct": 4.52,
   "closed": false
  }
 ]
