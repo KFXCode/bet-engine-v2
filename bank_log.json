@@ -63131,7 +63131,7 @@
   "evPctAtFlag": 4.44,
   "closeFairPct": 52.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T21:23:41+00:00",
+  "closeSeenAt": "2026-12-22T22:50:23+00:00",
   "clvPct": -1.66,
   "closed": false
  },
@@ -63156,7 +63156,7 @@
   "evPctAtFlag": 4.81,
   "closeFairPct": 59.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T21:23:41+00:00",
+  "closeSeenAt": "2026-12-22T22:50:23+00:00",
   "clvPct": 2.34,
   "closed": false
  },
@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 42.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T21:23:41+00:00",
+  "closeSeenAt": "2026-12-22T22:50:23+00:00",
   "clvPct": 24.49,
   "closed": false
  },
@@ -63679,10 +63679,10 @@
   "price": -104,
   "fairPctAtFlag": 55.4,
   "evPctAtFlag": 8.66,
-  "closeFairPct": 58.2,
+  "closeFairPct": 58.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T21:23:41+00:00",
-  "clvPct": 14.16,
+  "closeSeenAt": "2026-12-22T22:50:23+00:00",
+  "clvPct": 14.95,
   "closed": false
  },
  {
@@ -63706,7 +63706,7 @@
   "evPctAtFlag": 7.12,
   "closeFairPct": 64.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T21:23:41+00:00",
+  "closeSeenAt": "2026-12-22T22:50:23+00:00",
   "clvPct": 13.33,
   "closed": false
  },
@@ -63731,7 +63731,7 @@
   "evPctAtFlag": 7.69,
   "closeFairPct": 67.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T21:23:41+00:00",
+  "closeSeenAt": "2026-12-22T22:50:23+00:00",
   "clvPct": 5.05,
   "closed": false
  },
@@ -63756,7 +63756,7 @@
   "evPctAtFlag": 8.63,
   "closeFairPct": 54.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T21:23:41+00:00",
+  "closeSeenAt": "2026-12-22T22:50:23+00:00",
   "clvPct": 14.45,
   "closed": false
  },
@@ -64256,7 +64256,7 @@
   "evPctAtFlag": 4.53,
   "closeFairPct": 60.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T21:23:41+00:00",
+  "closeSeenAt": "2026-12-22T22:50:23+00:00",
   "clvPct": 7.04,
   "closed": false
  },
@@ -65008,7 +65008,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-22T21:23:41+00:00",
   "clvPct": 6.85,
-  "closed": false
+  "closed": true
  },
  {
   "key": "d677fdea16b36a6b8db435d9decff508|h2h|Washington Huskies|None",
@@ -65031,7 +65031,7 @@
   "evPctAtFlag": 8.3,
   "closeFairPct": 75.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T21:23:41+00:00",
+  "closeSeenAt": "2026-12-22T22:50:23+00:00",
   "clvPct": 12.18,
   "closed": false
  },
@@ -65056,7 +65056,7 @@
   "evPctAtFlag": 5.12,
   "closeFairPct": 56.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T21:23:41+00:00",
+  "closeSeenAt": "2026-12-22T22:50:23+00:00",
   "clvPct": 8.53,
   "closed": false
  },
@@ -66081,7 +66081,7 @@
   "evPctAtFlag": 8.82,
   "closeFairPct": 7.6,
   "closeSource": "LowVig",
-  "closeSeenAt": "2026-12-22T21:23:41+00:00",
+  "closeSeenAt": "2026-12-22T22:50:23+00:00",
   "clvPct": 6.4,
   "closed": false
  },
@@ -66106,7 +66106,7 @@
   "evPctAtFlag": 7.63,
   "closeFairPct": 7.1,
   "closeSource": "LowVig",
-  "closeSeenAt": "2026-12-22T21:23:41+00:00",
+  "closeSeenAt": "2026-12-22T22:50:23+00:00",
   "clvPct": 7.92,
   "closed": false
  },
@@ -66129,10 +66129,10 @@
   "price": 420,
   "fairPctAtFlag": 20.1,
   "evPctAtFlag": 4.54,
-  "closeFairPct": 20.1,
+  "closeFairPct": 19.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T21:23:41+00:00",
-  "clvPct": 4.52,
+  "closeSeenAt": "2026-12-22T22:50:23+00:00",
+  "clvPct": 1.92,
   "closed": false
  }
 ]
