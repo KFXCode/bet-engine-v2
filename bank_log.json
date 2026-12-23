@@ -63131,7 +63131,7 @@
   "evPctAtFlag": 4.44,
   "closeFairPct": 52.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T22:50:23+00:00",
+  "closeSeenAt": "2026-12-23T02:58:42+00:00",
   "clvPct": -1.66,
   "closed": false
  },
@@ -63156,7 +63156,7 @@
   "evPctAtFlag": 4.81,
   "closeFairPct": 59.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T22:50:23+00:00",
+  "closeSeenAt": "2026-12-23T02:58:42+00:00",
   "clvPct": 2.34,
   "closed": false
  },
@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 42.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T22:50:23+00:00",
+  "closeSeenAt": "2026-12-23T02:58:42+00:00",
   "clvPct": 24.49,
   "closed": false
  },
@@ -63681,7 +63681,7 @@
   "evPctAtFlag": 8.66,
   "closeFairPct": 58.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T22:50:23+00:00",
+  "closeSeenAt": "2026-12-23T02:58:42+00:00",
   "clvPct": 14.95,
   "closed": false
  },
@@ -63706,7 +63706,7 @@
   "evPctAtFlag": 7.12,
   "closeFairPct": 64.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T22:50:23+00:00",
+  "closeSeenAt": "2026-12-23T02:58:42+00:00",
   "clvPct": 13.33,
   "closed": false
  },
@@ -63731,7 +63731,7 @@
   "evPctAtFlag": 7.69,
   "closeFairPct": 67.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T22:50:23+00:00",
+  "closeSeenAt": "2026-12-23T02:58:42+00:00",
   "clvPct": 5.05,
   "closed": false
  },
@@ -63756,7 +63756,7 @@
   "evPctAtFlag": 8.63,
   "closeFairPct": 54.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T22:50:23+00:00",
+  "closeSeenAt": "2026-12-23T02:58:42+00:00",
   "clvPct": 14.45,
   "closed": false
  },
@@ -64256,7 +64256,7 @@
   "evPctAtFlag": 4.53,
   "closeFairPct": 60.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T22:50:23+00:00",
+  "closeSeenAt": "2026-12-23T02:58:42+00:00",
   "clvPct": 7.04,
   "closed": false
  },
@@ -65033,7 +65033,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-22T22:50:23+00:00",
   "clvPct": 12.18,
-  "closed": false
+  "closed": true
  },
  {
   "key": "e69eb022c3cc916714a48e311539e72e|h2h|Northwestern Wildcats|None",
@@ -65056,7 +65056,7 @@
   "evPctAtFlag": 5.12,
   "closeFairPct": 56.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-22T22:50:23+00:00",
+  "closeSeenAt": "2026-12-23T02:58:42+00:00",
   "clvPct": 8.53,
   "closed": false
  },
@@ -66083,7 +66083,7 @@
   "closeSource": "LowVig",
   "closeSeenAt": "2026-12-22T22:50:23+00:00",
   "clvPct": 6.4,
-  "closed": false
+  "closed": true
  },
  {
   "key": "1726af524e175a7b5db408bd2e184440|h2h|Harvard Crimson|None",
@@ -66108,7 +66108,7 @@
   "closeSource": "LowVig",
   "closeSeenAt": "2026-12-22T22:50:23+00:00",
   "clvPct": 7.92,
-  "closed": false
+  "closed": true
  },
  {
   "key": "61ecd1755df3a06d4fb1bfdc43b677a7|h2h|St. Thomas (MN) Tommies|None",
@@ -66133,6 +66133,81 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-22T22:50:23+00:00",
   "clvPct": 1.92,
+  "closed": true
+ },
+ {
+  "key": "c1b1c97cb9335f319d1636e418f92e57|h2h|UC Davis Aggies|None",
+  "eventId": "c1b1c97cb9335f319d1636e418f92e57",
+  "sport": "NCAAB",
+  "game": "UC Davis Aggies at Seattle Redhawks",
+  "time": "2026-12-23T03:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "UC Davis Aggies",
+  "line": null,
+  "team": "UC Davis Aggies",
+  "point": null,
+  "book": "draftkings",
+  "bookName": "DraftKings",
+  "flaggedAt": "2026-12-23T02:58:42+00:00",
+  "price": 1160,
+  "fairPctAtFlag": 8.6,
+  "evPctAtFlag": 8.14,
+  "closeFairPct": 8.6,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-23T02:58:42+00:00",
+  "clvPct": 8.36,
+  "closed": false
+ },
+ {
+  "key": "29f48346f66ef6cd9d2bb37e496a54ce|h2h|Butler Bulldogs|None",
+  "eventId": "29f48346f66ef6cd9d2bb37e496a54ce",
+  "sport": "NCAAB",
+  "game": "Marquette Golden Eagles at Butler Bulldogs",
+  "time": "2026-12-23T23:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Butler Bulldogs",
+  "line": null,
+  "team": "Butler Bulldogs",
+  "point": null,
+  "book": "fanduel",
+  "bookName": "FanDuel",
+  "flaggedAt": "2026-12-23T02:58:42+00:00",
+  "price": 310,
+  "fairPctAtFlag": 26.7,
+  "evPctAtFlag": 9.54,
+  "closeFairPct": 26.7,
+  "closeSource": "LowVig",
+  "closeSeenAt": "2026-12-23T02:58:42+00:00",
+  "clvPct": 9.47,
+  "closed": false
+ },
+ {
+  "key": "3eb19fa8502a3b23ef67e3c16973e0d2|h2h|Idaho Vandals|None",
+  "eventId": "3eb19fa8502a3b23ef67e3c16973e0d2",
+  "sport": "NCAAB",
+  "game": "Idaho Vandals at Arizona St Sun Devils",
+  "time": "2026-12-24T01:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Idaho Vandals",
+  "line": null,
+  "team": "Idaho Vandals",
+  "point": null,
+  "book": "fanduel",
+  "bookName": "FanDuel",
+  "flaggedAt": "2026-12-23T02:58:42+00:00",
+  "price": 2000,
+  "fairPctAtFlag": 5.1,
+  "evPctAtFlag": 6.69,
+  "closeFairPct": 5.1,
+  "closeSource": "LowVig",
+  "closeSeenAt": "2026-12-23T02:58:42+00:00",
+  "clvPct": 7.1,
   "closed": false
  }
 ]
