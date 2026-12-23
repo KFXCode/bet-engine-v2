@@ -63129,10 +63129,10 @@
   "price": -115,
   "fairPctAtFlag": 55.9,
   "evPctAtFlag": 4.44,
-  "closeFairPct": 52.6,
+  "closeFairPct": 52.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-23T02:58:42+00:00",
-  "clvPct": -1.66,
+  "closeSeenAt": "2026-12-23T16:05:39+00:00",
+  "clvPct": -2.03,
   "closed": false
  },
  {
@@ -63156,7 +63156,7 @@
   "evPctAtFlag": 4.81,
   "closeFairPct": 59.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-23T02:58:42+00:00",
+  "closeSeenAt": "2026-12-23T16:05:39+00:00",
   "clvPct": 2.34,
   "closed": false
  },
@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 42.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-23T02:58:42+00:00",
+  "closeSeenAt": "2026-12-23T16:05:39+00:00",
   "clvPct": 24.49,
   "closed": false
  },
@@ -63679,10 +63679,10 @@
   "price": -104,
   "fairPctAtFlag": 55.4,
   "evPctAtFlag": 8.66,
-  "closeFairPct": 58.6,
+  "closeFairPct": 63.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-23T02:58:42+00:00",
-  "clvPct": 14.95,
+  "closeSeenAt": "2026-12-23T16:05:39+00:00",
+  "clvPct": 24.95,
   "closed": false
  },
  {
@@ -63704,10 +63704,10 @@
   "price": -134,
   "fairPctAtFlag": 61.3,
   "evPctAtFlag": 7.12,
-  "closeFairPct": 64.9,
+  "closeFairPct": 65.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-23T02:58:42+00:00",
-  "clvPct": 13.33,
+  "closeSeenAt": "2026-12-23T16:05:39+00:00",
+  "clvPct": 13.51,
   "closed": false
  },
  {
@@ -63729,10 +63729,10 @@
   "price": -182,
   "fairPctAtFlag": 69.5,
   "evPctAtFlag": 7.69,
-  "closeFairPct": 67.8,
+  "closeFairPct": 68.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-23T02:58:42+00:00",
-  "clvPct": 5.05,
+  "closeSeenAt": "2026-12-23T16:05:39+00:00",
+  "clvPct": 6.14,
   "closed": false
  },
  {
@@ -63756,7 +63756,7 @@
   "evPctAtFlag": 8.63,
   "closeFairPct": 54.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-23T02:58:42+00:00",
+  "closeSeenAt": "2026-12-23T16:05:39+00:00",
   "clvPct": 14.45,
   "closed": false
  },
@@ -64256,7 +64256,7 @@
   "evPctAtFlag": 4.53,
   "closeFairPct": 60.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-23T02:58:42+00:00",
+  "closeSeenAt": "2026-12-23T16:05:39+00:00",
   "clvPct": 7.04,
   "closed": false
  },
@@ -65054,10 +65054,10 @@
   "price": -109,
   "fairPctAtFlag": 54.8,
   "evPctAtFlag": 5.12,
-  "closeFairPct": 56.6,
+  "closeFairPct": 56.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-23T02:58:42+00:00",
-  "clvPct": 8.53,
+  "closeSeenAt": "2026-12-23T16:05:39+00:00",
+  "clvPct": 8.33,
   "closed": false
  },
  {
@@ -66158,7 +66158,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-23T02:58:42+00:00",
   "clvPct": 8.36,
-  "closed": false
+  "closed": true
  },
  {
   "key": "29f48346f66ef6cd9d2bb37e496a54ce|h2h|Butler Bulldogs|None",
@@ -66179,10 +66179,10 @@
   "price": 310,
   "fairPctAtFlag": 26.7,
   "evPctAtFlag": 9.54,
-  "closeFairPct": 26.7,
-  "closeSource": "LowVig",
-  "closeSeenAt": "2026-12-23T02:58:42+00:00",
-  "clvPct": 9.47,
+  "closeFairPct": 24.9,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-23T16:05:39+00:00",
+  "clvPct": 2.09,
   "closed": false
  },
  {
@@ -66206,8 +66206,33 @@
   "evPctAtFlag": 6.69,
   "closeFairPct": 5.1,
   "closeSource": "LowVig",
-  "closeSeenAt": "2026-12-23T02:58:42+00:00",
+  "closeSeenAt": "2026-12-23T16:05:39+00:00",
   "clvPct": 7.1,
+  "closed": false
+ },
+ {
+  "key": "eb0ecf30584c1b24bc08a8b7cbbfbeb0|h2h|SE Louisiana Lions|None",
+  "eventId": "eb0ecf30584c1b24bc08a8b7cbbfbeb0",
+  "sport": "NCAAB",
+  "game": "SE Louisiana Lions at Dayton Flyers",
+  "time": "2026-12-24T00:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "SE Louisiana Lions",
+  "line": null,
+  "team": "SE Louisiana Lions",
+  "point": null,
+  "book": "espnbet",
+  "bookName": "ESPN Bet",
+  "flaggedAt": "2026-12-23T16:05:39+00:00",
+  "price": 1300,
+  "fairPctAtFlag": 7.8,
+  "evPctAtFlag": 8.82,
+  "closeFairPct": 7.8,
+  "closeSource": "LowVig",
+  "closeSeenAt": "2026-12-23T16:05:39+00:00",
+  "clvPct": 9.2,
   "closed": false
  }
 ]
