@@ -63154,10 +63154,10 @@
   "price": -140,
   "fairPctAtFlag": 61.1,
   "evPctAtFlag": 4.81,
-  "closeFairPct": 62.2,
+  "closeFairPct": 59.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-26T19:20:25+00:00",
-  "clvPct": 6.63,
+  "closeSeenAt": "2026-12-26T22:51:04+00:00",
+  "clvPct": 2.34,
   "closed": false
  },
  {
@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 42.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-26T19:20:25+00:00",
+  "closeSeenAt": "2026-12-26T22:51:04+00:00",
   "clvPct": 24.49,
   "closed": false
  },
@@ -63733,7 +63733,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-26T19:20:25+00:00",
   "clvPct": 13.42,
-  "closed": false
+  "closed": true
  },
  {
   "key": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d|h2h|Clemson Tigers|None",
@@ -63754,10 +63754,10 @@
   "price": 110,
   "fairPctAtFlag": 51.7,
   "evPctAtFlag": 8.63,
-  "closeFairPct": 54.7,
+  "closeFairPct": 54.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-26T19:20:25+00:00",
-  "clvPct": 14.87,
+  "closeSeenAt": "2026-12-26T22:51:04+00:00",
+  "clvPct": 15.08,
   "closed": false
  },
  {
@@ -64258,7 +64258,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-26T19:20:25+00:00",
   "clvPct": 20.0,
-  "closed": false
+  "closed": true
  },
  {
   "key": "798cf1352b1354c04de9b1744fefec97|h2h|UT Rio Grande Valley Vaqueros|None",
@@ -66331,7 +66331,7 @@
   "evPctAtFlag": 4.18,
   "closeFairPct": 29.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-26T19:20:25+00:00",
+  "closeSeenAt": "2026-12-26T22:51:04+00:00",
   "clvPct": 4.3,
   "closed": false
  }
