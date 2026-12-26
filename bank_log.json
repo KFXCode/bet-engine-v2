@@ -63154,10 +63154,10 @@
   "price": -140,
   "fairPctAtFlag": 61.1,
   "evPctAtFlag": 4.81,
-  "closeFairPct": 63.1,
+  "closeFairPct": 62.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-26T16:05:13+00:00",
-  "clvPct": 8.17,
+  "closeSeenAt": "2026-12-26T19:20:25+00:00",
+  "clvPct": 6.63,
   "closed": false
  },
  {
@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 42.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-26T16:05:13+00:00",
+  "closeSeenAt": "2026-12-26T19:20:25+00:00",
   "clvPct": 24.49,
   "closed": false
  },
@@ -63708,7 +63708,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-26T16:05:13+00:00",
   "clvPct": 28.87,
-  "closed": false
+  "closed": true
  },
  {
   "key": "81b0c9d71581164c4ad3a7649eb2eb90|h2h|North Carolina Tar Heels|None",
@@ -63729,10 +63729,10 @@
   "price": -182,
   "fairPctAtFlag": 69.5,
   "evPctAtFlag": 7.69,
-  "closeFairPct": 72.4,
+  "closeFairPct": 73.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-26T16:05:13+00:00",
-  "clvPct": 12.18,
+  "closeSeenAt": "2026-12-26T19:20:25+00:00",
+  "clvPct": 13.42,
   "closed": false
  },
  {
@@ -63756,7 +63756,7 @@
   "evPctAtFlag": 8.63,
   "closeFairPct": 54.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-26T16:05:13+00:00",
+  "closeSeenAt": "2026-12-26T19:20:25+00:00",
   "clvPct": 14.87,
   "closed": false
  },
@@ -64254,10 +64254,10 @@
   "price": -129,
   "fairPctAtFlag": 58.9,
   "evPctAtFlag": 4.53,
-  "closeFairPct": 62.8,
+  "closeFairPct": 67.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-26T16:05:13+00:00",
-  "clvPct": 11.48,
+  "closeSeenAt": "2026-12-26T19:20:25+00:00",
+  "clvPct": 20.0,
   "closed": false
  },
  {
@@ -65058,7 +65058,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-26T16:05:13+00:00",
   "clvPct": -4.13,
-  "closed": false
+  "closed": true
  },
  {
   "key": "b5a3f20449e902364f7a57c85db65d2e|h2h|Missouri Tigers|None",
@@ -66331,7 +66331,7 @@
   "evPctAtFlag": 4.18,
   "closeFairPct": 29.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-26T16:05:13+00:00",
+  "closeSeenAt": "2026-12-26T19:20:25+00:00",
   "clvPct": 4.3,
   "closed": false
  }
