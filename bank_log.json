@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 42.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-27T17:30:17+00:00",
+  "closeSeenAt": "2026-12-27T20:34:05+00:00",
   "clvPct": 24.49,
   "closed": false
  },
@@ -63756,7 +63756,7 @@
   "evPctAtFlag": 8.63,
   "closeFairPct": 54.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-27T17:30:17+00:00",
+  "closeSeenAt": "2026-12-27T20:34:05+00:00",
   "clvPct": 15.08,
   "closed": false
  },
@@ -66333,7 +66333,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-27T17:30:17+00:00",
   "clvPct": -16.35,
-  "closed": false
+  "closed": true
  },
  {
   "key": "1d08c42d1c7e9e05aa7999caa59e843d|h2h|Oklahoma City Thunder|None",
@@ -66354,10 +66354,10 @@
   "price": 900,
   "fairPctAtFlag": 10.9,
   "evPctAtFlag": 8.51,
-  "closeFairPct": 10.9,
+  "closeFairPct": 9.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-27T17:30:17+00:00",
-  "clvPct": 9.0,
+  "closeSeenAt": "2026-12-27T20:34:05+00:00",
+  "clvPct": -2.0,
   "closed": false
  },
  {
@@ -66379,10 +66379,10 @@
   "price": 430,
   "fairPctAtFlag": 19.8,
   "evPctAtFlag": 4.81,
-  "closeFairPct": 19.8,
+  "closeFairPct": 22.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-27T17:30:17+00:00",
-  "clvPct": 4.94,
+  "closeSeenAt": "2026-12-27T20:34:05+00:00",
+  "clvPct": 17.13,
   "closed": false
  },
  {
@@ -66404,10 +66404,35 @@
   "price": 420,
   "fairPctAtFlag": 20.5,
   "evPctAtFlag": 6.59,
-  "closeFairPct": 20.5,
+  "closeFairPct": 23.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-27T17:30:17+00:00",
-  "clvPct": 6.6,
+  "closeSeenAt": "2026-12-27T20:34:05+00:00",
+  "clvPct": 21.68,
+  "closed": false
+ },
+ {
+  "key": "6096ed1bf26268622d4bc6f3da0f0c7d|h2h|Charlotte Hornets|None",
+  "eventId": "6096ed1bf26268622d4bc6f3da0f0c7d",
+  "sport": "NBA",
+  "game": "Charlotte Hornets at Miami Heat",
+  "time": "2026-12-27T23:10:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Charlotte Hornets",
+  "line": null,
+  "team": "Charlotte Hornets",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-27T20:34:05+00:00",
+  "price": 360,
+  "fairPctAtFlag": 22.7,
+  "evPctAtFlag": 4.26,
+  "closeFairPct": 22.7,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-27T20:34:05+00:00",
+  "clvPct": 4.42,
   "closed": false
  }
 ]
