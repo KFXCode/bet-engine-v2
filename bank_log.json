@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 42.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-27T20:34:05+00:00",
+  "closeSeenAt": "2026-12-27T21:31:16+00:00",
   "clvPct": 24.49,
   "closed": false
  },
@@ -63756,7 +63756,7 @@
   "evPctAtFlag": 8.63,
   "closeFairPct": 54.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-27T20:34:05+00:00",
+  "closeSeenAt": "2026-12-27T21:31:16+00:00",
   "clvPct": 15.08,
   "closed": false
  },
@@ -66358,7 +66358,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-27T20:34:05+00:00",
   "clvPct": -2.0,
-  "closed": false
+  "closed": true
  },
  {
   "key": "0bc6f06ce733090aebc162502efa0d7d|h2h|Brooklyn Nets|None",
@@ -66381,7 +66381,7 @@
   "evPctAtFlag": 4.81,
   "closeFairPct": 22.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-27T20:34:05+00:00",
+  "closeSeenAt": "2026-12-27T21:31:16+00:00",
   "clvPct": 17.13,
   "closed": false
  },
@@ -66404,10 +66404,10 @@
   "price": 420,
   "fairPctAtFlag": 20.5,
   "evPctAtFlag": 6.59,
-  "closeFairPct": 23.4,
+  "closeFairPct": 23.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-27T20:34:05+00:00",
-  "clvPct": 21.68,
+  "closeSeenAt": "2026-12-27T21:31:16+00:00",
+  "clvPct": 20.64,
   "closed": false
  },
  {
@@ -66429,10 +66429,35 @@
   "price": 360,
   "fairPctAtFlag": 22.7,
   "evPctAtFlag": 4.26,
-  "closeFairPct": 22.7,
+  "closeFairPct": 22.5,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-27T20:34:05+00:00",
-  "clvPct": 4.42,
+  "closeSeenAt": "2026-12-27T21:31:16+00:00",
+  "clvPct": 3.5,
+  "closed": false
+ },
+ {
+  "key": "169054107e05e46cd457492d878e90fe|h2h|Indiana Pacers|None",
+  "eventId": "169054107e05e46cd457492d878e90fe",
+  "sport": "NBA",
+  "game": "Indiana Pacers at Denver Nuggets",
+  "time": "2026-12-28T01:10:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Indiana Pacers",
+  "line": null,
+  "team": "Indiana Pacers",
+  "point": null,
+  "book": "fanduel",
+  "bookName": "FanDuel",
+  "flaggedAt": "2026-12-27T21:31:16+00:00",
+  "price": 430,
+  "fairPctAtFlag": 19.8,
+  "evPctAtFlag": 5.08,
+  "closeFairPct": 19.8,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-27T21:31:16+00:00",
+  "clvPct": 4.94,
   "closed": false
  }
 ]
