@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 44.0,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-29T22:50:17+00:00",
+  "closeSeenAt": "2026-12-30T03:04:56+00:00",
   "clvPct": 29.8,
   "closed": false
  },
@@ -66506,7 +66506,7 @@
   "evPctAtFlag": 4.22,
   "closeFairPct": 58.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-29T22:50:17+00:00",
+  "closeSeenAt": "2026-12-30T03:04:56+00:00",
   "clvPct": -2.85,
   "closed": false
  },
@@ -66531,7 +66531,7 @@
   "evPctAtFlag": 7.73,
   "closeFairPct": 72.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-29T22:50:17+00:00",
+  "closeSeenAt": "2026-12-30T03:04:56+00:00",
   "clvPct": 9.46,
   "closed": false
  },
@@ -66556,7 +66556,7 @@
   "evPctAtFlag": 7.96,
   "closeFairPct": 23.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-29T22:50:17+00:00",
+  "closeSeenAt": "2026-12-30T03:04:56+00:00",
   "clvPct": 8.56,
   "closed": false
  },
@@ -66606,7 +66606,7 @@
   "evPctAtFlag": 5.89,
   "closeFairPct": 27.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-29T22:50:17+00:00",
+  "closeSeenAt": "2026-12-30T03:04:56+00:00",
   "clvPct": 6.08,
   "closed": false
  },
@@ -66633,7 +66633,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-29T22:50:17+00:00",
   "clvPct": 3.31,
-  "closed": false
+  "closed": true
  },
  {
   "key": "0e023bf1f7ff2a61820cef4bd15c82ba|h2h|Milwaukee Bucks|None",
@@ -66658,7 +66658,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-29T22:50:17+00:00",
   "clvPct": 3.8,
-  "closed": false
+  "closed": true
  },
  {
   "key": "bf2ce709283431569460ec0071bc947b|h2h|Auburn Tigers|None",
@@ -66681,7 +66681,7 @@
   "evPctAtFlag": 8.03,
   "closeFairPct": 79.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-29T22:50:17+00:00",
+  "closeSeenAt": "2026-12-30T03:04:56+00:00",
   "clvPct": 8.0,
   "closed": false
  },
@@ -66708,7 +66708,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-29T22:50:17+00:00",
   "clvPct": 3.23,
-  "closed": false
+  "closed": true
  },
  {
   "key": "b6d7ce44215aa8fdd9415f3187699695|h2h|Southern Illinois Salukis|None",
@@ -66733,6 +66733,31 @@
   "closeSource": "LowVig",
   "closeSeenAt": "2026-12-29T22:50:17+00:00",
   "clvPct": 6.4,
+  "closed": true
+ },
+ {
+  "key": "836f799712f830b9b358c7b5be9b69ef|h2h|Wofford Terriers|None",
+  "eventId": "836f799712f830b9b358c7b5be9b69ef",
+  "sport": "NCAAB",
+  "game": "Tennessee Tech Golden Eagles at Wofford Terriers",
+  "time": "2026-12-30T23:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Wofford Terriers",
+  "line": null,
+  "team": "Wofford Terriers",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-30T03:04:56+00:00",
+  "price": 425,
+  "fairPctAtFlag": 19.9,
+  "evPctAtFlag": 4.48,
+  "closeFairPct": 19.9,
+  "closeSource": "LowVig",
+  "closeSeenAt": "2026-12-30T03:04:56+00:00",
+  "clvPct": 4.47,
   "closed": false
  }
 ]
