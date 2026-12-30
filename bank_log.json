@@ -63179,10 +63179,10 @@
   "price": 195,
   "fairPctAtFlag": 35.4,
   "evPctAtFlag": 4.46,
-  "closeFairPct": 44.6,
+  "closeFairPct": 43.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-30T21:58:54+00:00",
-  "clvPct": 31.57,
+  "closeSeenAt": "2026-12-30T22:50:15+00:00",
+  "clvPct": 27.15,
   "closed": false
  },
  {
@@ -66531,7 +66531,7 @@
   "evPctAtFlag": 7.73,
   "closeFairPct": 72.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-30T21:58:54+00:00",
+  "closeSeenAt": "2026-12-30T22:50:15+00:00",
   "clvPct": 9.46,
   "closed": false
  },
@@ -66556,7 +66556,7 @@
   "evPctAtFlag": 7.96,
   "closeFairPct": 23.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-30T21:58:54+00:00",
+  "closeSeenAt": "2026-12-30T22:50:15+00:00",
   "clvPct": 8.56,
   "closed": false
  },
@@ -66606,7 +66606,7 @@
   "evPctAtFlag": 5.89,
   "closeFairPct": 27.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-30T21:58:54+00:00",
+  "closeSeenAt": "2026-12-30T22:50:15+00:00",
   "clvPct": 6.08,
   "closed": false
  },
@@ -66756,7 +66756,7 @@
   "evPctAtFlag": 4.48,
   "closeFairPct": 19.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-30T21:58:54+00:00",
+  "closeSeenAt": "2026-12-30T22:50:15+00:00",
   "clvPct": 1.32,
   "closed": false
  },
@@ -66781,7 +66781,7 @@
   "evPctAtFlag": 9.2,
   "closeFairPct": 30.8,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-30T21:58:54+00:00",
+  "closeSeenAt": "2026-12-30T22:50:15+00:00",
   "clvPct": 9.34,
   "closed": false
  },
@@ -66806,7 +66806,7 @@
   "evPctAtFlag": 5.42,
   "closeFairPct": 19.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-30T21:58:54+00:00",
+  "closeSeenAt": "2026-12-30T22:50:15+00:00",
   "clvPct": 15.2,
   "closed": false
  },
@@ -66831,7 +66831,7 @@
   "evPctAtFlag": 8.89,
   "closeFairPct": 15.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-30T21:58:54+00:00",
+  "closeSeenAt": "2026-12-30T22:50:15+00:00",
   "clvPct": 7.8,
   "closed": false
  },
@@ -66854,10 +66854,10 @@
   "price": 275,
   "fairPctAtFlag": 27.9,
   "evPctAtFlag": 4.76,
-  "closeFairPct": 27.3,
+  "closeFairPct": 26.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-30T21:58:54+00:00",
-  "clvPct": 2.37,
+  "closeSeenAt": "2026-12-30T22:50:15+00:00",
+  "clvPct": 0.12,
   "closed": false
  },
  {
@@ -66881,7 +66881,7 @@
   "evPctAtFlag": 4.07,
   "closeFairPct": 48.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-30T21:58:54+00:00",
+  "closeSeenAt": "2026-12-30T22:50:15+00:00",
   "clvPct": 2.27,
   "closed": false
  },
@@ -66906,7 +66906,7 @@
   "evPctAtFlag": 4.06,
   "closeFairPct": 31.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-30T21:58:54+00:00",
+  "closeSeenAt": "2026-12-30T22:50:15+00:00",
   "clvPct": 4.18,
   "closed": false
  },
@@ -66931,7 +66931,7 @@
   "evPctAtFlag": 5.23,
   "closeFairPct": 22.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-30T21:58:54+00:00",
+  "closeSeenAt": "2026-12-30T22:50:15+00:00",
   "clvPct": 5.34,
   "closed": false
  },
@@ -66956,8 +66956,33 @@
   "evPctAtFlag": 9.43,
   "closeFairPct": 8.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-30T21:58:54+00:00",
+  "closeSeenAt": "2026-12-30T22:50:15+00:00",
   "clvPct": 9.2,
+  "closed": false
+ },
+ {
+  "key": "24bb824262934fb60ea4fce713f4be38|h2h|Stetson Hatters|None",
+  "eventId": "24bb824262934fb60ea4fce713f4be38",
+  "sport": "NCAAB",
+  "game": "Stetson Hatters at Arkansas-Little Rock Trojans",
+  "time": "2026-12-31T01:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Stetson Hatters",
+  "line": null,
+  "team": "Stetson Hatters",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-30T22:50:15+00:00",
+  "price": 295,
+  "fairPctAtFlag": 26.4,
+  "evPctAtFlag": 4.19,
+  "closeFairPct": 26.4,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-30T22:50:15+00:00",
+  "clvPct": 4.28,
   "closed": false
  }
 ]
