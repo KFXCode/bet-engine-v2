@@ -63179,10 +63179,10 @@
   "price": 195,
   "fairPctAtFlag": 35.4,
   "evPctAtFlag": 4.46,
-  "closeFairPct": 43.9,
+  "closeFairPct": 45.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-31T16:05:17+00:00",
-  "clvPct": 29.51,
+  "closeSeenAt": "2026-12-31T21:49:37+00:00",
+  "clvPct": 33.93,
   "closed": false
  },
  {
@@ -66533,7 +66533,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-31T16:05:17+00:00",
   "clvPct": 14.32,
-  "closed": false
+  "closed": true
  },
  {
   "key": "be268ce293cf4fad1c0c867a3ca4c257|h2h|Baltimore Ravens|None",
@@ -66554,10 +66554,10 @@
   "price": 360,
   "fairPctAtFlag": 23.5,
   "evPctAtFlag": 7.96,
-  "closeFairPct": 18.3,
+  "closeFairPct": 18.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-31T16:05:17+00:00",
-  "clvPct": -15.82,
+  "closeSeenAt": "2026-12-31T21:49:37+00:00",
+  "clvPct": -13.06,
   "closed": false
  },
  {
@@ -66606,7 +66606,7 @@
   "evPctAtFlag": 5.89,
   "closeFairPct": 27.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-31T16:05:17+00:00",
+  "closeSeenAt": "2026-12-31T21:49:37+00:00",
   "clvPct": 6.86,
   "closed": false
  },
@@ -67008,7 +67008,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-31T16:05:17+00:00",
   "clvPct": 2.34,
-  "closed": false
+  "closed": true
  },
  {
   "key": "89571dd94cac8926c43436c39203a73c|h2h|Drexel Dragons|None",
@@ -67033,7 +67033,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-31T16:05:17+00:00",
   "clvPct": 9.62,
-  "closed": false
+  "closed": true
  },
  {
   "key": "263f3330353075c54ec4819e0e756f02|h2h|UL Monroe Warhawks|None",
@@ -67058,7 +67058,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-31T16:05:17+00:00",
   "clvPct": 9.0,
-  "closed": false
+  "closed": true
  },
  {
   "key": "1cb16ad5e5d0dd34d9655220b5be52a7|h2h|Milwaukee Bucks|None",
@@ -67083,7 +67083,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-31T16:05:17+00:00",
   "clvPct": 7.52,
-  "closed": false
+  "closed": true
  },
  {
   "key": "e7820b1226edbb1ef1fddce6b20f963d|h2h|Philadelphia Eagles|None",
@@ -67106,8 +67106,33 @@
   "evPctAtFlag": 6.65,
   "closeFairPct": 8.9,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-31T16:05:17+00:00",
+  "closeSeenAt": "2026-12-31T21:49:37+00:00",
   "clvPct": 6.8,
+  "closed": false
+ },
+ {
+  "key": "175001708f68b45d10385cec622aacab|h2h|Long Beach St 49ers|None",
+  "eventId": "175001708f68b45d10385cec622aacab",
+  "sport": "NCAAB",
+  "game": "UC Irvine Anteaters at Long Beach St 49ers",
+  "time": "2026-12-31T23:00:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Long Beach St 49ers",
+  "line": null,
+  "team": "Long Beach St 49ers",
+  "point": null,
+  "book": "betrivers",
+  "bookName": "BetRivers",
+  "flaggedAt": "2026-12-31T21:49:37+00:00",
+  "price": 475,
+  "fairPctAtFlag": 18.7,
+  "evPctAtFlag": 7.74,
+  "closeFairPct": 18.7,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-31T21:49:37+00:00",
+  "clvPct": 7.52,
   "closed": false
  }
 ]
