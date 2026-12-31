@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 43.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-30T22:50:15+00:00",
+  "closeSeenAt": "2026-12-31T03:07:40+00:00",
   "clvPct": 27.15,
   "closed": false
  },
@@ -66531,7 +66531,7 @@
   "evPctAtFlag": 7.73,
   "closeFairPct": 72.1,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-30T22:50:15+00:00",
+  "closeSeenAt": "2026-12-31T03:07:40+00:00",
   "clvPct": 9.46,
   "closed": false
  },
@@ -66556,7 +66556,7 @@
   "evPctAtFlag": 7.96,
   "closeFairPct": 23.6,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-30T22:50:15+00:00",
+  "closeSeenAt": "2026-12-31T03:07:40+00:00",
   "clvPct": 8.56,
   "closed": false
  },
@@ -66606,7 +66606,7 @@
   "evPctAtFlag": 5.89,
   "closeFairPct": 27.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2026-12-30T22:50:15+00:00",
+  "closeSeenAt": "2026-12-31T03:07:40+00:00",
   "clvPct": 6.08,
   "closed": false
  },
@@ -66758,7 +66758,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-30T22:50:15+00:00",
   "clvPct": 1.32,
-  "closed": false
+  "closed": true
  },
  {
   "key": "deccfbce2c7a184ec3803890ef7b91da|h2h|VMI Keydets|None",
@@ -66783,7 +66783,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-30T22:50:15+00:00",
   "clvPct": 9.34,
-  "closed": false
+  "closed": true
  },
  {
   "key": "c530b1b65a99ac9c576bb470de3571bd|h2h|La Salle Explorers|None",
@@ -66808,7 +66808,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-30T22:50:15+00:00",
   "clvPct": 15.2,
-  "closed": false
+  "closed": true
  },
  {
   "key": "ae9b64d0b616bb0978ab3a2382e9d788|h2h|Cleveland St Vikings|None",
@@ -66833,7 +66833,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-30T22:50:15+00:00",
   "clvPct": 7.8,
-  "closed": false
+  "closed": true
  },
  {
   "key": "4e10de9a396f152d6bb6b718c7a30d2f|h2h|Washington Wizards|None",
@@ -66858,7 +66858,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-30T22:50:15+00:00",
   "clvPct": 0.12,
-  "closed": false
+  "closed": true
  },
  {
   "key": "d97bd6e3adb2652a3e83ae69b18e92bb|h2h|Virginia Tech Hokies|None",
@@ -66883,7 +66883,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-30T22:50:15+00:00",
   "clvPct": 2.27,
-  "closed": false
+  "closed": true
  },
  {
   "key": "9ff8549dec644c513535e258297155bc|h2h|Rhode Island Rams|None",
@@ -66908,7 +66908,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-30T22:50:15+00:00",
   "clvPct": 4.18,
-  "closed": false
+  "closed": true
  },
  {
   "key": "84b6cccc3ed513496d9f898f63022dbd|h2h|Richmond Spiders|None",
@@ -66933,7 +66933,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-30T22:50:15+00:00",
   "clvPct": 5.34,
-  "closed": false
+  "closed": true
  },
  {
   "key": "4ef7ef261aba132dfaba7102a485ae99|h2h|East Carolina Pirates|None",
@@ -66958,7 +66958,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-30T22:50:15+00:00",
   "clvPct": 9.2,
-  "closed": false
+  "closed": true
  },
  {
   "key": "24bb824262934fb60ea4fce713f4be38|h2h|Stetson Hatters|None",
@@ -66983,6 +66983,31 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2026-12-30T22:50:15+00:00",
   "clvPct": 4.28,
+  "closed": true
+ },
+ {
+  "key": "387a0bb14c3c956ac5d8064d804c8442|h2h|Charlotte Hornets|None",
+  "eventId": "387a0bb14c3c956ac5d8064d804c8442",
+  "sport": "NBA",
+  "game": "San Antonio Spurs at Charlotte Hornets",
+  "time": "2026-12-31T18:10:00Z",
+  "market": "Moneyline",
+  "marketKey": "h2h",
+  "player": null,
+  "name": "Charlotte Hornets",
+  "line": null,
+  "team": "Charlotte Hornets",
+  "point": null,
+  "book": "fanduel",
+  "bookName": "FanDuel",
+  "flaggedAt": "2026-12-31T03:07:40+00:00",
+  "price": 330,
+  "fairPctAtFlag": 24.7,
+  "evPctAtFlag": 6.11,
+  "closeFairPct": 24.7,
+  "closeSource": "Pinnacle",
+  "closeSeenAt": "2026-12-31T03:07:40+00:00",
+  "clvPct": 6.21,
   "closed": false
  }
 ]
