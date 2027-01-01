@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 46.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2027-01-01T16:05:10+00:00",
+  "closeSeenAt": "2027-01-01T22:08:24+00:00",
   "clvPct": 36.29,
   "closed": false
  },
@@ -66606,7 +66606,7 @@
   "evPctAtFlag": 5.89,
   "closeFairPct": 27.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2027-01-01T16:05:10+00:00",
+  "closeSeenAt": "2027-01-01T22:08:24+00:00",
   "clvPct": 6.86,
   "closed": false
  },
@@ -67106,7 +67106,7 @@
   "evPctAtFlag": 6.65,
   "closeFairPct": 9.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2027-01-01T16:05:10+00:00",
+  "closeSeenAt": "2027-01-01T22:08:24+00:00",
   "clvPct": 10.4,
   "closed": false
  },
@@ -67208,7 +67208,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2027-01-01T16:05:10+00:00",
   "clvPct": 8.0,
-  "closed": false
+  "closed": true
  },
  {
   "key": "706ddd597f8bd6c7e362ef0d510b126f|h2h|Iona Gaels|None",
@@ -67233,7 +67233,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2027-01-01T16:05:10+00:00",
   "clvPct": 7.5,
-  "closed": false
+  "closed": true
  },
  {
   "key": "9eb85c17dc63339be5ac93ef340d328c|h2h|Drake Bulldogs|None",
@@ -67258,7 +67258,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2027-01-01T16:05:10+00:00",
   "clvPct": 7.1,
-  "closed": false
+  "closed": true
  },
  {
   "key": "6aaf2faa33b42f9639075b084d480ddb|h2h|Washington Wizards|None",
@@ -67279,10 +67279,10 @@
   "price": 525,
   "fairPctAtFlag": 17.3,
   "evPctAtFlag": 7.83,
-  "closeFairPct": 17.3,
+  "closeFairPct": 18.7,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2027-01-01T16:05:10+00:00",
-  "clvPct": 8.13,
+  "closeSeenAt": "2027-01-01T22:08:24+00:00",
+  "clvPct": 16.87,
   "closed": false
  },
  {
@@ -67304,10 +67304,10 @@
   "price": 560,
   "fairPctAtFlag": 16.2,
   "evPctAtFlag": 6.96,
-  "closeFairPct": 16.2,
+  "closeFairPct": 19.3,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2027-01-01T16:05:10+00:00",
-  "clvPct": 6.92,
+  "closeSeenAt": "2027-01-01T22:08:24+00:00",
+  "clvPct": 27.38,
   "closed": false
  },
  {
@@ -67329,10 +67329,10 @@
   "price": 600,
   "fairPctAtFlag": 15.6,
   "evPctAtFlag": 9.41,
-  "closeFairPct": 15.6,
+  "closeFairPct": 15.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2027-01-01T16:05:10+00:00",
-  "clvPct": 9.2,
+  "closeSeenAt": "2027-01-01T22:08:24+00:00",
+  "clvPct": 6.4,
   "closed": false
  }
 ]
