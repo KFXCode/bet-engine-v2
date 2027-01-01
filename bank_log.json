@@ -63181,7 +63181,7 @@
   "evPctAtFlag": 4.46,
   "closeFairPct": 46.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2027-01-01T22:08:24+00:00",
+  "closeSeenAt": "2027-01-01T22:50:09+00:00",
   "clvPct": 36.29,
   "closed": false
  },
@@ -66606,7 +66606,7 @@
   "evPctAtFlag": 5.89,
   "closeFairPct": 27.4,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2027-01-01T22:08:24+00:00",
+  "closeSeenAt": "2027-01-01T22:50:09+00:00",
   "clvPct": 6.86,
   "closed": false
  },
@@ -67106,7 +67106,7 @@
   "evPctAtFlag": 6.65,
   "closeFairPct": 9.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2027-01-01T22:08:24+00:00",
+  "closeSeenAt": "2027-01-01T22:50:09+00:00",
   "clvPct": 10.4,
   "closed": false
  },
@@ -67283,7 +67283,7 @@
   "closeSource": "Pinnacle",
   "closeSeenAt": "2027-01-01T22:08:24+00:00",
   "clvPct": 16.87,
-  "closed": false
+  "closed": true
  },
  {
   "key": "8e77ce35933c6111ecd32e5cfd7bf93f|h2h|Milwaukee Bucks|None",
@@ -67304,10 +67304,10 @@
   "price": 560,
   "fairPctAtFlag": 16.2,
   "evPctAtFlag": 6.96,
-  "closeFairPct": 19.3,
+  "closeFairPct": 19.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2027-01-01T22:08:24+00:00",
-  "clvPct": 27.38,
+  "closeSeenAt": "2027-01-01T22:50:09+00:00",
+  "clvPct": 26.72,
   "closed": false
  },
  {
@@ -67331,7 +67331,7 @@
   "evPctAtFlag": 9.41,
   "closeFairPct": 15.2,
   "closeSource": "Pinnacle",
-  "closeSeenAt": "2027-01-01T22:08:24+00:00",
+  "closeSeenAt": "2027-01-01T22:50:09+00:00",
   "clvPct": 6.4,
   "closed": false
  }
